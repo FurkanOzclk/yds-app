@@ -1,0 +1,72 @@
+[
+ {
+  "id": "tc-scoring-facts",
+  "title_tr": "Sınavı tanı: puanlama ve süre",
+  "body_md": "- **80 soru, 180 dakika.** Ortalama soru başına 2 dk 15 sn; ama sorular eşit zor değil.\n- **Her doğru ≈ 1,25 puan** (100 ÷ 80). **Yanlış doğruyu götürmez**: yalnız doğrular sayılır.\n- Sonuç: **boş bırakma, mutlaka işaretle.** Hiçbir soruyu boş teslim etme.\n- Son bölümlere zaman bırakmak puan getirir: bir sorunun 5 dakikasına bedel 2 kolay soru vardır.\n- Güncel sınav kılavuzunu (ÖSYM) başvuru sırasında bir kez daha oku; kurallar değişirse bu kartlar güncellenmeli.\n\n*Bu bilgi uygulamadaki deneme puanı hesabıyla aynı: doğru × 1,25.*"
+ },
+ {
+  "id": "tc-exam-map",
+  "title_tr": "Sınavın haritası: hangi numara hangi tip?",
+  "body_md": "Kitapçıkta bölümler sabit sırayla gelir:\n\n| Soru no | Tip | Adet |\n|---|---|---|\n| 1–6 | Kelime | 6 |\n| 7–16 | Gramer | 10 |\n| 17–26 | Cloze (2 paragraf) | 10 |\n| 27–36 | Cümle tamamlama | 10 |\n| 37–39 | Çeviri EN→TR | 3 |\n| 40–42 | Çeviri TR→EN | 3 |\n| 43–62 | Okuma (5 parça × 4 soru) | 20 |\n| 63–67 | Diyalog | 5 |\n| 68–71 | Yeniden yazma | 4 |\n| 72–75 | Paragraf tamamlama | 4 |\n| 76–80 | Akışı bozan cümle | 5 |\n\nBu dağılım incelenen 12 kitapçıkta (2015–2021) aynıdır; yine de sınav günü her bölümün yönergesini ilk cümleden teyit et."
+ },
+ {
+  "id": "tc-order",
+  "title_tr": "Cevaplama sırası",
+  "body_md": "**Varsayılan plan:** sırayla git, ama **bölüm bazında** karar ver.\n\n1. **1–16 (kelime + gramer):** hızlı topla. Bilmiyorsan 20 sn'de işaretle, geç.\n2. **17–36 (cloze + cümle tamamlama):** orta hız; paragrafı bir kez oku.\n3. **37–42 (çeviri):** dikkat ister; ama kısa. Elemeyle ilerle.\n4. **63–80 (diyalog, yeniden yazma, paragraf, akışı bozan):** kısa ve puan getirir; **okuma bloğundan önce** yapmak mantıklıdır.\n5. **43–62 (okuma):** en çok zaman alan blok; en kolay parçadan başla, en zor parçayı sona bırak.\n\n**Kendin için bir sıra seç ve denemelerde hep aynısını uygula.** Sınav günü yeni bir sıra deneme.\n\n*Optik formda atladığın numaralara dikkat et (bkz. optik form kartı).*"
+ },
+ {
+  "id": "tc-skip-hard",
+  "title_tr": "Zor soruyu atlama kuralı",
+  "body_md": "- **Süre sınırı:** bir soruya kendi bütçenin (strateji kartındaki `time_budget_sec`) **1,5 katından** fazla harcama.\n- **Atlarken** soruyu kitapçıkta daire içine al ve cevap kâğıdına **en olası şıkkı yine de işaretle** (yanlış götürmez).\n- **Geri dönüş:** bölüm sonunda ya da son 20 dakikada geri dön. İkinci bakışta çoğu soru kolaylaşır.\n- **Duygu kuralı:** \"Bu soruyu çözmeliyim\" hissi tuzaktır. Her soru 1,25 puan.\n- Elemeyle 2 şıkka düştüysen **tahmin et ve geç.**"
+ },
+ {
+  "id": "tc-time-plan",
+  "title_tr": "180 dakikalık zaman planı",
+  "body_md": "Önerilen dağılım (yaklaşık, kendi hızına göre ayarla):\n\n| Bölüm | Süre |\n|---|---|\n| 1–16 Kelime + gramer | 17 dk |\n| 17–36 Cloze + cümle tamamlama | 25 dk |\n| 37–42 Çeviri | 12 dk |\n| 63–80 Diyalog, yeniden yazma, paragraf, akışı bozan | 28 dk |\n| 43–62 Okuma | 55 dk |\n| Kontrol ve geri dönüş | 35–40 dk |\n\n**Kontrol noktaları (sınav başladıktan sonra):**\n- 30. dk: 1–26 bitmiş olmalı.\n- 60. dk: 1–42 ve 63–80'in çoğu bitmiş olmalı.\n- 120. dk: okuma bitmiş olmalı.\n- 160. dk: kontrol bitmiş, cevap kâğıdı tam olmalı.\n\nGeride kaldıysan zor soruları atlayıp ritmi yakala."
+ },
+ {
+  "id": "tc-reading-time",
+  "title_tr": "Okuma bloğunda zaman yönetimi",
+  "body_md": "- 5 parçaya toplam ~55 dk: **parça başına 10–11 dk.**\n- Önce **4 soru kökünü** oku, sonra parçayı oku; cevapları parçada ara.\n- Bir parçada 2 soru zor geliyorsa onları sona bırak, kalan 2'yi çöz.\n- Parça çok uzun veya konu yabancıysa o parçayı **blokun sonuna** ata.\n- Okuma sırasında çevirmeye çalışma; **ana fikir + anahtar cümleler** yeter."
+ },
+ {
+  "id": "tc-last-20",
+  "title_tr": "Son 20 dakika",
+  "body_md": "1. **İlk 5 dakika:** cevap kâğıdında boş bırakılmış numara var mı? Hepsini işaretle (boş bırakma!).\n2. **Sonraki 10 dakika:** kitapçıkta daire içine aldığın sorulara dön; elemeyle şansını artır.\n3. **Son 5 dakika:** işaretlemeleri **kaydırma/kayma** açısından kontrol et (bkz. optik form). Yeni soru çözmeye başlama.\n4. **Değiştirme kuralı:** İlk içgüdün genelde doğrudur; yalnız net bir hata fark edersen değiştir.\n5. Süre bitmeden **boş bırakma** — son dakikada rastgele de olsa işaretle."
+ },
+ {
+  "id": "tc-optical-form",
+  "title_tr": "Optik form (cevap kâğıdı) kuralları",
+  "body_md": "- **Her 5 soruda bir numarayı sesli ya da zihinden doğrula:** cevap kâğıdındaki satır, kitapçıktaki numarayla aynı mı? Kayma, en pahalı hatadır.\n- **Atladığın soruyu da satır olarak boş geç;** sonraki cevabı yanlış satıra yazma.\n- **Tam doldur:** işaretleme balonunu taşırmadan, koyu ve tam kapat.\n- **Silme:** silgi temiz çalışmıyorsa kâğıtta iz kalır; kararsızsan önce kitapçığa işaretle, sonra aktar.\n- **Kalem:** kurşun kalem (genelde 2B) ve iyi bir silgi getir (kılavuza bak).\n- **Kitapçık türü/şifre** alanlarını sınav başında doldur.\n- **Aktarma stratejisi:** Bölüm bitince 10–15 cevabı toplu aktarmak yerine her soruda işaretlemek daha güvenlidir (kayma riski azalır)."
+ },
+ {
+  "id": "tc-guessing",
+  "title_tr": "Elemeyle tahmin",
+  "body_md": "Yanlış doğruyu götürmediği için tahmin **bedava**. Ama rastgele değil, elemeyle yap:\n\n- **Yönü ters şıkları ele** (olumlu/olumsuz).\n- **Mutlak ifadeleri** (`always`, `never`, `all`, `only`) şüpheyle karşıla.\n- **Konu dışı veya parçada geçmeyen bilgi** veren şıkları ele.\n- **Gramer yapısı bozuk** şıkları ele.\n- 5 şıktan 2'ye indirirsen doğru ihtimalin %50.\n\nTahmin ettiğin soruları kitapçıkta işaretle; zaman kalırsa geri dön."
+ },
+ {
+  "id": "tc-stress",
+  "title_tr": "Sınav stresi ve odak",
+  "body_md": "- **Ritim kaybı:** art arda 3 zor soru gelirse paniklemeden bir **derin nefes** al, sonraki bölüme geç.\n- **Saat kontrolü:** her bölüm sonunda saate bak; her soruda değil.\n- **Çevredekilere bakma:** başkasının hızı seni ilgilendirmez.\n- **Küçük hedefler:** 'Şimdi 1–16, sonra 17–36…' diye bölümler hâlinde düşün.\n- **Su, kısa mola:** Kılavuzdaki izinlere uyarak gerekirse kısa bir nefes molası ver; ama saati düşün.\n- **Kötü bir bölümden sonra** hemen bir sonrakini temiz başla; önceki bölüm geçmişte kaldı."
+ },
+ {
+  "id": "tc-week-before",
+  "title_tr": "Sınav öncesi son hafta",
+  "body_md": "- **Yeni konu açma.** Son hafta tekrar ve rahatlama haftasıdır.\n- **Günlük plan:** sabah 20–30 kart tekrarı, öğlen 1 kısa soru seti (okuma hariç), akşam yanlışlar defteri.\n- **Son denemeyi** sınavdan 7–10 gün önce yap; son 3 gün deneme yapma.\n- **Strateji kartlarını** bir kez baştan sonra oku, tuzak listelerini gözden geçir.\n- **Uyku düzeni:** sınav saatine göre 1 hafta önce uyan/yat saatini oturt.\n- **Lojistik:** sınav yeri, ulaşım, kimlik, giriş belgesi, kalem, silgi, saat, su (kılavuzdaki yasaklara bak).\n- **Sınav günü kelime çalışma.** Sınav sabahı yeni bir şey öğrenme."
+ },
+ {
+  "id": "tc-exam-day",
+  "title_tr": "Sınav günü sabahı",
+  "body_md": "- Hafif ve tok bir kahvaltı; kafein alışkın olduğun kadar.\n- **Erken çık:** yerine 45–60 dk önce var; yolda sürpriz olabilir.\n- **Yanında olacaklar:** kimlik, sınav giriş belgesi, kalem/silgi (kılavuzdaki listeye göre), saat (izinliyse).\n- **Yasaklara dikkat:** telefon, akıllı saat, kitap/not kâğıdı gibi şeyleri kılavuza göre bırak.\n- İlk 3–4 dakika: kitapçık kodunu, soru sayısını (80) ve sayfa düzenini kontrol et, cevap kâğıdı bilgilerini doldur.\n- Zihinsel ısınma: ilk kolay soruyu çözerek ritme gir."
+ },
+ {
+  "id": "tc-mock-protocol",
+  "title_tr": "Deneme sınavı nasıl uygulanır?",
+  "body_md": "1. **Gerçek koşullar:** sessiz yer, 180 dk, telefon uzakta, mola yok.\n2. **Sınav sırasını** bu kartlardaki plana göre uygula.\n3. **Bitince** uygulamada puanını gör; **tip bazında dökümü** incele.\n4. **Yanlışları sınıflandır:** bilgi eksiği (kelime/gramer), strateji hatası, dikkat hatası, zaman.\n5. **Ertesi gün** yanlışlar defterini çöz; bir sonraki haftanın odağını en zayıf iki tipe ayır.\n6. Aynı sınavı hemen tekrar çözme; en az 2 hafta sonra, yanlışlardan sonra dene.\n\nHedef: ilk denemede kendi ham puanını bilmek; sonrakilerde **artışı** izlemek."
+ },
+ {
+  "id": "tc-score-target",
+  "title_tr": "Puan hedefi ve gerçekçi ilerleme",
+  "body_md": "Ham doğru sayısı × 1,25 = tahmini puan. Örnek: 48 doğru ≈ 60; 56 doğru ≈ 70; 64 doğru ≈ 80.\n\n- Hedefin ne olduğunu (ör. 60/70/80) belirle ve uygulamada hedef puanını ayarla.\n- Haftalık gelişim: kelime birikimi ve strateji, ikisi birlikte. **Kelime çoğu bölümü besler** (kelime, cloze, çeviri, okuma).\n- **Nerede puan kazanırsın?** Zayıf olduğun ve çok soru bulunan blok: okuma (20 soru) ve gramer+kelime (16 soru).\n- İlk denemeler düşük çıkabilir; denemeden denemeye ilerlemeye bak."
+ }
+]

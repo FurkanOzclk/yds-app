@@ -1,0 +1,174 @@
+[
+ {
+  "id": "mt-mock1-p01",
+  "exam": null,
+  "type": "cloze",
+  "text": "Antibiotics have saved millions of lives since their discovery in the early twentieth century. (17)----, their widespread use has had an unintended consequence: bacteria are evolving defences against the drugs designed to kill them. Every time antibiotics are taken, the most vulnerable bacteria die, (18)---- the more resistant ones survive and multiply. Doctors now (19)---- patients to complete their courses of treatment and to avoid demanding antibiotics for viral infections, against which they are useless. Governments are also being urged to fund the development of new drugs, (20)---- pharmaceutical companies have little financial incentive to do so. Unless action (21)---- soon, common infections may once again become life-threatening.",
+  "question_ids": [
+   "mt-mock1-017",
+   "mt-mock1-018",
+   "mt-mock1-019",
+   "mt-mock1-020",
+   "mt-mock1-021"
+  ]
+ },
+ {
+  "id": "mt-mock1-p02",
+  "exam": null,
+  "type": "cloze",
+  "text": "The Silk Road was not a single road but a network of trade routes that connected China with the Mediterranean for more than a thousand years. Merchants rarely travelled its entire length; instead, goods were passed from trader to trader. (22)----, their price rose at every stage. Silk was the most famous commodity, (23)---- spices, precious metals and glassware were also traded in large quantities. The routes were (24)---- important for the exchange of ideas: Buddhism, for example, spread from India to East Asia along them. The network declined (25)---- sea routes became cheaper and safer, and the political stability that had protected the caravans (26)----.",
+  "question_ids": [
+   "mt-mock1-022",
+   "mt-mock1-023",
+   "mt-mock1-024",
+   "mt-mock1-025",
+   "mt-mock1-026"
+  ]
+ },
+ {
+  "id": "mt-mock1-p03",
+  "exam": null,
+  "type": "reading",
+  "text": "A placebo is a treatment with no active ingredient, such as a sugar pill, yet patients who receive one often report genuine improvement. This phenomenon, known as the placebo effect, was long regarded as a nuisance that clouded clinical trials. In recent decades, however, researchers have begun to treat it as a subject of study in its own right. Brain imaging has shown that placebos can trigger the release of natural painkillers called endorphins, suggesting that expectation alone can produce measurable biological change. The effect appears strongest for conditions such as pain, nausea and depression, and weakest for diseases with clear physical markers, such as infections. Interestingly, larger pills, injections and more expensive-looking packaging seem to produce stronger responses. Critics warn, however, that prescribing placebos routinely would involve deceiving patients, which raises serious ethical questions.",
+  "question_ids": [
+   "mt-mock1-043",
+   "mt-mock1-044",
+   "mt-mock1-045",
+   "mt-mock1-046"
+  ]
+ },
+ {
+  "id": "mt-mock1-p04",
+  "exam": null,
+  "type": "reading",
+  "text": "Before the fourteenth century, most Europeans organised their days by the sun and by church bells that marked prayer times. The hours themselves were flexible: a summer hour was longer than a winter one, because the daylight was simply divided into twelve equal parts. The invention of the mechanical clock changed this. Clocks divided the day into units of equal length regardless of the season, and public clocks installed in town squares soon began to regulate markets, work shifts and schools. Historians argue that this new, uniform time encouraged habits of punctuality and efficiency that later proved essential to industrial societies. Not everyone welcomed the change, however. Some workers complained that employers manipulated the clocks to lengthen the working day, and for generations the question of who controlled time remained a source of conflict.",
+  "question_ids": [
+   "mt-mock1-047",
+   "mt-mock1-048",
+   "mt-mock1-049",
+   "mt-mock1-050"
+  ]
+ },
+ {
+  "id": "mt-mock1-p05",
+  "exam": null,
+  "type": "reading",
+  "text": "Bees and other pollinators are responsible for fertilising roughly three-quarters of the world's major food crops, including apples, almonds and coffee. In many regions, however, their numbers have fallen sharply. Scientists point to a combination of causes: the loss of wildflower meadows to intensive farming, the widespread use of certain insecticides, parasites such as the varroa mite, and a changing climate that disrupts the timing of flowering. No single factor explains the decline, which is why simple solutions have proved elusive. Some farmers now plant strips of wildflowers along the edges of their fields, a low-cost measure that has been shown to support wild bee populations. Others have turned to renting managed hives during the flowering season, although experts caution that relying on a few domesticated species leaves agriculture vulnerable if disease strikes those colonies.",
+  "question_ids": [
+   "mt-mock1-051",
+   "mt-mock1-052",
+   "mt-mock1-053",
+   "mt-mock1-054"
+  ]
+ },
+ {
+  "id": "mt-mock1-p06",
+  "exam": null,
+  "type": "reading",
+  "text": "For much of the twentieth century, many educators believed that raising children bilingually would confuse them and delay their language development. Recent research has largely overturned this view. Bilingual children may indeed mix words from their two languages in early speech, but this is now understood as a sign of linguistic flexibility rather than confusion. Studies also suggest that constantly switching between languages trains the brain's executive functions, such as attention and the ability to ignore distractions. Some researchers have even reported that bilingualism may delay the onset of dementia by several years, although this finding remains debated. What seems clear is that the benefits depend on regular, meaningful use of both languages; children who hear a second language only occasionally are unlikely to gain the same advantages.",
+  "question_ids": [
+   "mt-mock1-055",
+   "mt-mock1-056",
+   "mt-mock1-057",
+   "mt-mock1-058"
+  ]
+ },
+ {
+  "id": "mt-mock1-p07",
+  "exam": null,
+  "type": "reading",
+  "text": "Roman engineers built structures that have survived for two thousand years, among them the Pantheon, whose unreinforced concrete dome remains the largest of its kind in the world. Modern concrete, by contrast, often begins to deteriorate within decades, especially when exposed to seawater. The secret of the Romans, researchers have discovered, lay in their use of volcanic ash mixed with lime. When seawater seeped into tiny cracks in Roman harbour walls, it triggered chemical reactions that formed new crystals, which gradually sealed the cracks and even made the material stronger. Producing modern cement, on the other hand, releases large quantities of carbon dioxide and accounts for several percent of global emissions. Engineers are therefore studying Roman recipes in the hope of developing cheaper, longer-lasting and less polluting building materials.",
+  "question_ids": [
+   "mt-mock1-059",
+   "mt-mock1-060",
+   "mt-mock1-061",
+   "mt-mock1-062"
+  ]
+ },
+ {
+  "id": "mt-mock2-p01",
+  "exam": null,
+  "type": "cloze",
+  "text": "Plastic never truly disappears; it simply breaks down into ever smaller fragments known as microplastics. These particles, (17)---- are less than five millimetres across, have been found in the deepest oceans, in Arctic snow and even in human blood. Scientists are still uncertain (18)---- they harm human health, but studies on animals suggest that they may cause inflammation and interfere with reproduction. (19)---- the scale of the problem, some countries have banned plastic microbeads from cosmetics. Others have introduced taxes on single-use bags, a measure that (20)---- the use of plastic bags by as much as ninety per cent in some places. Nevertheless, experts argue that real progress will be possible only if manufacturers (21)---- to design products that can be reused or recycled.",
+  "question_ids": [
+   "mt-mock2-017",
+   "mt-mock2-018",
+   "mt-mock2-019",
+   "mt-mock2-020",
+   "mt-mock2-021"
+  ]
+ },
+ {
+  "id": "mt-mock2-p02",
+  "exam": null,
+  "type": "cloze",
+  "text": "The discovery of the structure of DNA in 1953 is usually credited to James Watson and Francis Crick. (22)----, their breakthrough would hardly have been possible without the X-ray images produced by Rosalind Franklin, a chemist (23)---- work received little recognition at the time. Franklin had been studying DNA crystals for several years, and one of her photographs revealed the characteristic helical pattern. Watson and Crick were shown this image (24)---- her knowledge, a fact that later caused considerable controversy. Franklin died in 1958, four years before Watson, Crick and Maurice Wilkins (25)---- the Nobel Prize, which cannot be awarded posthumously. Today her contribution (26)---- widely acknowledged as essential.",
+  "question_ids": [
+   "mt-mock2-022",
+   "mt-mock2-023",
+   "mt-mock2-024",
+   "mt-mock2-025",
+   "mt-mock2-026"
+  ]
+ },
+ {
+  "id": "mt-mock2-p03",
+  "exam": null,
+  "type": "reading",
+  "text": "The pandemic forced millions of employees to work from home, and what began as an emergency measure has turned into a lasting change in many industries. Surveys show that most remote workers value the flexibility and the time saved on commuting, and some studies report that their productivity is as high as, or even higher than, that of office workers. Yet remote work is not free of problems. Employees often feel isolated, and the line between work and private life becomes blurred, leading to longer hours and higher levels of fatigue. Managers, too, struggle to build team spirit and to train newcomers without face-to-face contact. For this reason, many companies are now adopting a hybrid model, in which staff spend part of the week in the office and the rest at home, hoping to combine the advantages of both arrangements.",
+  "question_ids": [
+   "mt-mock2-043",
+   "mt-mock2-044",
+   "mt-mock2-045",
+   "mt-mock2-046"
+  ]
+ },
+ {
+  "id": "mt-mock2-p04",
+  "exam": null,
+  "type": "reading",
+  "text": "Glaciers store about two-thirds of the world's fresh water, and their gradual retreat is among the clearest signs of a warming planet. As glaciers melt, the water flows into the oceans and raises sea levels, threatening low-lying coastal cities and island nations. However, the consequences are not limited to the coast. In many mountainous regions, millions of people depend on glacial meltwater for drinking, farming and hydroelectric power. In the short term, accelerated melting may even increase river flow, giving the false impression that water is plentiful. Once the ice has largely disappeared, though, the flow will decline, and communities that have built their economies around it will face serious shortages. Hydrologists therefore stress that planning for the future must begin now, while there is still time to adapt.",
+  "question_ids": [
+   "mt-mock2-047",
+   "mt-mock2-048",
+   "mt-mock2-049",
+   "mt-mock2-050"
+  ]
+ },
+ {
+  "id": "mt-mock2-p05",
+  "exam": null,
+  "type": "reading",
+  "text": "Most students believe that the best way to learn is to read material again and again. Psychologists have found, however, that this strategy is surprisingly ineffective. Re-reading creates a feeling of familiarity, which learners mistake for genuine understanding. A far more powerful technique is retrieval practice: closing the book and trying to recall what one has just read. In a classic experiment, students who studied a text once and then took a test on it remembered considerably more a week later than students who read the same text four times. The effort involved in retrieving information appears to strengthen memory, in the same way that physical effort strengthens muscle. Researchers add that spreading practice over several days works better than cramming everything into one night.",
+  "question_ids": [
+   "mt-mock2-051",
+   "mt-mock2-052",
+   "mt-mock2-053",
+   "mt-mock2-054"
+  ]
+ },
+ {
+  "id": "mt-mock2-p06",
+  "exam": null,
+  "type": "reading",
+  "text": "The fashion industry has changed dramatically in the past twenty years. Fast-fashion brands now design, produce and deliver new collections within weeks, and prices are so low that many consumers treat clothes as disposable. The environmental cost is considerable: the industry consumes enormous amounts of water, accounts for a significant share of global carbon emissions, and produces millions of tonnes of textile waste each year, much of which ends up in landfills. Defenders of the industry point out that it provides jobs for millions of workers in developing countries, but critics reply that wages are often below living standards and that factory conditions can be unsafe. A growing number of shoppers are therefore turning to second-hand clothing, repairing items rather than replacing them, or choosing durable garments that may cost more but last longer.",
+  "question_ids": [
+   "mt-mock2-055",
+   "mt-mock2-056",
+   "mt-mock2-057",
+   "mt-mock2-058"
+  ]
+ },
+ {
+  "id": "mt-mock2-p07",
+  "exam": null,
+  "type": "reading",
+  "text": "Octopuses are among the most intelligent invertebrates. They can solve puzzles, open jars from the inside, and recognise individual human faces. Their intelligence is all the more remarkable because their nervous system is organised very differently from ours: about two-thirds of their neurons are located not in the brain but in the arms, which can act semi-independently. Another puzzle is that octopuses live only one to two years, so they rarely meet their parents and cannot learn from them, as many intelligent animals do. Scientists therefore believe that their abilities are largely innate rather than taught. Some researchers go further and argue that octopuses may possess a form of consciousness, a claim that has led several countries to extend legal protection against cruelty to these animals.",
+  "question_ids": [
+   "mt-mock2-059",
+   "mt-mock2-060",
+   "mt-mock2-061",
+   "mt-mock2-062"
+  ]
+ }
+]

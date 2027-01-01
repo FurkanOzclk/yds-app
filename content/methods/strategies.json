@@ -1,0 +1,112 @@
+[
+ {
+  "id": "st-vocabulary",
+  "question_type": "vocabulary",
+  "title_tr": "Kelime Soruları (1–6)",
+  "summary_tr": "Cümledeki boşluk tek bir kelimeyi (veya kalıbı) arar; şıklar genelde aynı türdendir ve farkı anlam ile birlikte kullanıldığı kelimeler (collocation) belirler. Önce boşluğun türünü ve cümlenin yönünü (olumlu/olumsuz, neden/sonuç) bul, şıkları Türkçe anlam yerine 'cümleye uyar mı?' diye ele.",
+  "steps_md": "1. **Cümleyi şıklara bakmadan oku** ve boşlukta ne tür bir kelime (isim, fiil, sıfat, zarf) ve hangi anlam yönü gerektiğini tahmin et.\n2. **Boşluğun çevresindeki ipuçlarına bak:** önünde/arkasında hangi kelime var? (`implications for`, `disease ---- `, `a ---- academic pursuit`). Kelimeler çoğu zaman belirli arkadaşlarıyla gelir.\n3. **Bağlam ipuçlarını ara:** *as well as*, *not only … but also*, *but*, *although* gibi bağlaçlar anlamın yönünü verir. Karşıtlık varsa boşluk zıt anlamlı, ekleme varsa aynı yönlü olmalı.\n4. **Şıkları ele:** tür olarak uymayanları (ör. fiil yerine isim) ve anlam yönü ters olanları çıkar.\n5. **Kalan 2 şıkta kalıp/kolokasyon testi yap:** `encompass services`, `come up with solutions` gibi doğal birlikteliği hangisi veriyor?\n6. **Tahminin yoksa** kelimeyi cümle dışı bir tanım gibi düşünme; şıkları tek tek boşluğa koyup cümleyi baştan oku.\n7. Emin değilsen işaretle, geç. Bu bölüm sınavın en hızlı bölümüdür; takılmak zaman çalar.",
+  "pitfalls_md": "- **Türkçe anlamla eşleştirme tuzağı:** Bildiğin ilk anlam cümleye uymayabilir (`encompass` = kapsamak, `comes up with` = bulmak).\n- **Yakın anlamlı çeldiriciler:** Şıklar genelde 'anlamlı görünür' ama kalıp dışıdır (`make up for` ≠ `come up with`).\n- **Olumlu/olumsuz yönü kaçırma:** `Although`/`However` sonrası boşluk yön değiştirir.\n- **Tanımadığın kelimeyi seçme:** Tanıdığın 3 şıkkı eleyebiliyorsan, tanımadığın şık doğru olabilir; ama yalnız elemeden sonra seç.\n- **Aşırı düşünme:** 45 saniyeyi aşıyorsan bırak.",
+  "time_budget_sec": 45,
+  "worked_examples": []
+ },
+ {
+  "id": "st-grammar",
+  "question_type": "grammar",
+  "title_tr": "Gramer Soruları (7–16)",
+  "summary_tr": "Boşluklu cümlede iki boşluk varsa her biri farklı bir gramer noktasını (zaman, edilgen, edat, bağlaç, mastar/ing) yoklar. Önce cümlenin ana yapısını bul, sonra her boşluğu ayrı ayrı çöz ve şıkları hızla ele; çoğu soru iki boşluğun yalnızca birine bakarak bile çözülür.",
+  "steps_md": "1. **Şık yapısına bak:** `A / B` biçiminde iki boşluklu mu (7–10), tek boşluklu bağlaç/edat mı (11–16)?\n2. **Tek boşluklu bağlaç sorusu:** boşluğun cümlede kurduğu ilişkiyi bul — karşıtlık, neden, sonuç, koşul, zaman? Sonra bağlacın *türü* (bağlaç + cümle mi, edat + isim mi, zarf + noktalı virgül mü) boşluğun sonrasına uyuyor mu?\n3. **İki boşluklu zaman/yapı sorusu:** önce **daha kolay boşluğu** çöz (zaman ipucu, özne-fiil uyumu, edat), 5 şıktan en az 2–3'ünü ele.\n4. **Zaman ipuçlarını tara:** `in the recent past`, `since`, `by 2.5 million years ago`, `previously` gibi ifadeler zamanı belirler.\n5. **Eşleşen bağlaç çiftlerini** (`whether … or`, `no sooner … than`, `rather … than`, `hardly … when`, `just as … so`) bil; ikinci parça doğru çifti çıkarır.\n6. **Edat soruları:** boşluğun önündeki fiil/isim/sıfat ile kalıp kur (`in case of`, `in terms of`, `on behalf of`).\n7. Son çare: cümleyi şıkla birlikte sesli oku; yapı sana 'garip' geliyorsa o şıkkı ele.",
+  "pitfalls_md": "- **Anlamı doğru, yapısı yanlış bağlaç:** `although` ve `in spite of` aynı anlamdadır ama biri cümle, diğeri isim bekler.\n- **Zaman uyumu:** `in the recent past` (geçmiş–şimdi bağlantısı) ile `had had` gibi eski zaman karıştırılır.\n- **İki boşluğun ikisini de çözmeye çalışma:** biri tüm şıkları eleyebiliyorsa orada dur.\n- **`while` ve `whereas`, `as long as` ve `unless`, `as if` ve `although`** gibi benzer çeldiriciler; cümledeki ilişkiyi (karşıtlık mı, koşul mu) yazıya dök.\n- **Edat–bağlaç karışıklığı:** `in case of` + isim, `in case` + cümle.",
+  "time_budget_sec": 60,
+  "worked_examples": []
+ },
+ {
+  "id": "st-cloze",
+  "question_type": "cloze",
+  "title_tr": "Cloze Test (17–26)",
+  "summary_tr": "Bir paragrafta 5 boşluk vardır; her boşluk bağlaç, edat, zaman/yapı veya kelime anlamını yoklar. Paragrafın genel akışını anla, her boşluğu çevresindeki iki cümleyle birlikte çöz; boşluklar birbirini etkileyebilir (aynı fiil kalıbı, aynı konu).",
+  "steps_md": "1. **Paragrafı baştan sona bir kez hızlıca oku** (boşlukları atla): konu, ton ve yazarın yönü kafanda otursun.\n2. **Boşlukları sırayla değil kolaydan zora çöz:** edat (`trick us ---- overeating`), eşleşen kalıp, belirgin bağlaç.\n3. **Bağlaç boşluğu:** boşluktan önceki ve sonraki cümlenin ilişkisini adlandır (karşıtlık, sonuç, ekleme, neden); sonra bağlacın cümle başına mı edat mı olduğunu kontrol et.\n4. **Fiil biçimi boşluğu:** `continue ---- cars` (mastar mı, ing mi?), `can/must/may have + V3` gibi yapı için fiilin kalıbını ve cümlenin anlamını düşün.\n5. **Edat boşluğu:** önceki fiil/isimle kalıp ara (`switch to`, `reduce … by`, `focus on`).\n6. **Anlam (kelime) boşluğu:** paragraf yönüne uygun, yan cümleyle çelişmeyen kelimeyi seç.\n7. Tüm cevapları işaretledikten sonra paragrafı bir kez daha hızlıca oku; bütünlük bozuluyorsa yeniden düşün.",
+  "pitfalls_md": "- **Boşluğu tek başına çözmek:** Cloze'da cümle ötesi bağlam çok önemli.\n- **Sonuç/karşıtlık bağlacını karıştırmak:** `However` ve `Therefore` bağlam okunmadan seçilemez.\n- **Edat–bağlaç karışıklığı:** Boşluktan sonra cümle mi, isim mi geliyor? Önce buna bak.\n- **Fiil kalıplarını ezberlememek:** `continue + V-ing`, `trick … into + V-ing`, `choose + to V`.\n- **Süreyi uzatmak:** 5 boşluk için 5 dakikadan fazla harcama.",
+  "time_budget_sec": 60,
+  "worked_examples": []
+ },
+ {
+  "id": "st-sentence-completion",
+  "question_type": "sentence_completion",
+  "title_tr": "Cümle Tamamlama (27–36)",
+  "summary_tr": "Yarım cümleyi, anlamca ve yapıca uyan şıkla tamamlarsın. Önce başındaki bağlaçtan cümlenin yönünü (karşıtlık, neden, koşul) belirle, sonra şıkları yalnız konu uyumuna değil yönüne göre ele. Boşluk başta ise sonraki yarım cümleden geriye doğru çalış.",
+  "steps_md": "1. **Verilen yarıyı oku ve bağlacı bul:** `Although`, `While`, `Because`, `Unless`… Cümle devam ederken beklenen yönü yaz: 'karşıt bir şey gelecek', 'sebep gelecek' gibi.\n2. **Boşluk sonda ise:** şıklar yapıca sana bağlanabilmeli. Öznesiz, fiil biçimi uyumsuz veya yeni bağlaçla başlayan şıkları ele.\n3. **Boşluk başta ise** (`----, it will not be possible…`): şıklarda bağlaç var; sonraki yarıma (sonuç) göre koşul/neden/karşıtlık belirle.\n4. **Anlam yönünü kontrol et:** Konuya uyan ama yönü ters şık en sık çeldiricidir.\n5. **Konu bütünlüğü:** Doğru şık verilen yarıdaki *aynı kavramlara* (alchemy → gold, shoes → decoration) bağlanır; yeni konu açan şıkları ele.\n6. **Kalan iki şıkta** zaman uyumunu ve özne tutarlılığını (aynı varlık mı?) kontrol et.\n7. Seçtiğin cümleyi baştan sona bir kez oku: Türkçe çevirisi doğal mı?",
+  "pitfalls_md": "- **Konuya uyan ama yön hatası:** `Although … ----` sonrası zıt bir fikir beklerken devamı destekleyen şık seçmek.\n- **Bağlaç içeren şıkta çift bağlaç:** Boşluk zaten bağlaçla başlıyorsa şıkta bir bağlaç daha çıkıyorsa genelde yanlıştır (ya da tersine, bağlaçsız şık ister).\n- **Özne değişimi:** `Although alchemy began as … , ----` → sonraki cümlede özne `it` (alchemy) mı olmalı?\n- **Çok bilgili uzun şıkkı doğru sanmak:** Uzun şık daha doğru olmaz.\n- **Ortak kelime tuzağı:** Cümleyle aynı kelimeyi içeren şık sırf bu yüzden seçilmesin.",
+  "time_budget_sec": 75,
+  "worked_examples": []
+ },
+ {
+  "id": "st-translation-en-tr",
+  "question_type": "translation_en_tr",
+  "title_tr": "Çeviri: İngilizce → Türkçe (37–39)",
+  "summary_tr": "Verilen İngilizce cümleye en uygun Türkçe karşılığı seçersin. Şıklar birbirine çok benzer; farkı genelde bağlaç/ilişki (neden, zaman, karşıtlık), zaman, olasılık/kesinlik ve özne–nesne ilişkisi belirler. Cümleyi parçala, her parçanın Türkçe karşılığını şıkta ara.",
+  "steps_md": "1. **İngilizce cümleyi parçala:** ana cümle, yan cümleler, bağlaçlar, zaman ve modal ifadeler.\n2. **Anahtar öğeleri çıkar:** bağlaç (`although`, `since`, `because`), zaman (`has shown`, `had been`), modal (`may`, `must`), sayı/niceleyici (`more than a hundred`, `significant`).\n3. **Her şıkta bu öğeleri kontrol et:** biri bile yanlışsa şıkkı ele. Özellikle:\n   - Olasılık: `have shown that there really is` (kesin) ≠ `bulunabilir` (olası)\n   - Etken/edilgen: `Yapılan çalışma` vs `Çalışma gösterdi`\n   - Bağlaç anlamı: `since` (-dığı için/-den beri), `Although` (rağmen)\n4. **Eklenen veya eksilen bilgi:** İngilizcede olmayan bir şeyi söyleyen ya da önemli bir öğeyi atlayan şıkkı ele.\n5. **Türkçe doğallığı:** Kalan 1–2 şıktan daha doğal ve cümle yapısına sadık olanı seç.\n6. Kelime anlamı bilmiyorsan yapıya (özne–fiil–nesne, bağlaç) güvenerek ele.",
+  "pitfalls_md": "- **Tek kelime tuzağı:** Şık ilk bakışta doğru görünür ama bir modal ya da zaman değişmiştir.\n- **Nedensellik ekleme:** İngilizcede *ve* olan yerde şık *çünkü* diyorsa yanlıştır.\n- **Özne–nesne yer değişimi:** `Researchers studied programs` ile `Programs studied researchers` karışmasın.\n- **Zamansal ilişki:** `Since the 1970s` ('-den beri') ile `after the 1970s` farklıdır.\n- **Çok serbest çeviri:** Anlamı yakın ama yapıyı değiştiren şıkları ele (`olmuştur`, `sebebi` gibi eklemeler).",
+  "time_budget_sec": 120,
+  "worked_examples": []
+ },
+ {
+  "id": "st-translation-tr-en",
+  "question_type": "translation_tr_en",
+  "title_tr": "Çeviri: Türkçe → İngilizce (40–42)",
+  "summary_tr": "Türkçe cümleye en uygun İngilizce karşılığı seçersin. Türkçedeki bağlaç, zaman, kip ve olumsuzluk yapıları şıklarda İngilizce eşdeğerleriyle kontrol edilir. Cümleyi Türkçede parçala, İngilizce şıkları parça parça eşle.",
+  "steps_md": "1. **Türkçe cümleyi bileşenlerine ayır:** özne, yüklem, bağlaç (`çünkü`, `-sa da`, `rağmen`), zaman (`-dığında`, `-eli`), kip (`-ebilir`, `-malı`).\n2. **İngilizce şıklara bak, farkları bul:** genelde 5 şıkkın çoğu ana mesajı verir, farklar bağlaç/zaman/modal ve özne–nesne düzenindedir.\n3. **Modal/kesinlik kontrolü:** `-ebilir` → `may/might/could`; `-meyebilir` → `may not`; `-ememek` → `cannot`. Şık `could not` diyorsa geçmiş zaman anlamı katar, dikkat.\n4. **Bağlaç eşleşmesi:** `çünkü` → `because/since`, `-mesine rağmen` → `although/despite`, `-dığı için` → `since/as`. Şıkta `now that`, `the reason why` gibi farklı ilişki kuranları ele.\n5. **Özne–nesne düzenini kontrol et:** kim kime ne yapıyor?\n6. **Kalan 2 şıkta ince farkı ara:** zaman (simple/perfect), edilgenlik, çoğul/tekil, niceleyici.\n7. Türkçedeki bir bilgi şıkta yoksa veya İngilizce bir ek bilgi varsa ele.",
+  "pitfalls_md": "- **Güzel İngilizce ama farklı anlam:** Akıcı bir şık, anlamı değiştirmiş olabilir.\n- **Olumlu–olumsuz kayması:** `eşit derecede iyi çözemeyebiliriz` ≠ `hepsini çözemeyeceğiz`; olumsuzluğun kapsamı değişir.\n- **Zaman kaydırma:** `Karşılaştığımız` şimdiki geniş zaman bir durum; geçmişe taşıyan `could not` yanlış olabilir.\n- **Bağlaç mantığı:** `now that` (-diğine göre) ile `because` aynı olmayabilir.\n- **Kelimesi kelimesine eşleştirme:** Anlam bütünlüğünü bozan birebir çeviri seçme.",
+  "time_budget_sec": 120,
+  "worked_examples": []
+ },
+ {
+  "id": "st-reading",
+  "question_type": "reading",
+  "title_tr": "Okuma Parçaları (43–62)",
+  "summary_tr": "5 parça, her parçada 4 soru; toplam 20 soru, sınavın en büyük bloğu. Önce soru kökünü oku, sonra parçayı hedefli oku; cevap çoğu zaman bir cümleye doğrudan yaslanır. Çıkarım ve yazar amacı sorularında aşırı genelleme ve parçada olmayan bilgiyi eleyerek ilerle.",
+  "steps_md": "1. **Parçaya girmeden önce 4 soru kökünü oku** (şıkları değil): hangi bilgi aranıyor? (`pointed out`, `can be inferred`, `main purpose`)\n2. **Parçayı bir kez akıcı oku**, her paragrafın ana fikrini bir sözcükle not et.\n3. **Sorunun cümlesini parçada bul:** ayrıntı sorularında cümle birebir değil, eş anlamlıyla (paraphrase) gelir. Şıktaki anahtar kelimeleri parçadaki eş anlamlılarla eşleştir.\n4. **Ana fikir / amaç soruları:** şık parçanın tamamını kapsıyor mu? Yalnız bir ayrıntıyı anlatıyorsa ele.\n5. **Çıkarım sorusu:** doğru şık, parçada söylenenden **mantıksal olarak** çıkar; yazarın söylemediği bir sonuca atlayan şık yanlış.\n6. **Eleme kuralları:** `all`, `always`, `never`, `completely`, `only` gibi mutlak ifadeler parçada yoksa şüphelen; parçada olmayan yeni bilgi içeren şıkları ele.\n7. **Zorluk sırası:** Zor parçayı sona bırak. Her parça için yaklaşık 8–10 dakika ayır.",
+  "pitfalls_md": "- **Önce parçayı tam anlamaya çalışıp zaman kaybetmek.** Amaç anlamak değil, cevabı bulmak.\n- **Bilgi doğru ama soruya yanıt vermiyor:** Parçada geçen doğru bir bilgi, sorulan şey değilse yanlış şıktır.\n- **Aşırı genelleme:** `most people`, `all drugs` gibi kapsamı büyütmek.\n- **Yön tersine çevirme:** `risk rises` ile `lower risk` gibi.\n- **Cümleyi yanlış yere bağlamak:** Soru ilk paragrafı değil yalnız son cümleleri soruyor olabilir.",
+  "time_budget_sec": 150,
+  "worked_examples": []
+ },
+ {
+  "id": "st-dialogue",
+  "question_type": "dialogue",
+  "title_tr": "Diyalog Tamamlama (63–67)",
+  "summary_tr": "Karşılıklı bir konuşmada boş bırakılan konuşmayı tamamlarsın. Cevap, boşluğun hemen öncesine tepki verir ve hemen sonrasındaki cevabı mümkün kılar. Önce boşluktan sonraki konuşmacının ne dediğine bak; boşluk, o cevabın sorusu ya da öncülü olmalı.",
+  "steps_md": "1. **Boşluktan sonraki cümleye git:** Konuşmacı neye yanıt veriyor? Bir soruya mı, bir görüşe mi? Bu, boşluğun türünü (soru, görüş, itiraz) söyler.\n2. **Boşluktan öncekine bak:** Boşluk ona doğrudan tepki vermeli (katılma, soru, ek bilgi).\n3. **Bağlayıcı ipuçlarını ara:** `True.`, `Well,`, `That makes sense` gibi tepkiler boşluğun yönünü verir (katılma mı, düzeltme mi?).\n4. **Şıkları iki yönden test et:** (a) önceki konuşmayı doğal sürdürüyor mu, (b) sonraki yanıtı doğal kılıyor mu?\n5. **Konu dışı veya çok geniş soruları ele:** Doğru şık o an konuşulan şeyle ilgilidir.\n6. **Ton ve kayıt (formal/informal) uyumunu** kontrol et.\n7. İki şık kalırsa, sonraki konuşmacının verdiği bilgiyle uyumsuz olanı ele.",
+  "pitfalls_md": "- **Sadece öncekine bakıp seçmek:** Doğru şık hem önceki hem sonraki konuşmaya bağlanmalı.\n- **Konuya uyan ama cevabı karşılamayan soru:** Sonraki cevap bu soruya yanıt olmuyorsa yanlıştır.\n- **Aşırı genel veya aşırı özel şıklar:** Boşluk yalnızca bir adım ileri taşımalı.\n- **Aynı bilgiyi tekrar eden şıklar:** Konuşma ilerlemiyorsa yanlıştır.",
+  "time_budget_sec": 75,
+  "worked_examples": []
+ },
+ {
+  "id": "st-restatement",
+  "question_type": "restatement",
+  "title_tr": "Yeniden Yazma / Anlamca En Yakın Cümle (68–71)",
+  "summary_tr": "Verilen cümlenin anlamını bozmadan başka şekilde ifade eden şıkkı bulursun. Cümleyi mantıksal parçalarına (neden–sonuç, karşıtlık, zaman, özne) ayır; şıklarda ilişki türü ya da bir ayrıntı değişmişse ele. Ana fikir benzer olsa bile bir bilginin değişmesi şıkkı yanlış yapar.",
+  "steps_md": "1. **Cümleyi parçala:** ana önerme, yan cümleler, bağlaç ilişkisi, zaman ve olasılık (`seems`, `may`).\n2. **Her şıkkı bu parçalarla kontrol et:**\n   - Bağlaç ilişkisi aynı mı? (`While … scoff` = `although … ridicule`)\n   - Özne ve nesne yer değiştirdi mi?\n   - Sayı, derece, olasılık (`most`, `some`, `appears`) aynı mı?\n3. **Ek bilgi eleme:** şıkta yeni bir bilgi (ör. 'ona yardım etti', 'daha da önemlisi') veya mantıksal çıkarım varsa ele.\n4. **Eksik bilgi eleme:** ana mesajı bırakan şıkları ele.\n5. **Eş anlamlıları tanı:** `scoff at` ≈ `ridicule/laugh at`, `assume` ≈ `believe`, `widely and effectively` ≈ `extensively and successfully`.\n6. **Kalan 2 şıkta** vurguyu (özne hangisi) ve bağlaç anlamını karşılaştır.",
+  "pitfalls_md": "- **Anlam aynı ama ilişki farklı:** neden ≠ zaman; karşıtlık ≠ ekleme.\n- **Süslü ve akıcı şık:** Daha 'iyi İngilizce' olan şık ana anlamı kaydırmış olabilir.\n- **Mantıksal çıkarım ekleme:** `helped him become accepted` gibi.\n- **Niceleyici değişimi:** `many`, `most`, `some`, `the oldest`, `one of the oldest`.\n- **Tersine çevirme:** `professional advertisers scoff` ↔ `praise` (karşı yön).",
+  "time_budget_sec": 100,
+  "worked_examples": []
+ },
+ {
+  "id": "st-paragraph-completion",
+  "question_type": "paragraph_completion",
+  "title_tr": "Paragraf Tamamlama (72–75)",
+  "summary_tr": "Paragrafta eksik bir cümleyi bulursun. Boşluğun öncesi ve sonrası iki ucu verir; doğru cümle ikisine de bağlanır (kavram, zamir, bağlaç, ilerleyiş). Önce sonrasındaki cümlenin neye dayandığına (`Thus`, `For example`, `he`) bak.",
+  "steps_md": "1. **Paragrafı oku ve ana fikri belirle.**\n2. **Boşluktan sonraki cümleye odaklan:** bir bağlaç (`Thus`, `For example`, `However`) veya zamir (`he`, `this`, `they`) var mı? Bu, boşluktaki cümlenin neyi vermesi gerektiğini söyler.\n3. **Boşluktan önceki cümleye bak:** Konu hangi noktada? Bir örnek veya bir görüş mü bekleniyor?\n4. **Köprü kur:** önceki ve sonraki cümleyi aralarındaki ilişkiyle yaz (örn. 'bazı uzmanlara göre doğuştan yatkınlık … → bu nedenle kalıtsal olabilir'). Bu boşluğun içeriği.\n5. **Şıkları ele:** konu dışı, paragrafın yönüne zıt, veya sonraki zamire/bağlaca bağlanamayan şıkları çıkar.\n6. **Zamir/özne takibi:** sonraki cümlede `he` varsa boşlukta o kişiden söz edilmeli.\n7. **Kalan iki şıkta** paragrafın genel mantığına (zaman sırası, neden–sonuç) bak.",
+  "pitfalls_md": "- **Konuyla ilgili ama yeri uygun olmayan cümle:** Doğru bilgiyi yanlış noktaya koymak.\n- **Sonraki cümledeki zamiri atlamak:** `he`, `this` boşluğa bağlanır.\n- **Aşırı genel şıklar:** Paragrafı özetleyen cümle gibi görünse de bağlantıyı kurmazsa yanlış.\n- **Zaman sıralamasını bozmak:** `Later, …` gibi bir ifade kronolojik sıra kurar.",
+  "time_budget_sec": 120,
+  "worked_examples": []
+ },
+ {
+  "id": "st-irrelevant-sentence",
+  "question_type": "irrelevant_sentence",
+  "title_tr": "Akışı Bozan Cümle (76–80)",
+  "summary_tr": "5 cümlelik bir paragrafta konudan veya akıştan sapan cümleyi bulursun. Önce paragrafın ana fikrini (birinci cümle) belirle; her cümlenin bu fikre ve komşu cümlelere bağlanıp bağlanmadığına bak. Aynı konuda ama bakış açısı, zaman veya kapsam değiştiren cümle genelde yabancıdır.",
+  "steps_md": "1. **Birinci cümleden konuyu çıkar** (kim/ne, hangi bakış?).\n2. **Her cümleyi sırayla test et:** (a) konuya bağlı mı, (b) önceki cümleye bağlı mı (zamir, bağlaç, tekrar eden kavram), (c) sonraki cümleye yol açıyor mu?\n3. **Ayrıntı ipuçları:** zaman kayması, farklı bölge/kişi, konunun yan dalı, ya da genel bilgi yerine ince bir tarihsel ayrıntı.\n4. **Zamir ve bağlaç zinciri:** `it`, `they`, `this`, `however`, `for example` neye bağlanıyor? Bağlantısı kopan cümle yabancıdır.\n5. **Aynı kelime tuzağı:** Konuyla aynı kelimeyi içeren ama bambaşka bir noktaya giden cümle olabilir.\n6. **Şüphelendiğin cümleyi çıkar ve paragrafı oku:** akış kendiliğinden düzeliyorsa doğrusu odur.\n7. Cümle numarasını (I–V) işaretlemeyi unutma.",
+  "pitfalls_md": "- **Konuyla ilgili olduğu için bırakmak:** İlgili ama paragrafın amacına hizmet etmeyen cümle yanlış olabilir.\n- **İlk ve son cümleyi dokunulmaz sanmak:** Yabancı cümle başta veya sonda da olabilir.\n- **Sayı/tarih ayrıntısına kanmak:** Ayrıntılı olması cümleyi ilgisiz yapmaz; paragrafın yönüne bak.\n- **Okuma yarım yapmak:** Paragrafın tamamını bitirmeden karar verme.",
+  "time_budget_sec": 80,
+  "worked_examples": []
+ }
+]

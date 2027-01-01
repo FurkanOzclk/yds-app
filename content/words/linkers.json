@@ -1,0 +1,5225 @@
+[
+ {
+  "id": "but",
+  "text": "but",
+  "function": "contrast",
+  "slot": "conjunction_clause",
+  "tr": [
+   "ama",
+   "fakat"
+  ],
+  "note": "iki cümleyi bağlar; 'not X but Y' = X değil Y",
+  "example_en": "Many species can survive the drought, but few can tolerate the heat.",
+  "example_tr": "Birçok tür kuraklığa dayanabiliyor ama çok azı sıcağa tahammül edebiliyor.",
+  "similar": [
+   "yet",
+   "however",
+   "whereas"
+  ],
+  "confused_with": [
+   "but also",
+   "except"
+  ],
+  "yds": {
+   "count": 379,
+   "exams": [
+    "2026-2",
+    "2026-1",
+    "2025-3",
+    "2025-2",
+    "2025-1",
+    "2024-2",
+    "2024-1",
+    "2023-2",
+    "2023-1",
+    "2022-2",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 16,
+   "as_answer": 8
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "while",
+  "text": "while",
+  "function": "contrast",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-irken (zaman)",
+   "oysa, -diği halde (karşıtlık)",
+   "-e rağmen"
+  ],
+  "note": "hem zaman hem karşıtlık/taviz bildirir; + cümle veya V-ing",
+  "example_en": "While urban populations are growing rapidly, rural areas are losing residents.",
+  "example_tr": "Kentsel nüfus hızla artarken kırsal bölgeler sakin kaybediyor.",
+  "similar": [
+   "whereas",
+   "although",
+   "whilst"
+  ],
+  "confused_with": [
+   "during",
+   "meanwhile"
+  ],
+  "yds": {
+   "count": 140,
+   "exams": [
+    "2026-1",
+    "2025-3",
+    "2025-2",
+    "2025-1",
+    "2024-2",
+    "2024-1",
+    "2023-2",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 13,
+   "as_answer": 7
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "however",
+  "text": "however",
+  "function": "contrast",
+  "slot": "adverb_sentence",
+  "tr": [
+   "ancak",
+   "fakat",
+   "bununla birlikte"
+  ],
+  "note": "cümle başında/ortasında, noktalı virgül veya nokta sonrası, ardından virgül; ayrıca 'however + sıfat' = ne kadar ... olursa olsun",
+  "example_en": "The treatment is effective; however, it is too expensive for most patients.",
+  "example_tr": "Tedavi etkili; ancak çoğu hasta için çok pahalı.",
+  "similar": [
+   "nevertheless",
+   "nonetheless",
+   "yet",
+   "but"
+  ],
+  "confused_with": [
+   "although",
+   "whereas",
+   "therefore"
+  ],
+  "yds": {
+   "count": 117,
+   "exams": [
+    "2026-2",
+    "2026-1",
+    "2025-2",
+    "2025-1",
+    "2024-2",
+    "2024-1",
+    "2023-2",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 10,
+   "as_answer": 5
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "rather-than",
+  "text": "rather than",
+  "function": "contrast",
+  "slot": "preposition_noun",
+  "tr": [
+   "-den ziyade",
+   "yerine"
+  ],
+  "note": "+ isim / yalın fiil / V-ing; paralel yapı",
+  "example_en": "Many patients prefer to manage pain with exercise rather than medication.",
+  "example_tr": "Birçok hasta ağrıyı ilaçtan ziyade egzersizle kontrol etmeyi tercih ediyor.",
+  "similar": [
+   "instead of",
+   "as opposed to"
+  ],
+  "confused_with": [
+   "other than",
+   "sooner than"
+  ],
+  "yds": {
+   "count": 58,
+   "exams": [
+    "2025-3",
+    "2025-2",
+    "2024-2",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 13,
+   "as_answer": 2
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "yet",
+  "text": "yet",
+  "function": "contrast",
+  "slot": "conjunction_clause",
+  "tr": [
+   "ama",
+   "yine de",
+   "henüz (olumsuz/soru)"
+  ],
+  "note": "bağlaç olarak 'and yet / , yet' = ama; zarf olarak 'henüz'",
+  "example_en": "The theory is simple, yet it explains a wide range of observations.",
+  "example_tr": "Kuram basit, ama çok çeşitli gözlemleri açıklıyor.",
+  "similar": [
+   "but",
+   "however",
+   "still"
+  ],
+  "confused_with": [
+   "already",
+   "still"
+  ],
+  "yds": {
+   "count": 35,
+   "exams": [
+    "2023-2",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2015-2"
+   ],
+   "as_option": 2,
+   "as_answer": 1
+  },
+  "priority": 1,
+  "score": 7.0,
+  "aliases": []
+ },
+ {
+  "id": "whereas",
+  "text": "whereas",
+  "function": "contrast",
+  "slot": "conjunction_clause",
+  "tr": [
+   "oysa",
+   "-diği halde",
+   "iken (karşıtlık)"
+  ],
+  "note": "iki olguyu karşılaştırır; + cümle",
+  "example_en": "Some birds migrate thousands of kilometres, whereas others never leave their home range.",
+  "example_tr": "Bazı kuşlar binlerce kilometre göç ederken diğerleri yaşadıkları bölgeden hiç ayrılmaz.",
+  "similar": [
+   "while",
+   "whilst",
+   "on the other hand"
+  ],
+  "confused_with": [
+   "although",
+   "whereby",
+   "however"
+  ],
+  "yds": {
+   "count": 26,
+   "exams": [
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 3,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 7.0,
+  "aliases": []
+ },
+ {
+  "id": "instead-of",
+  "text": "instead of",
+  "function": "contrast",
+  "slot": "preposition_noun",
+  "tr": [
+   "yerine"
+  ],
+  "note": "+ isim / V-ing",
+  "example_en": "Instead of building new roads, the city invested in public transport.",
+  "example_tr": "Şehir yeni yollar yapmak yerine toplu taşımaya yatırım yaptı.",
+  "similar": [
+   "rather than",
+   "in place of"
+  ],
+  "confused_with": [
+   "in spite of",
+   "instead"
+  ],
+  "yds": {
+   "count": 23,
+   "exams": [
+    "2023-2",
+    "2022-2",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 10,
+   "as_answer": 2
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "instead",
+  "text": "instead",
+  "function": "contrast",
+  "slot": "adverb_sentence",
+  "tr": [
+   "bunun yerine"
+  ],
+  "note": "cümle başı/sonu zarf",
+  "example_en": "The team did not repeat the experiment. Instead, they analysed existing records.",
+  "example_tr": "Ekip deneyi tekrarlamadı. Bunun yerine mevcut kayıtları analiz etti.",
+  "similar": [
+   "rather",
+   "alternatively"
+  ],
+  "confused_with": [
+   "instead of"
+  ],
+  "yds": {
+   "count": 18,
+   "exams": [
+    "2025-1",
+    "2023-2",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-2",
+    "2019-1",
+    "2018-1",
+    "2017-2",
+    "2017-1"
+   ],
+   "as_option": 9,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "unlike",
+  "text": "unlike",
+  "function": "contrast",
+  "slot": "preposition_noun",
+  "tr": [
+   "-den farklı olarak",
+   "-in aksine"
+  ],
+  "note": "+ isim/zamir",
+  "example_en": "Unlike most mammals, the platypus lays eggs.",
+  "example_tr": "Çoğu memeliden farklı olarak ornitorenk yumurta bırakır.",
+  "similar": [
+   "in contrast to",
+   "as opposed to"
+  ],
+  "confused_with": [
+   "like",
+   "alike",
+   "despite"
+  ],
+  "yds": {
+   "count": 17,
+   "exams": [
+    "2026-2",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2017-2",
+    "2017-1",
+    "2016-2"
+   ],
+   "as_option": 4,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 7.0,
+  "aliases": []
+ },
+ {
+  "id": "as-opposed-to",
+  "text": "as opposed to",
+  "function": "contrast",
+  "slot": "preposition_noun",
+  "tr": [
+   "-in aksine",
+   "-e karşılık"
+  ],
+  "note": "+ isim/V-ing",
+  "example_en": "The study focused on long-term effects, as opposed to immediate reactions.",
+  "example_tr": "Çalışma anlık tepkilerin aksine uzun vadeli etkilere odaklandı.",
+  "similar": [
+   "unlike",
+   "rather than",
+   "in contrast to"
+  ],
+  "confused_with": [
+   "opposite to"
+  ],
+  "yds": {
+   "count": 11,
+   "exams": [
+    "2022-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2016-2"
+   ],
+   "as_option": 8,
+   "as_answer": 2
+  },
+  "priority": 1,
+  "score": 6.0,
+  "aliases": []
+ },
+ {
+  "id": "in-contrast",
+  "text": "in contrast",
+  "function": "contrast",
+  "slot": "adverb_sentence",
+  "tr": [
+   "buna karşın",
+   "aksine"
+  ],
+  "note": "cümle başı + virgül; 'in contrast to/with + isim' edat",
+  "example_en": "Northern lakes froze early. In contrast, southern lakes stayed open all winter.",
+  "example_tr": "Kuzeydeki göller erken dondu. Buna karşın güneydeki göller bütün kış açık kaldı.",
+  "similar": [
+   "by contrast",
+   "conversely",
+   "on the other hand"
+  ],
+  "confused_with": [
+   "on the contrary",
+   "in comparison"
+  ],
+  "yds": {
+   "count": 8,
+   "exams": [
+    "2021-2",
+    "2021-1",
+    "2019-2",
+    "2019-1",
+    "2018-1",
+    "2015-2"
+   ],
+   "as_option": 4,
+   "as_answer": 1
+  },
+  "priority": 1,
+  "score": 5.0,
+  "aliases": []
+ },
+ {
+  "id": "on-the-contrary",
+  "text": "on the contrary",
+  "function": "contrast",
+  "slot": "adverb_sentence",
+  "tr": [
+   "aksine",
+   "tam tersine"
+  ],
+  "note": "önceki olumsuz/yanlış ifadeyi düzeltir",
+  "example_en": "The new policy did not reduce traffic; on the contrary, congestion increased.",
+  "example_tr": "Yeni politika trafiği azaltmadı; tam tersine tıkanıklık arttı.",
+  "similar": [
+   "rather",
+   "instead"
+  ],
+  "confused_with": [
+   "on the other hand",
+   "in contrast"
+  ],
+  "yds": {
+   "count": 8,
+   "exams": [
+    "2026-1",
+    "2025-2",
+    "2019-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2016-2"
+   ],
+   "as_option": 3,
+   "as_answer": 1
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "in-contrast-to",
+  "text": "in contrast to / with",
+  "function": "contrast",
+  "slot": "preposition_noun",
+  "tr": [
+   "-in aksine",
+   "-e kıyasla"
+  ],
+  "note": "+ isim",
+  "example_en": "In contrast to earlier findings, the new data show no link between diet and memory.",
+  "example_tr": "Önceki bulguların aksine yeni veriler diyet ile bellek arasında bir bağlantı göstermiyor.",
+  "similar": [
+   "unlike",
+   "as opposed to"
+  ],
+  "confused_with": [
+   "despite",
+   "in comparison with"
+  ],
+  "yds": {
+   "count": 5,
+   "exams": [
+    "2021-2",
+    "2021-1",
+    "2019-2",
+    "2015-2"
+   ],
+   "as_option": 4,
+   "as_answer": 1
+  },
+  "priority": 1,
+  "score": 6.0,
+  "aliases": []
+ },
+ {
+  "id": "conversely",
+  "text": "conversely",
+  "function": "contrast",
+  "slot": "adverb_sentence",
+  "tr": [
+   "tersine",
+   "bunun tam tersi olarak"
+  ],
+  "note": "ters yöndeki ilişkiyi verir",
+  "example_en": "Higher temperatures speed up the reaction; conversely, cooling slows it down.",
+  "example_tr": "Yüksek sıcaklıklar tepkimeyi hızlandırır; tersine soğutma onu yavaşlatır.",
+  "similar": [
+   "in contrast",
+   "on the other hand"
+  ],
+  "confused_with": [
+   "consequently",
+   "on the contrary"
+  ],
+  "yds": {
+   "count": 3,
+   "exams": [
+    "2025-3",
+    "2019-1",
+    "2018-1"
+   ],
+   "as_option": 2,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 6.0,
+  "aliases": []
+ },
+ {
+  "id": "on-the-other-hand",
+  "text": "on the other hand",
+  "function": "contrast",
+  "slot": "adverb_sentence",
+  "tr": [
+   "öte yandan",
+   "diğer taraftan"
+  ],
+  "note": "cümle başı/ortası + virgül",
+  "example_en": "Solar power is clean. On the other hand, it depends heavily on the weather.",
+  "example_tr": "Güneş enerjisi temizdir. Öte yandan büyük ölçüde hava koşullarına bağlıdır.",
+  "similar": [
+   "in contrast",
+   "conversely",
+   "whereas"
+  ],
+  "confused_with": [
+   "on the contrary",
+   "in addition"
+  ],
+  "yds": {
+   "count": 14,
+   "exams": [
+    "2024-1",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2015-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 4.5,
+  "aliases": []
+ },
+ {
+  "id": "alternatively",
+  "text": "alternatively",
+  "function": "contrast",
+  "slot": "adverb_sentence",
+  "tr": [
+   "alternatif olarak",
+   "ya da"
+  ],
+  "note": "başka bir seçenek sunar",
+  "example_en": "Patients can visit the clinic; alternatively, they can consult a doctor online.",
+  "example_tr": "Hastalar kliniğe gidebilir; alternatif olarak bir doktora çevrimiçi danışabilirler.",
+  "similar": [
+   "instead",
+   "otherwise"
+  ],
+  "confused_with": [
+   "accordingly"
+  ],
+  "yds": {
+   "count": 2,
+   "exams": [
+    "2021-1",
+    "2019-2"
+   ],
+   "as_option": 1,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 4.0,
+  "aliases": []
+ },
+ {
+  "id": "by-contrast",
+  "text": "by contrast",
+  "function": "contrast",
+  "slot": "adverb_sentence",
+  "tr": [
+   "buna karşılık",
+   "kıyasla"
+  ],
+  "note": "cümle başı + virgül",
+  "example_en": "Wealthy households spend little on food. By contrast, poor families spend most of their income on it.",
+  "example_tr": "Varlıklı haneler yiyeceğe az harcıyor. Buna karşılık yoksul aileler gelirlerinin çoğunu buna harcıyor.",
+  "similar": [
+   "in contrast",
+   "conversely"
+  ],
+  "confused_with": [
+   "by comparison"
+  ],
+  "yds": {
+   "count": 2,
+   "exams": [
+    "2020-1",
+    "2019-1"
+   ],
+   "as_option": 1,
+   "as_answer": 1
+  },
+  "priority": 2,
+  "score": 4.0,
+  "aliases": []
+ },
+ {
+  "id": "rather",
+  "text": "rather",
+  "function": "contrast",
+  "slot": "adverb_sentence",
+  "tr": [
+   "bilakis",
+   "daha doğrusu",
+   "oldukça"
+  ],
+  "note": "olumsuz cümleden sonra 'bilakis'",
+  "example_en": "The problem is not a lack of food; rather, it is unequal distribution.",
+  "example_tr": "Sorun gıda eksikliği değil; daha doğrusu eşitsiz dağılımdır.",
+  "similar": [
+   "on the contrary",
+   "instead"
+  ],
+  "confused_with": [
+   "rather than"
+  ],
+  "yds": {
+   "count": 0,
+   "exams": [],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 0,
+  "aliases": []
+ },
+ {
+  "id": "although",
+  "text": "although",
+  "function": "concession",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-e rağmen",
+   "-diği halde",
+   "gerçi"
+  ],
+  "note": "+ tam cümle (özne + yüklem)",
+  "example_en": "Although the drug reduced symptoms, it did not slow the progress of the disease.",
+  "example_tr": "İlaç belirtileri azaltmasına rağmen hastalığın ilerleyişini yavaşlatmadı.",
+  "similar": [
+   "though",
+   "even though",
+   "while",
+   "whereas"
+  ],
+  "confused_with": [
+   "despite",
+   "in spite of",
+   "however",
+   "even if"
+  ],
+  "yds": {
+   "count": 150,
+   "exams": [
+    "2026-2",
+    "2025-3",
+    "2025-1",
+    "2024-2",
+    "2023-2",
+    "2023-1",
+    "2022-2",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 18,
+   "as_answer": 9
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "though",
+  "text": "though",
+  "function": "concession",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-e rağmen",
+   "yine de (cümle sonunda)"
+  ],
+  "note": "+ cümle; cümle sonunda zarf olarak 'yine de'",
+  "example_en": "Though the sample was small, the results were consistent with earlier studies.",
+  "example_tr": "Örneklem küçük olsa da sonuçlar önceki çalışmalarla tutarlıydı.",
+  "similar": [
+   "although",
+   "even though"
+  ],
+  "confused_with": [
+   "despite",
+   "as though"
+  ],
+  "yds": {
+   "count": 93,
+   "exams": [
+    "2026-1",
+    "2025-2",
+    "2025-1",
+    "2024-2",
+    "2023-1",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 14,
+   "as_answer": 8
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "despite",
+  "text": "despite",
+  "function": "concession",
+  "slot": "preposition_noun",
+  "tr": [
+   "-e rağmen"
+  ],
+  "note": "+ isim / V-ing / the fact that (despite of YANLIŞ)",
+  "example_en": "Despite its small size, the device can store a vast amount of data.",
+  "example_tr": "Küçük boyutuna rağmen cihaz çok büyük miktarda veri depolayabiliyor.",
+  "similar": [
+   "in spite of",
+   "notwithstanding",
+   "regardless of"
+  ],
+  "confused_with": [
+   "although",
+   "however",
+   "due to"
+  ],
+  "yds": {
+   "count": 49,
+   "exams": [
+    "2025-2",
+    "2024-2",
+    "2024-1",
+    "2023-2",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 8,
+   "as_answer": 4
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "even-though",
+  "text": "even though",
+  "function": "concession",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-diği halde",
+   "-mesine rağmen"
+  ],
+  "note": "+ gerçek olgu bildiren cümle (although'dan daha vurgulu)",
+  "example_en": "Even though the region receives little rain, farmers manage to grow several crops a year.",
+  "example_tr": "Bölge az yağış almasına rağmen çiftçiler yılda birkaç ürün yetiştirmeyi başarıyor.",
+  "similar": [
+   "although",
+   "though"
+  ],
+  "confused_with": [
+   "even if",
+   "even so"
+  ],
+  "yds": {
+   "count": 49,
+   "exams": [
+    "2026-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 9,
+   "as_answer": 7
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "even-if",
+  "text": "even if",
+  "function": "concession",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-se bile",
+   "-sa dahi"
+  ],
+  "note": "+ varsayımsal koşul cümlesi",
+  "example_en": "Even if emissions stopped today, global temperatures would keep rising for decades.",
+  "example_tr": "Emisyonlar bugün dursa bile küresel sıcaklıklar onlarca yıl artmaya devam ederdi.",
+  "similar": [
+   "whether or not"
+  ],
+  "confused_with": [
+   "even though",
+   "only if"
+  ],
+  "yds": {
+   "count": 44,
+   "exams": [
+    "2025-1",
+    "2024-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 8,
+   "as_answer": 2
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "in-spite-of",
+  "text": "in spite of",
+  "function": "concession",
+  "slot": "preposition_noun",
+  "tr": [
+   "-e rağmen"
+  ],
+  "note": "+ isim / V-ing",
+  "example_en": "In spite of decades of research, the origin of the virus remains unclear.",
+  "example_tr": "Onlarca yıllık araştırmaya rağmen virüsün kökeni belirsizliğini koruyor.",
+  "similar": [
+   "despite",
+   "notwithstanding"
+  ],
+  "confused_with": [
+   "although",
+   "instead of"
+  ],
+  "yds": {
+   "count": 18,
+   "exams": [
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-1",
+    "2017-2",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 7,
+   "as_answer": 1
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "regardless-of",
+  "text": "regardless of",
+  "function": "concession",
+  "slot": "preposition_noun",
+  "tr": [
+   "-den bağımsız olarak",
+   "-e bakılmaksızın"
+  ],
+  "note": "+ isim / wh- yan cümle",
+  "example_en": "The vaccine is offered to all residents regardless of their age or income.",
+  "example_tr": "Aşı, yaş ya da gelirlerine bakılmaksızın tüm sakinlere sunuluyor.",
+  "similar": [
+   "irrespective of",
+   "no matter"
+  ],
+  "confused_with": [
+   "despite",
+   "with regard to"
+  ],
+  "yds": {
+   "count": 17,
+   "exams": [
+    "2023-2",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1"
+   ],
+   "as_option": 5,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "nevertheless",
+  "text": "nevertheless",
+  "function": "concession",
+  "slot": "adverb_sentence",
+  "tr": [
+   "yine de",
+   "buna rağmen"
+  ],
+  "note": "önceki cümleye rağmen bir sonuç; cümle başı + virgül",
+  "example_en": "The evidence is limited. Nevertheless, most experts accept the hypothesis.",
+  "example_tr": "Kanıtlar sınırlı. Yine de uzmanların çoğu hipotezi kabul ediyor.",
+  "similar": [
+   "nonetheless",
+   "even so",
+   "still",
+   "however"
+  ],
+  "confused_with": [
+   "therefore",
+   "notwithstanding",
+   "moreover"
+  ],
+  "yds": {
+   "count": 10,
+   "exams": [
+    "2021-2",
+    "2020-1",
+    "2019-3",
+    "2019-1",
+    "2018-3",
+    "2017-2",
+    "2017-1",
+    "2015-2"
+   ],
+   "as_option": 1,
+   "as_answer": 1
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "even-so",
+  "text": "even so",
+  "function": "concession",
+  "slot": "adverb_sentence",
+  "tr": [
+   "öyle olsa bile",
+   "yine de"
+  ],
+  "note": "cümle başı + virgül",
+  "example_en": "The model has several weaknesses. Even so, it predicts rainfall better than older methods.",
+  "example_tr": "Modelin birkaç zayıf yönü var. Öyle olsa bile yağışı eski yöntemlerden daha iyi tahmin ediyor.",
+  "similar": [
+   "nevertheless",
+   "nonetheless",
+   "still"
+  ],
+  "confused_with": [
+   "even though",
+   "even if"
+  ],
+  "yds": {
+   "count": 6,
+   "exams": [
+    "2021-1",
+    "2020-1",
+    "2019-2",
+    "2019-1"
+   ],
+   "as_option": 3,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 6.0,
+  "aliases": []
+ },
+ {
+  "id": "nonetheless",
+  "text": "nonetheless",
+  "function": "concession",
+  "slot": "adverb_sentence",
+  "tr": [
+   "yine de",
+   "buna rağmen"
+  ],
+  "note": "nevertheless ile aynı",
+  "example_en": "The journey was dangerous; nonetheless, thousands of migrants attempted it each year.",
+  "example_tr": "Yolculuk tehlikeliydi; yine de her yıl binlerce göçmen bunu denedi.",
+  "similar": [
+   "nevertheless",
+   "even so",
+   "still"
+  ],
+  "confused_with": [
+   "consequently",
+   "otherwise"
+  ],
+  "yds": {
+   "count": 1,
+   "exams": [
+    "2026-2"
+   ],
+   "as_option": 1,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 5.0,
+  "aliases": []
+ },
+ {
+  "id": "no-matter",
+  "text": "no matter (how/what/where...)",
+  "function": "concession",
+  "slot": "conjunction_clause",
+  "tr": [
+   "ne kadar ... -se -sin",
+   "her ne ... olursa olsun"
+  ],
+  "note": "+ wh- kelimesi + cümle",
+  "example_en": "No matter how carefully the experiment is designed, some error is unavoidable.",
+  "example_tr": "Deney ne kadar dikkatli tasarlanırsa tasarlansın, bir miktar hata kaçınılmazdır.",
+  "similar": [
+   "however (+ sıfat)",
+   "whatever",
+   "regardless of"
+  ],
+  "confused_with": [
+   "even if"
+  ],
+  "yds": {
+   "count": 13,
+   "exams": [
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-2",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 3,
+  "aliases": []
+ },
+ {
+  "id": "still",
+  "text": "still",
+  "function": "concession",
+  "slot": "adverb_sentence",
+  "tr": [
+   "yine de",
+   "hâlâ"
+  ],
+  "note": "cümle başında 'yine de'; cümle içinde 'hâlâ'",
+  "example_en": "The plan was risky. Still, the committee decided to go ahead with it.",
+  "example_tr": "Plan riskliydi. Yine de komite onu uygulamaya karar verdi.",
+  "similar": [
+   "nevertheless",
+   "even so"
+  ],
+  "confused_with": [
+   "yet"
+  ],
+  "yds": {
+   "count": 4,
+   "exams": [
+    "2026-1",
+    "2021-2",
+    "2020-1",
+    "2018-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 3.5,
+  "aliases": []
+ },
+ {
+  "id": "irrespective-of",
+  "text": "irrespective of",
+  "function": "concession",
+  "slot": "preposition_noun",
+  "tr": [
+   "-e bakılmaksızın",
+   "-den bağımsız olarak"
+  ],
+  "note": "+ isim / wh- yan cümle",
+  "example_en": "Every applicant is assessed by the same criteria, irrespective of nationality.",
+  "example_tr": "Her aday, uyruğuna bakılmaksızın aynı ölçütlerle değerlendirilir.",
+  "similar": [
+   "regardless of"
+  ],
+  "confused_with": [
+   "in respect of"
+  ],
+  "yds": {
+   "count": 1,
+   "exams": [
+    "2019-1"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 1,
+  "aliases": []
+ },
+ {
+  "id": "notwithstanding",
+  "text": "notwithstanding",
+  "function": "concession",
+  "slot": "preposition_noun",
+  "tr": [
+   "-e rağmen",
+   "-e karşın"
+  ],
+  "note": "+ isim (resmi); isimden sonra da gelebilir",
+  "example_en": "Notwithstanding these limitations, the study offers valuable insights into urban poverty.",
+  "example_tr": "Bu sınırlılıklara rağmen çalışma kentsel yoksulluğa dair değerli bilgiler sunuyor.",
+  "similar": [
+   "despite",
+   "in spite of"
+  ],
+  "confused_with": [
+   "nevertheless"
+  ],
+  "yds": {
+   "count": 0,
+   "exams": [],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 1.5,
+  "aliases": []
+ },
+ {
+  "id": "as-cause",
+  "text": "as",
+  "function": "cause",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-diği için",
+   "-dikçe",
+   "-iken",
+   "gibi"
+  ],
+  "note": "çok anlamlı: sebep, zaman, oran (as ... -dikçe), benzerlik",
+  "example_en": "As the population ages, demand for health care will increase.",
+  "example_tr": "Nüfus yaşlandıkça sağlık hizmetlerine olan talep artacak.",
+  "similar": [
+   "since",
+   "because",
+   "while"
+  ],
+  "confused_with": [
+   "like",
+   "as if",
+   "such as"
+  ],
+  "yds": {
+   "count": 230,
+   "exams": [
+    "2026-2",
+    "2026-1",
+    "2025-3",
+    "2025-2",
+    "2025-1",
+    "2024-2",
+    "2024-1",
+    "2023-2",
+    "2023-1",
+    "2022-2",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 8,
+   "as_answer": 2
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "because",
+  "text": "because",
+  "function": "cause",
+  "slot": "conjunction_clause",
+  "tr": [
+   "çünkü",
+   "-diği için"
+  ],
+  "note": "+ cümle",
+  "example_en": "The bridge was closed because engineers found cracks in its supports.",
+  "example_tr": "Mühendisler destek ayaklarında çatlaklar bulduğu için köprü kapatıldı.",
+  "similar": [
+   "since",
+   "as",
+   "for",
+   "given that"
+  ],
+  "confused_with": [
+   "because of",
+   "so that"
+  ],
+  "yds": {
+   "count": 215,
+   "exams": [
+    "2026-1",
+    "2025-3",
+    "2025-2",
+    "2025-1",
+    "2024-2",
+    "2024-1",
+    "2023-2",
+    "2023-1",
+    "2022-2",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 17,
+   "as_answer": 7
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "since",
+  "text": "since",
+  "function": "cause",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-diği için (sebep)",
+   "-den beri (zaman)"
+  ],
+  "note": "sebep: + cümle; zaman: + tarih/cümle, ana cümlede perfect",
+  "example_en": "Since the samples were contaminated, the results had to be discarded.",
+  "example_tr": "Örnekler kirlendiği için sonuçlar çöpe atılmak zorunda kalındı.",
+  "similar": [
+   "as",
+   "because",
+   "given that",
+   "seeing that"
+  ],
+  "confused_with": [
+   "for (süre)",
+   "from"
+  ],
+  "yds": {
+   "count": 122,
+   "exams": [
+    "2026-2",
+    "2026-1",
+    "2025-3",
+    "2025-1",
+    "2024-2",
+    "2022-2",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 10,
+   "as_answer": 3
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "due-to",
+  "text": "due to",
+  "function": "cause",
+  "slot": "preposition_noun",
+  "tr": [
+   "-den dolayı",
+   "nedeniyle"
+  ],
+  "note": "+ isim; 'be due to + V' = -mesi bekleniyor",
+  "example_en": "Crop yields fell sharply due to the prolonged drought.",
+  "example_tr": "Uzun süren kuraklık nedeniyle ürün verimi keskin bir şekilde düştü.",
+  "similar": [
+   "owing to",
+   "because of",
+   "on account of"
+  ],
+  "confused_with": [
+   "despite",
+   "thanks to",
+   "in order to"
+  ],
+  "yds": {
+   "count": 72,
+   "exams": [
+    "2026-2",
+    "2025-2",
+    "2025-1",
+    "2024-1",
+    "2023-2",
+    "2023-1",
+    "2022-2",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 12,
+   "as_answer": 6
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "because-of",
+  "text": "because of",
+  "function": "cause",
+  "slot": "preposition_noun",
+  "tr": [
+   "-den dolayı",
+   "yüzünden"
+  ],
+  "note": "+ isim / V-ing",
+  "example_en": "Many flights were cancelled because of the volcanic ash cloud.",
+  "example_tr": "Volkanik kül bulutu yüzünden birçok uçuş iptal edildi.",
+  "similar": [
+   "due to",
+   "owing to",
+   "on account of",
+   "as a result of"
+  ],
+  "confused_with": [
+   "because",
+   "thanks to"
+  ],
+  "yds": {
+   "count": 43,
+   "exams": [
+    "2025-2",
+    "2025-1",
+    "2024-1",
+    "2023-2",
+    "2023-1",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 7,
+   "as_answer": 3
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "thanks-to",
+  "text": "thanks to",
+  "function": "cause",
+  "slot": "preposition_noun",
+  "tr": [
+   "sayesinde"
+  ],
+  "note": "+ isim (genelde olumlu sonuç)",
+  "example_en": "Thanks to early diagnosis, the survival rate has improved considerably.",
+  "example_tr": "Erken teşhis sayesinde hayatta kalma oranı önemli ölçüde arttı.",
+  "similar": [
+   "owing to",
+   "because of"
+  ],
+  "confused_with": [
+   "due to (olumsuz da olabilir)",
+   "in spite of"
+  ],
+  "yds": {
+   "count": 41,
+   "exams": [
+    "2023-2",
+    "2022-2",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 8,
+   "as_answer": 5
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "as-a-result-of",
+  "text": "as a result of",
+  "function": "cause",
+  "slot": "preposition_noun",
+  "tr": [
+   "-in sonucu olarak"
+  ],
+  "note": "+ isim",
+  "example_en": "Thousands of homes were damaged as a result of the flood.",
+  "example_tr": "Selin sonucu olarak binlerce ev hasar gördü.",
+  "similar": [
+   "because of",
+   "due to",
+   "in consequence of"
+  ],
+  "confused_with": [
+   "as a result"
+  ],
+  "yds": {
+   "count": 24,
+   "exams": [
+    "2024-2",
+    "2023-1",
+    "2022-2",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2017-2",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 6,
+   "as_answer": 2
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "given-that",
+  "text": "given that",
+  "function": "cause",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-diği göz önüne alınırsa",
+   "-diğine göre"
+  ],
+  "note": "+ cümle",
+  "example_en": "Given that resources are limited, priorities must be set carefully.",
+  "example_tr": "Kaynakların sınırlı olduğu göz önüne alınırsa öncelikler dikkatle belirlenmelidir.",
+  "similar": [
+   "since",
+   "seeing that",
+   "considering that",
+   "now that"
+  ],
+  "confused_with": [
+   "provided that"
+  ],
+  "yds": {
+   "count": 24,
+   "exams": [
+    "2025-2",
+    "2024-2",
+    "2024-1",
+    "2023-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-1",
+    "2016-2"
+   ],
+   "as_option": 7,
+   "as_answer": 1
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "now-that",
+  "text": "now that",
+  "function": "cause",
+  "slot": "conjunction_clause",
+  "tr": [
+   "madem ki",
+   "artık ... -diğine göre"
+  ],
+  "note": "+ cümle (yeni durum)",
+  "example_en": "Now that the data are available online, researchers worldwide can use them.",
+  "example_tr": "Veriler artık çevrimiçi erişilebilir olduğuna göre dünyanın her yerindeki araştırmacılar onları kullanabilir.",
+  "similar": [
+   "since",
+   "seeing that",
+   "given that"
+  ],
+  "confused_with": [
+   "so that",
+   "only if"
+  ],
+  "yds": {
+   "count": 7,
+   "exams": [
+    "2021-2",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2"
+   ],
+   "as_option": 5,
+   "as_answer": 1
+  },
+  "priority": 1,
+  "score": 6.0,
+  "aliases": []
+ },
+ {
+  "id": "owing-to",
+  "text": "owing to",
+  "function": "cause",
+  "slot": "preposition_noun",
+  "tr": [
+   "-den dolayı",
+   "yüzünden"
+  ],
+  "note": "+ isim (resmi)",
+  "example_en": "Owing to rising costs, the project was postponed indefinitely.",
+  "example_tr": "Artan maliyetler yüzünden proje süresiz olarak ertelendi.",
+  "similar": [
+   "due to",
+   "because of"
+  ],
+  "confused_with": [
+   "owing"
+  ],
+  "yds": {
+   "count": 4,
+   "exams": [
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2016-2"
+   ],
+   "as_option": 2,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 6.0,
+  "aliases": []
+ },
+ {
+  "id": "in-that",
+  "text": "in that",
+  "function": "cause",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-mesi bakımından",
+   "şu açıdan ki"
+  ],
+  "note": "+ cümle; neyi açıklar",
+  "example_en": "The study is unique in that it followed participants for forty years.",
+  "example_tr": "Çalışma, katılımcıları kırk yıl boyunca izlemesi bakımından benzersiz.",
+  "similar": [
+   "because"
+  ],
+  "confused_with": [
+   "so that",
+   "in order that"
+  ],
+  "yds": {
+   "count": 6,
+   "exams": [
+    "2021-2",
+    "2021-1",
+    "2019-1",
+    "2018-3",
+    "2017-1",
+    "2016-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 2.5,
+  "aliases": []
+ },
+ {
+  "id": "on-account-of",
+  "text": "on account of",
+  "function": "cause",
+  "slot": "preposition_noun",
+  "tr": [
+   "-den dolayı",
+   "sebebiyle"
+  ],
+  "note": "+ isim",
+  "example_en": "The species is protected on account of its declining numbers.",
+  "example_tr": "Tür, azalan sayısı sebebiyle koruma altında.",
+  "similar": [
+   "because of",
+   "due to"
+  ],
+  "confused_with": [
+   "take into account",
+   "account for"
+  ],
+  "yds": {
+   "count": 1,
+   "exams": [
+    "2021-1"
+   ],
+   "as_option": 1,
+   "as_answer": 1
+  },
+  "priority": 2,
+  "score": 3.5,
+  "aliases": []
+ },
+ {
+  "id": "seeing-that",
+  "text": "seeing that",
+  "function": "cause",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-diğine göre",
+   "madem"
+  ],
+  "note": "+ cümle",
+  "example_en": "Seeing that the trial was successful, the hospital will adopt the method.",
+  "example_tr": "Deneme başarılı olduğuna göre hastane yöntemi benimseyecek.",
+  "similar": [
+   "given that",
+   "since",
+   "now that"
+  ],
+  "confused_with": [
+   "so that"
+  ],
+  "yds": {
+   "count": 1,
+   "exams": [
+    "2022-1"
+   ],
+   "as_option": 1,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 3.5,
+  "aliases": []
+ },
+ {
+  "id": "for-cause",
+  "text": "for",
+  "function": "cause",
+  "slot": "conjunction_clause",
+  "tr": [
+   "çünkü (edebi)"
+  ],
+  "note": "virgülden sonra + cümle; resmi/edebi",
+  "example_en": "The explorers turned back, for their supplies were running low.",
+  "example_tr": "Kâşifler geri döndü, çünkü erzakları azalıyordu.",
+  "similar": [
+   "because",
+   "since"
+  ],
+  "confused_with": [
+   "for (edat)"
+  ],
+  "yds": {
+   "count": 0,
+   "exams": [],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 0,
+  "aliases": []
+ },
+ {
+  "id": "therefore",
+  "text": "therefore",
+  "function": "result",
+  "slot": "adverb_sentence",
+  "tr": [
+   "bu nedenle",
+   "dolayısıyla"
+  ],
+  "note": "cümle başı/ortası + virgül",
+  "example_en": "The sample was small; therefore, the findings cannot be generalised.",
+  "example_tr": "Örneklem küçüktü; bu nedenle bulgular genellenemez.",
+  "similar": [
+   "thus",
+   "hence",
+   "consequently",
+   "accordingly"
+  ],
+  "confused_with": [
+   "however",
+   "moreover",
+   "because"
+  ],
+  "yds": {
+   "count": 43,
+   "exams": [
+    "2026-2",
+    "2026-1",
+    "2025-2",
+    "2025-1",
+    "2024-1",
+    "2023-1",
+    "2022-2",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 9,
+   "as_answer": 3
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "thus",
+  "text": "thus",
+  "function": "result",
+  "slot": "adverb_sentence",
+  "tr": [
+   "böylece",
+   "bu yüzden",
+   "bu şekilde"
+  ],
+  "note": "+ cümle veya 'thus + V-ing' (böylece ...)",
+  "example_en": "Trees absorb carbon dioxide, thus helping to slow climate change.",
+  "example_tr": "Ağaçlar karbondioksiti emer ve böylece iklim değişikliğini yavaşlatmaya yardımcı olur.",
+  "similar": [
+   "therefore",
+   "hence",
+   "thereby"
+  ],
+  "confused_with": [
+   "thus far",
+   "though"
+  ],
+  "yds": {
+   "count": 40,
+   "exams": [
+    "2025-3",
+    "2025-1",
+    "2023-2",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 3,
+   "as_answer": 2
+  },
+  "priority": 1,
+  "score": 7.0,
+  "aliases": []
+ },
+ {
+  "id": "as-a-result",
+  "text": "as a result",
+  "function": "result",
+  "slot": "adverb_sentence",
+  "tr": [
+   "sonuç olarak",
+   "bunun sonucunda"
+  ],
+  "note": "cümle başı + virgül; 'as a result of + isim' sebep bildirir",
+  "example_en": "Factories closed. As a result, thousands of workers lost their jobs.",
+  "example_tr": "Fabrikalar kapandı. Bunun sonucunda binlerce işçi işini kaybetti.",
+  "similar": [
+   "consequently",
+   "therefore"
+  ],
+  "confused_with": [
+   "as a result of"
+  ],
+  "yds": {
+   "count": 35,
+   "exams": [
+    "2026-2",
+    "2026-1",
+    "2025-3",
+    "2025-2",
+    "2024-2",
+    "2023-1",
+    "2022-2",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-1",
+    "2017-2",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 9,
+   "as_answer": 3
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "such-that",
+  "text": "such ... that",
+  "function": "result",
+  "slot": "correlative",
+  "tr": [
+   "öyle ... ki",
+   "o kadar ... ki"
+  ],
+  "note": "such + (a) + sıfat + isim + that",
+  "example_en": "It was such a severe winter that many birds failed to survive.",
+  "example_tr": "O kadar sert bir kıştı ki birçok kuş hayatta kalamadı.",
+  "similar": [
+   "so ... that"
+  ],
+  "confused_with": [
+   "such as"
+  ],
+  "yds": {
+   "count": 31,
+   "exams": [
+    "2026-2",
+    "2024-2",
+    "2023-1",
+    "2022-2",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2017-2",
+    "2015-2"
+   ],
+   "as_option": 7,
+   "as_answer": 2
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "accordingly",
+  "text": "accordingly",
+  "function": "result",
+  "slot": "adverb_sentence",
+  "tr": [
+   "buna göre",
+   "dolayısıyla",
+   "ona uygun olarak"
+  ],
+  "note": "cümle başı 'bu nedenle'; fiilden sonra 'uygun şekilde'",
+  "example_en": "Energy prices rose sharply; accordingly, households cut their consumption.",
+  "example_tr": "Enerji fiyatları keskin şekilde yükseldi; buna göre haneler tüketimlerini azalttı.",
+  "similar": [
+   "consequently",
+   "therefore"
+  ],
+  "confused_with": [
+   "according to",
+   "alternatively"
+  ],
+  "yds": {
+   "count": 5,
+   "exams": [
+    "2026-2",
+    "2021-2",
+    "2017-2",
+    "2017-1",
+    "2015-2"
+   ],
+   "as_option": 2,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 6.0,
+  "aliases": []
+ },
+ {
+  "id": "consequently",
+  "text": "consequently",
+  "function": "result",
+  "slot": "adverb_sentence",
+  "tr": [
+   "sonuç olarak",
+   "bunun sonucunda"
+  ],
+  "note": "cümle başı + virgül",
+  "example_en": "The river was dammed; consequently, fish could no longer reach their spawning grounds.",
+  "example_tr": "Nehre baraj yapıldı; bunun sonucunda balıklar artık üreme alanlarına ulaşamadı.",
+  "similar": [
+   "as a result",
+   "therefore",
+   "accordingly"
+  ],
+  "confused_with": [
+   "conversely",
+   "subsequently"
+  ],
+  "yds": {
+   "count": 4,
+   "exams": [
+    "2020-1",
+    "2018-3",
+    "2018-2",
+    "2017-2"
+   ],
+   "as_option": 1,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 6.0,
+  "aliases": []
+ },
+ {
+  "id": "so",
+  "text": "so",
+  "function": "result",
+  "slot": "conjunction_clause",
+  "tr": [
+   "bu yüzden",
+   "o yüzden"
+  ],
+  "note": "', so + cümle' = sonuç; 'so that' = amaç",
+  "example_en": "The road was flooded, so the convoy had to take a longer route.",
+  "example_tr": "Yol sel altındaydı, bu yüzden konvoy daha uzun bir güzergâh kullanmak zorunda kaldı.",
+  "similar": [
+   "therefore",
+   "thus"
+  ],
+  "confused_with": [
+   "so that",
+   "such that"
+  ],
+  "yds": {
+   "count": 51,
+   "exams": [
+    "2026-1",
+    "2025-3",
+    "2023-2",
+    "2023-1",
+    "2022-2",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 3,
+  "aliases": []
+ },
+ {
+  "id": "so-that-result",
+  "text": "so ... that",
+  "function": "result",
+  "slot": "correlative",
+  "tr": [
+   "o kadar ... ki"
+  ],
+  "note": "so + sıfat/zarf + that + cümle",
+  "example_en": "The signal was so weak that the receiver could not detect it.",
+  "example_tr": "Sinyal o kadar zayıftı ki alıcı onu algılayamadı.",
+  "similar": [
+   "such ... that",
+   "too ... to"
+  ],
+  "confused_with": [
+   "so that (amaç)"
+  ],
+  "yds": {
+   "count": 10,
+   "exams": [
+    "2026-2",
+    "2021-2",
+    "2019-3",
+    "2019-2",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 4.0,
+  "aliases": []
+ },
+ {
+  "id": "too-to",
+  "text": "too ... to",
+  "function": "result",
+  "slot": "correlative",
+  "tr": [
+   "-emeyecek kadar ..."
+  ],
+  "note": "too + sıfat + (for sb) + to V",
+  "example_en": "The particles are too small to be seen with an ordinary microscope.",
+  "example_tr": "Parçacıklar sıradan bir mikroskopla görülemeyecek kadar küçük.",
+  "similar": [
+   "so ... that ... not"
+  ],
+  "confused_with": [
+   "enough to"
+  ],
+  "yds": {
+   "count": 10,
+   "exams": [
+    "2025-2",
+    "2024-1",
+    "2023-1",
+    "2021-2",
+    "2021-1",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2015-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 2.5,
+  "aliases": []
+ },
+ {
+  "id": "hence",
+  "text": "hence",
+  "function": "result",
+  "slot": "adverb_sentence",
+  "tr": [
+   "bu yüzden",
+   "dolayısıyla",
+   "bundan dolayı"
+  ],
+  "note": "cümle veya isimden önce gelebilir (hence the name)",
+  "example_en": "The material is light and strong, hence its popularity in aircraft design.",
+  "example_tr": "Malzeme hafif ve dayanıklı; uçak tasarımındaki popülerliği bundan kaynaklanıyor.",
+  "similar": [
+   "therefore",
+   "thus",
+   "consequently"
+  ],
+  "confused_with": [
+   "whence",
+   "henceforth"
+  ],
+  "yds": {
+   "count": 4,
+   "exams": [
+    "2019-3",
+    "2019-2",
+    "2018-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 3.5,
+  "aliases": []
+ },
+ {
+  "id": "thereby",
+  "text": "thereby",
+  "function": "result",
+  "slot": "adverb_sentence",
+  "tr": [
+   "böylece",
+   "bu sayede"
+  ],
+  "note": "genelde 'thereby + V-ing'",
+  "example_en": "The firm automated production, thereby reducing costs by twenty percent.",
+  "example_tr": "Firma üretimi otomatikleştirdi ve böylece maliyetleri yüzde yirmi düşürdü.",
+  "similar": [
+   "thus",
+   "in this way"
+  ],
+  "confused_with": [
+   "whereby",
+   "therefore"
+  ],
+  "yds": {
+   "count": 2,
+   "exams": [
+    "2018-2",
+    "2015-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 3.0,
+  "aliases": []
+ },
+ {
+  "id": "so-that",
+  "text": "so that",
+  "function": "purpose",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-sin diye",
+   "-mesi için"
+  ],
+  "note": "+ cümle (genelde can/could/will/would ile)",
+  "example_en": "The data were anonymised so that participants could not be identified.",
+  "example_tr": "Katılımcılar tanınamasın diye veriler anonimleştirildi.",
+  "similar": [
+   "in order that",
+   "so as to"
+  ],
+  "confused_with": [
+   "so ... that",
+   "such that",
+   "now that"
+  ],
+  "yds": {
+   "count": 24,
+   "exams": [
+    "2026-2",
+    "2026-1",
+    "2025-1",
+    "2024-2",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-1",
+    "2018-3",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 2,
+   "as_answer": 1
+  },
+  "priority": 1,
+  "score": 5.5,
+  "aliases": []
+ },
+ {
+  "id": "in-order-to",
+  "text": "in order to",
+  "function": "purpose",
+  "slot": "preposition_noun",
+  "tr": [
+   "-mek için",
+   "-mek amacıyla"
+  ],
+  "note": "+ yalın fiil; olumsuzu 'in order not to'",
+  "example_en": "Researchers froze the samples in order to preserve their DNA.",
+  "example_tr": "Araştırmacılar DNA'larını korumak için örnekleri dondurdu.",
+  "similar": [
+   "so as to",
+   "to",
+   "with the aim of"
+  ],
+  "confused_with": [
+   "in order that",
+   "due to"
+  ],
+  "yds": {
+   "count": 36,
+   "exams": [
+    "2025-3",
+    "2024-2",
+    "2022-2",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 4.5,
+  "aliases": []
+ },
+ {
+  "id": "for-the-purpose-of",
+  "text": "for the purpose of",
+  "function": "purpose",
+  "slot": "preposition_noun",
+  "tr": [
+   "amacıyla",
+   "-mek için"
+  ],
+  "note": "+ V-ing / isim",
+  "example_en": "The land was purchased for the purpose of building a research station.",
+  "example_tr": "Arazi bir araştırma istasyonu inşa etmek amacıyla satın alındı.",
+  "similar": [
+   "with the aim of",
+   "in order to"
+  ],
+  "confused_with": [
+   "on purpose"
+  ],
+  "yds": {
+   "count": 3,
+   "exams": [
+    "2020-1",
+    "2019-3",
+    "2017-1"
+   ],
+   "as_option": 1,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 4.5,
+  "aliases": []
+ },
+ {
+  "id": "in-order-that",
+  "text": "in order that",
+  "function": "purpose",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-sin diye",
+   "-mesi için"
+  ],
+  "note": "+ cümle (resmi)",
+  "example_en": "The rules were simplified in order that all citizens could understand them.",
+  "example_tr": "Kurallar tüm vatandaşlar anlayabilsin diye sadeleştirildi.",
+  "similar": [
+   "so that"
+  ],
+  "confused_with": [
+   "in order to",
+   "in that"
+  ],
+  "yds": {
+   "count": 3,
+   "exams": [
+    "2021-1",
+    "2018-3",
+    "2017-2"
+   ],
+   "as_option": 1,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 4.5,
+  "aliases": []
+ },
+ {
+  "id": "with-the-aim-of",
+  "text": "with the aim of",
+  "function": "purpose",
+  "slot": "preposition_noun",
+  "tr": [
+   "amacıyla"
+  ],
+  "note": "+ V-ing / isim",
+  "example_en": "The programme was launched with the aim of reducing child mortality.",
+  "example_tr": "Program çocuk ölümlerini azaltmak amacıyla başlatıldı.",
+  "similar": [
+   "in order to",
+   "for the purpose of",
+   "with a view to"
+  ],
+  "confused_with": [
+   "with regard to"
+  ],
+  "yds": {
+   "count": 1,
+   "exams": [
+    "2019-2"
+   ],
+   "as_option": 1,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 3.5,
+  "aliases": []
+ },
+ {
+  "id": "for-fear-that",
+  "text": "for fear that / for fear of",
+  "function": "purpose",
+  "slot": "conjunction_clause",
+  "tr": [
+   "korkusuyla",
+   "-mesin diye"
+  ],
+  "note": "for fear that + cümle; for fear of + isim/V-ing",
+  "example_en": "Many farmers did not report the disease for fear that their herds would be destroyed.",
+  "example_tr": "Pek çok çiftçi sürüleri yok edilir korkusuyla hastalığı bildirmedi.",
+  "similar": [
+   "lest",
+   "in case"
+  ],
+  "confused_with": [
+   "in case"
+  ],
+  "yds": {
+   "count": 0,
+   "exams": [],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 0,
+  "aliases": []
+ },
+ {
+  "id": "lest",
+  "text": "lest",
+  "function": "purpose",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-mesin diye",
+   "korkusuyla"
+  ],
+  "note": "+ cümle (should/yalın fiil); çok resmi",
+  "example_en": "The documents were locked away lest they fall into the wrong hands.",
+  "example_tr": "Belgeler yanlış ellere geçmesin diye kilit altına alındı.",
+  "similar": [
+   "for fear that",
+   "in case"
+  ],
+  "confused_with": [
+   "least",
+   "unless"
+  ],
+  "yds": {
+   "count": 0,
+   "exams": [],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 0,
+  "aliases": []
+ },
+ {
+  "id": "so-as-to",
+  "text": "so as to",
+  "function": "purpose",
+  "slot": "preposition_noun",
+  "tr": [
+   "-mek için",
+   "-mek üzere"
+  ],
+  "note": "+ yalın fiil; olumsuzu 'so as not to'",
+  "example_en": "The museum limits visitor numbers so as to protect the fragile paintings.",
+  "example_tr": "Müze, hassas tabloları korumak için ziyaretçi sayısını sınırlıyor.",
+  "similar": [
+   "in order to",
+   "to"
+  ],
+  "confused_with": [
+   "so that",
+   "such as"
+  ],
+  "yds": {
+   "count": 0,
+   "exams": [],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 0,
+  "aliases": []
+ },
+ {
+  "id": "if",
+  "text": "if",
+  "function": "condition",
+  "slot": "conjunction_clause",
+  "tr": [
+   "eğer",
+   "-se/-sa"
+  ],
+  "note": "+ koşul cümlesi",
+  "example_en": "If the ice sheets melt, sea levels will rise dramatically.",
+  "example_tr": "Buz tabakaları erirse deniz seviyeleri çarpıcı biçimde yükselecek.",
+  "similar": [
+   "provided that",
+   "as long as",
+   "in case"
+  ],
+  "confused_with": [
+   "whether",
+   "unless"
+  ],
+  "yds": {
+   "count": 245,
+   "exams": [
+    "2026-2",
+    "2026-1",
+    "2025-3",
+    "2025-1",
+    "2024-1",
+    "2023-2",
+    "2023-1",
+    "2022-2",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 25,
+   "as_answer": 3
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "provided-that",
+  "text": "provided (that) / providing (that)",
+  "function": "condition",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-mesi şartıyla",
+   "yeter ki"
+  ],
+  "note": "+ cümle",
+  "example_en": "The drug is safe provided that patients follow the recommended dose.",
+  "example_tr": "Hastaların önerilen dozu izlemesi şartıyla ilaç güvenlidir.",
+  "similar": [
+   "as long as",
+   "on condition that",
+   "so long as"
+  ],
+  "confused_with": [
+   "given that",
+   "in case"
+  ],
+  "yds": {
+   "count": 49,
+   "exams": [
+    "2026-2",
+    "2025-3",
+    "2023-2",
+    "2023-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 10,
+   "as_answer": 1
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "unless",
+  "text": "unless",
+  "function": "condition",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-medikçe",
+   "-mezse"
+  ],
+  "note": "= if ... not; + olumlu cümle",
+  "example_en": "Unless action is taken soon, many coral reefs will disappear.",
+  "example_tr": "Yakında önlem alınmazsa birçok mercan resifi yok olacak.",
+  "similar": [
+   "if ... not",
+   "except if"
+  ],
+  "confused_with": [
+   "until",
+   "lest",
+   "only if"
+  ],
+  "yds": {
+   "count": 45,
+   "exams": [
+    "2026-1",
+    "2025-1",
+    "2024-1",
+    "2023-1",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 17,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "whether-or",
+  "text": "whether ... or (not)",
+  "function": "condition",
+  "slot": "correlative",
+  "tr": [
+   "-se de -mese de",
+   "... mı ... mı"
+  ],
+  "note": "iki seçenek; 'whether or not' = -se de -mese de",
+  "example_en": "Whether the policy succeeds or fails depends on public support.",
+  "example_tr": "Politikanın başarılı olup olmaması halkın desteğine bağlı.",
+  "similar": [
+   "regardless of",
+   "either ... or"
+  ],
+  "confused_with": [
+   "if",
+   "either ... or"
+  ],
+  "yds": {
+   "count": 36,
+   "exams": [
+    "2025-3",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2015-2"
+   ],
+   "as_option": 7,
+   "as_answer": 2
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "in-case",
+  "text": "in case",
+  "function": "condition",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-ebilir diye",
+   "olur da ... diye"
+  ],
+  "note": "+ cümle (önlem); 'in case of + isim' = -durumunda",
+  "example_en": "Hospitals keep extra supplies in case there is a sudden outbreak.",
+  "example_tr": "Hastaneler ani bir salgın olur diye fazladan malzeme bulunduruyor.",
+  "similar": [
+   "just in case",
+   "for fear that"
+  ],
+  "confused_with": [
+   "in case of",
+   "if",
+   "provided that"
+  ],
+  "yds": {
+   "count": 29,
+   "exams": [
+    "2026-1",
+    "2023-2",
+    "2022-2",
+    "2021-2",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 26,
+   "as_answer": 2
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "as-long-as",
+  "text": "as long as / so long as",
+  "function": "condition",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-diği sürece",
+   "yeter ki"
+  ],
+  "note": "+ cümle",
+  "example_en": "Seeds can remain viable for centuries as long as they are kept dry.",
+  "example_tr": "Tohumlar kuru tutuldukları sürece yüzyıllarca canlı kalabilir.",
+  "similar": [
+   "provided that",
+   "on condition that"
+  ],
+  "confused_with": [
+   "as soon as",
+   "as far as"
+  ],
+  "yds": {
+   "count": 23,
+   "exams": [
+    "2026-1",
+    "2024-1",
+    "2023-2",
+    "2021-2",
+    "2021-1",
+    "2019-3",
+    "2019-2",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2"
+   ],
+   "as_option": 12,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "otherwise",
+  "text": "otherwise",
+  "function": "condition",
+  "slot": "adverb_sentence",
+  "tr": [
+   "aksi takdirde",
+   "yoksa",
+   "başka türlü"
+  ],
+  "note": "önceki cümlenin tersi gerçekleşirse olacak sonucu verir",
+  "example_en": "Samples must be stored at low temperatures; otherwise, they degrade quickly.",
+  "example_tr": "Örnekler düşük sıcaklıkta saklanmalı; aksi takdirde hızla bozulurlar.",
+  "similar": [
+   "or else",
+   "if not"
+  ],
+  "confused_with": [
+   "nevertheless",
+   "likewise",
+   "alternatively"
+  ],
+  "yds": {
+   "count": 20,
+   "exams": [
+    "2026-2",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-2",
+    "2019-1",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2015-2"
+   ],
+   "as_option": 13,
+   "as_answer": 1
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "only-if",
+  "text": "only if",
+  "function": "condition",
+  "slot": "conjunction_clause",
+  "tr": [
+   "ancak ... -se",
+   "yalnızca ... -se"
+  ],
+  "note": "cümle başındaysa ana cümlede devrik yapı (Only if ... can we ...)",
+  "example_en": "The plants flower only if they are exposed to cold temperatures in winter.",
+  "example_tr": "Bitkiler ancak kışın soğuğa maruz kalırlarsa çiçek açar.",
+  "similar": [
+   "provided that",
+   "on condition that"
+  ],
+  "confused_with": [
+   "if only",
+   "even if"
+  ],
+  "yds": {
+   "count": 14,
+   "exams": [
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2018-3",
+    "2018-2",
+    "2016-2"
+   ],
+   "as_option": 4,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 5.0,
+  "aliases": []
+ },
+ {
+  "id": "in-case-of",
+  "text": "in case of",
+  "function": "condition",
+  "slot": "preposition_noun",
+  "tr": [
+   "durumunda",
+   "halinde"
+  ],
+  "note": "+ isim",
+  "example_en": "In case of fire, residents should use the stairs instead of the lift.",
+  "example_tr": "Yangın durumunda sakinler asansör yerine merdiveni kullanmalıdır.",
+  "similar": [
+   "in the event of"
+  ],
+  "confused_with": [
+   "in case",
+   "in terms of"
+  ],
+  "yds": {
+   "count": 9,
+   "exams": [
+    "2022-2",
+    "2019-3",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2015-2"
+   ],
+   "as_option": 7,
+   "as_answer": 2
+  },
+  "priority": 1,
+  "score": 6.0,
+  "aliases": []
+ },
+ {
+  "id": "supposing",
+  "text": "supposing (that) / suppose",
+  "function": "condition",
+  "slot": "conjunction_clause",
+  "tr": [
+   "farz edelim ki",
+   "diyelim ki"
+  ],
+  "note": "+ cümle",
+  "example_en": "Supposing the ice melted completely, how much would sea levels rise?",
+  "example_tr": "Buzun tamamen eridiğini farz edelim, deniz seviyesi ne kadar yükselirdi?",
+  "similar": [
+   "assuming that",
+   "if"
+  ],
+  "confused_with": [
+   "supposedly"
+  ],
+  "yds": {
+   "count": 1,
+   "exams": [
+    "2021-2"
+   ],
+   "as_option": 1,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 5.0,
+  "aliases": []
+ },
+ {
+  "id": "but-for",
+  "text": "but for",
+  "function": "condition",
+  "slot": "preposition_noun",
+  "tr": [
+   "-olmasaydı",
+   "-mese(ydi)"
+  ],
+  "note": "+ isim; = if it were/had not been for",
+  "example_en": "But for the vaccine, the epidemic would have killed millions.",
+  "example_tr": "Aşı olmasaydı salgın milyonlarca kişiyi öldürürdü.",
+  "similar": [
+   "without",
+   "if it had not been for"
+  ],
+  "confused_with": [
+   "except for",
+   "but also"
+  ],
+  "yds": {
+   "count": 4,
+   "exams": [
+    "2022-2",
+    "2021-1",
+    "2020-1",
+    "2019-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 2,
+  "aliases": []
+ },
+ {
+  "id": "assuming-that",
+  "text": "assuming (that)",
+  "function": "condition",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-diğini varsayarsak"
+  ],
+  "note": "+ cümle",
+  "example_en": "Assuming that current trends continue, the population will double by 2080.",
+  "example_tr": "Mevcut eğilimlerin süreceğini varsayarsak nüfus 2080'e kadar iki katına çıkacak.",
+  "similar": [
+   "supposing",
+   "provided that"
+  ],
+  "confused_with": [
+   "given that"
+  ],
+  "yds": {
+   "count": 0,
+   "exams": [],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 1.5,
+  "aliases": []
+ },
+ {
+  "id": "in-the-event-of",
+  "text": "in the event of / in the event that",
+  "function": "condition",
+  "slot": "preposition_noun",
+  "tr": [
+   "durumunda",
+   "olması halinde"
+  ],
+  "note": "of + isim; that + cümle",
+  "example_en": "In the event of a power failure, the system switches to battery mode.",
+  "example_tr": "Elektrik kesintisi durumunda sistem pil moduna geçer.",
+  "similar": [
+   "in case of",
+   "if"
+  ],
+  "confused_with": [
+   "in the wake of"
+  ],
+  "yds": {
+   "count": 0,
+   "exams": [],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 1.5,
+  "aliases": []
+ },
+ {
+  "id": "on-condition-that",
+  "text": "on condition that",
+  "function": "condition",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-mesi koşuluyla"
+  ],
+  "note": "+ cümle",
+  "example_en": "The grant was awarded on condition that the results be published openly.",
+  "example_tr": "Hibe, sonuçların açık şekilde yayımlanması koşuluyla verildi.",
+  "similar": [
+   "provided that",
+   "as long as"
+  ],
+  "confused_with": [
+   "in case"
+  ],
+  "yds": {
+   "count": 0,
+   "exams": [],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 1.5,
+  "aliases": []
+ },
+ {
+  "id": "as-well-as",
+  "text": "as well as",
+  "function": "addition",
+  "slot": "preposition_noun",
+  "tr": [
+   "-in yanı sıra",
+   "hem de"
+  ],
+  "note": "+ isim / V-ing; paralel yapı",
+  "example_en": "The disease affects the lungs as well as the heart.",
+  "example_tr": "Hastalık kalbin yanı sıra akciğerleri de etkiliyor.",
+  "similar": [
+   "in addition to",
+   "along with",
+   "besides"
+  ],
+  "confused_with": [
+   "as well",
+   "as good as"
+  ],
+  "yds": {
+   "count": 33,
+   "exams": [
+    "2026-1",
+    "2024-2",
+    "2023-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 3,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 7.0,
+  "aliases": []
+ },
+ {
+  "id": "in-addition",
+  "text": "in addition",
+  "function": "addition",
+  "slot": "adverb_sentence",
+  "tr": [
+   "ek olarak",
+   "buna ek olarak"
+  ],
+  "note": "cümle başı + virgül; 'in addition to + isim/V-ing' edat",
+  "example_en": "The course covers statistics. In addition, students learn basic programming.",
+  "example_tr": "Ders istatistiği kapsıyor. Buna ek olarak öğrenciler temel programlama öğreniyor.",
+  "similar": [
+   "moreover",
+   "furthermore",
+   "additionally"
+  ],
+  "confused_with": [
+   "in addition to"
+  ],
+  "yds": {
+   "count": 21,
+   "exams": [
+    "2025-3",
+    "2025-2",
+    "2024-2",
+    "2023-2",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2"
+   ],
+   "as_option": 4,
+   "as_answer": 2
+  },
+  "priority": 1,
+  "score": 7.0,
+  "aliases": []
+ },
+ {
+  "id": "not-only-but-also",
+  "text": "not only ... but also",
+  "function": "addition",
+  "slot": "correlative",
+  "tr": [
+   "sadece ... değil, aynı zamanda ... de"
+  ],
+  "note": "cümle başında 'Not only' devrik yapı ister",
+  "example_en": "The policy not only reduced emissions but also created new jobs.",
+  "example_tr": "Politika yalnızca emisyonları azaltmakla kalmadı, aynı zamanda yeni işler de yarattı.",
+  "similar": [
+   "both ... and",
+   "as well as"
+  ],
+  "confused_with": [
+   "either ... or",
+   "neither ... nor"
+  ],
+  "yds": {
+   "count": 21,
+   "exams": [
+    "2022-1",
+    "2021-2",
+    "2020-1",
+    "2019-3",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2015-2"
+   ],
+   "as_option": 8,
+   "as_answer": 4
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "along-with",
+  "text": "along with / together with",
+  "function": "addition",
+  "slot": "preposition_noun",
+  "tr": [
+   "ile birlikte",
+   "-in yanı sıra"
+  ],
+  "note": "+ isim",
+  "example_en": "Rising temperatures, along with pollution, threaten freshwater species.",
+  "example_tr": "Kirlilikle birlikte artan sıcaklıklar tatlı su türlerini tehdit ediyor.",
+  "similar": [
+   "as well as",
+   "in addition to"
+  ],
+  "confused_with": [
+   "apart from"
+  ],
+  "yds": {
+   "count": 19,
+   "exams": [
+    "2024-1",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2"
+   ],
+   "as_option": 6,
+   "as_answer": 1
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "either-or",
+  "text": "either ... or",
+  "function": "addition",
+  "slot": "correlative",
+  "tr": [
+   "ya ... ya da"
+  ],
+  "note": "iki seçenekten biri; fiil yakın öğeye uyar",
+  "example_en": "Patients can either take the tablets or receive a monthly injection.",
+  "example_tr": "Hastalar ya tablet alabilir ya da aylık iğne olabilir.",
+  "similar": [
+   "whether ... or"
+  ],
+  "confused_with": [
+   "neither ... nor",
+   "both ... and"
+  ],
+  "yds": {
+   "count": 18,
+   "exams": [
+    "2021-2",
+    "2021-1",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 4,
+   "as_answer": 1
+  },
+  "priority": 1,
+  "score": 5.0,
+  "aliases": []
+ },
+ {
+  "id": "in-addition-to",
+  "text": "in addition to",
+  "function": "addition",
+  "slot": "preposition_noun",
+  "tr": [
+   "-e ek olarak",
+   "-in yanı sıra"
+  ],
+  "note": "+ isim / V-ing",
+  "example_en": "In addition to its economic benefits, tourism can strengthen cultural exchange.",
+  "example_tr": "Ekonomik faydalarının yanı sıra turizm kültürel alışverişi güçlendirebilir.",
+  "similar": [
+   "besides",
+   "as well as",
+   "apart from",
+   "along with"
+  ],
+  "confused_with": [
+   "in addition",
+   "instead of"
+  ],
+  "yds": {
+   "count": 14,
+   "exams": [
+    "2025-3",
+    "2025-2",
+    "2023-2",
+    "2021-2",
+    "2021-1",
+    "2019-3",
+    "2019-1",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2"
+   ],
+   "as_option": 3,
+   "as_answer": 1
+  },
+  "priority": 1,
+  "score": 7.0,
+  "aliases": []
+ },
+ {
+  "id": "neither-nor",
+  "text": "neither ... nor",
+  "function": "addition",
+  "slot": "correlative",
+  "tr": [
+   "ne ... ne de"
+  ],
+  "note": "olumlu fiille kullanılır (çift olumsuzluk yok)",
+  "example_en": "Neither the government nor the opposition supported the proposal.",
+  "example_tr": "Teklifi ne hükümet ne de muhalefet destekledi.",
+  "similar": [
+   "not ... or"
+  ],
+  "confused_with": [
+   "either ... or"
+  ],
+  "yds": {
+   "count": 11,
+   "exams": [
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2018-2",
+    "2017-2",
+    "2017-1",
+    "2016-2"
+   ],
+   "as_option": 8,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 6.0,
+  "aliases": []
+ },
+ {
+  "id": "except-for",
+  "text": "except for",
+  "function": "addition",
+  "slot": "preposition_noun",
+  "tr": [
+   "hariç",
+   "dışında"
+  ],
+  "note": "+ isim; istisna bildirir",
+  "example_en": "The island is uninhabited except for a small research team.",
+  "example_tr": "Ada, küçük bir araştırma ekibi dışında ıssız.",
+  "similar": [
+   "apart from",
+   "other than",
+   "but for (koşul değil)"
+  ],
+  "confused_with": [
+   "but for",
+   "instead of"
+  ],
+  "yds": {
+   "count": 9,
+   "exams": [
+    "2021-1",
+    "2020-1",
+    "2019-1",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 8,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 6.0,
+  "aliases": []
+ },
+ {
+  "id": "furthermore",
+  "text": "furthermore",
+  "function": "addition",
+  "slot": "adverb_sentence",
+  "tr": [
+   "ayrıca",
+   "bunun yanı sıra"
+  ],
+  "note": "cümle başı + virgül",
+  "example_en": "The drug lowers blood pressure; furthermore, it reduces the risk of stroke.",
+  "example_tr": "İlaç kan basıncını düşürüyor; ayrıca inme riskini azaltıyor.",
+  "similar": [
+   "moreover",
+   "in addition",
+   "additionally"
+  ],
+  "confused_with": [
+   "further",
+   "otherwise"
+  ],
+  "yds": {
+   "count": 9,
+   "exams": [
+    "2025-2",
+    "2021-2",
+    "2019-3",
+    "2019-2",
+    "2018-2",
+    "2017-1",
+    "2015-2"
+   ],
+   "as_option": 2,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "moreover",
+  "text": "moreover",
+  "function": "addition",
+  "slot": "adverb_sentence",
+  "tr": [
+   "üstelik",
+   "ayrıca",
+   "bundan başka"
+  ],
+  "note": "cümle başı + virgül; aynı yönde ek bilgi",
+  "example_en": "The method is cheap. Moreover, it produces very little waste.",
+  "example_tr": "Yöntem ucuz. Üstelik çok az atık üretiyor.",
+  "similar": [
+   "furthermore",
+   "in addition",
+   "besides",
+   "what is more"
+  ],
+  "confused_with": [
+   "however",
+   "nevertheless",
+   "therefore"
+  ],
+  "yds": {
+   "count": 9,
+   "exams": [
+    "2025-2",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2018-2",
+    "2015-2"
+   ],
+   "as_option": 2,
+   "as_answer": 1
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "besides",
+  "text": "besides",
+  "function": "addition",
+  "slot": "preposition_noun",
+  "tr": [
+   "-in yanı sıra",
+   "ayrıca",
+   "üstelik"
+  ],
+  "note": "edat: + isim/V-ing; zarf: cümle başı 'üstelik'",
+  "example_en": "Besides improving fitness, regular exercise helps reduce anxiety.",
+  "example_tr": "Düzenli egzersiz, formu iyileştirmenin yanı sıra kaygıyı azaltmaya da yardımcı olur.",
+  "similar": [
+   "in addition to",
+   "apart from",
+   "as well as"
+  ],
+  "confused_with": [
+   "beside (yanında)",
+   "except"
+  ],
+  "yds": {
+   "count": 3,
+   "exams": [
+    "2018-3",
+    "2017-1",
+    "2016-2"
+   ],
+   "as_option": 1,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 6.0,
+  "aliases": []
+ },
+ {
+  "id": "both-and",
+  "text": "both ... and",
+  "function": "addition",
+  "slot": "correlative",
+  "tr": [
+   "hem ... hem de"
+  ],
+  "note": "paralel yapı; fiil çoğul",
+  "example_en": "Both genetic and environmental factors influence intelligence.",
+  "example_tr": "Zekâyı hem genetik hem de çevresel etkenler etkiler.",
+  "similar": [
+   "not only ... but also"
+  ],
+  "confused_with": [
+   "either ... or"
+  ],
+  "yds": {
+   "count": 46,
+   "exams": [
+    "2026-1",
+    "2025-3",
+    "2025-2",
+    "2023-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 3,
+  "aliases": []
+ },
+ {
+  "id": "apart-from",
+  "text": "apart from / aside from",
+  "function": "addition",
+  "slot": "preposition_noun",
+  "tr": [
+   "-in dışında",
+   "-in yanı sıra"
+  ],
+  "note": "+ isim/V-ing; bağlama göre 'hariç' veya 'ek olarak'",
+  "example_en": "Apart from a few minor errors, the report was accurate.",
+  "example_tr": "Birkaç küçük hata dışında rapor doğruydu.",
+  "similar": [
+   "except for",
+   "besides",
+   "in addition to"
+  ],
+  "confused_with": [
+   "away from"
+  ],
+  "yds": {
+   "count": 5,
+   "exams": [
+    "2025-1",
+    "2019-3",
+    "2018-3",
+    "2015-2"
+   ],
+   "as_option": 2,
+   "as_answer": 1
+  },
+  "priority": 2,
+  "score": 4.5,
+  "aliases": []
+ },
+ {
+  "id": "additionally",
+  "text": "additionally",
+  "function": "addition",
+  "slot": "adverb_sentence",
+  "tr": [
+   "ayrıca",
+   "ilaveten"
+  ],
+  "note": "cümle başı + virgül",
+  "example_en": "Additionally, the survey asked participants about their sleeping habits.",
+  "example_tr": "Ayrıca anket katılımcılara uyku alışkanlıklarını sordu.",
+  "similar": [
+   "moreover",
+   "furthermore",
+   "in addition"
+  ],
+  "confused_with": [
+   "accordingly"
+  ],
+  "yds": {
+   "count": 1,
+   "exams": [
+    "2017-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 2.5,
+  "aliases": []
+ },
+ {
+  "id": "what-is-more",
+  "text": "what is more",
+  "function": "addition",
+  "slot": "adverb_sentence",
+  "tr": [
+   "üstelik",
+   "dahası"
+  ],
+  "note": "cümle başı + virgül",
+  "example_en": "The software is free; what is more, it runs on older computers.",
+  "example_tr": "Yazılım ücretsiz; dahası eski bilgisayarlarda da çalışıyor.",
+  "similar": [
+   "moreover",
+   "furthermore"
+  ],
+  "confused_with": [
+   "what is worse"
+  ],
+  "yds": {
+   "count": 1,
+   "exams": [
+    "2025-1"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 2.5,
+  "aliases": []
+ },
+ {
+  "id": "whereby",
+  "text": "whereby",
+  "function": "addition",
+  "slot": "conjunction_clause",
+  "tr": [
+   "ki bununla",
+   "-diği (süreç/düzen)"
+  ],
+  "note": "= by which; süreç/sistem tanımlar",
+  "example_en": "Photosynthesis is the process whereby plants convert light into chemical energy.",
+  "example_tr": "Fotosentez, bitkilerin ışığı kimyasal enerjiye dönüştürdüğü süreçtir.",
+  "similar": [
+   "by which",
+   "through which"
+  ],
+  "confused_with": [
+   "whereas",
+   "thereby"
+  ],
+  "yds": {
+   "count": 1,
+   "exams": [
+    "2022-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 2.5,
+  "aliases": []
+ },
+ {
+  "id": "as-as",
+  "text": "as ... as",
+  "function": "comparison",
+  "slot": "correlative",
+  "tr": [
+   "kadar"
+  ],
+  "note": "as + sıfat/zarf + as; olumsuz: not as/so ... as",
+  "example_en": "The new battery is not as heavy as the previous version.",
+  "example_tr": "Yeni pil önceki sürüm kadar ağır değil.",
+  "similar": [
+   "the same as"
+  ],
+  "confused_with": [
+   "such as",
+   "as well as"
+  ],
+  "yds": {
+   "count": 107,
+   "exams": [
+    "2026-1",
+    "2024-2",
+    "2024-1",
+    "2023-2",
+    "2023-1",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 20,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "just-as",
+  "text": "just as",
+  "function": "comparison",
+  "slot": "conjunction_clause",
+  "tr": [
+   "tıpkı ... gibi",
+   "tam ... -diği sırada"
+  ],
+  "note": "'Just as X, (so) Y' kalıbı",
+  "example_en": "Just as plants need sunlight, animals need food to produce energy.",
+  "example_tr": "Tıpkı bitkilerin güneş ışığına ihtiyaç duyması gibi hayvanlar da enerji üretmek için besine ihtiyaç duyar.",
+  "similar": [
+   "like",
+   "in the same way that"
+  ],
+  "confused_with": [
+   "just as well",
+   "as if"
+  ],
+  "yds": {
+   "count": 21,
+   "exams": [
+    "2021-2",
+    "2020-1",
+    "2019-3",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 12,
+   "as_answer": 2
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "as-if",
+  "text": "as if / as though",
+  "function": "comparison",
+  "slot": "conjunction_clause",
+  "tr": [
+   "sanki ... gibi",
+   "-mış gibi"
+  ],
+  "note": "+ cümle (gerçek dışıysa geçmiş zaman)",
+  "example_en": "The patient spoke as if nothing had happened.",
+  "example_tr": "Hasta sanki hiçbir şey olmamış gibi konuştu.",
+  "similar": [
+   "like"
+  ],
+  "confused_with": [
+   "even if",
+   "as long as"
+  ],
+  "yds": {
+   "count": 20,
+   "exams": [
+    "2026-1",
+    "2025-3",
+    "2023-2",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 13,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "compared-to",
+  "text": "compared to / compared with",
+  "function": "comparison",
+  "slot": "preposition_noun",
+  "tr": [
+   "-e kıyasla",
+   "-e göre"
+  ],
+  "note": "+ isim",
+  "example_en": "Compared with older models, the new engine uses forty percent less fuel.",
+  "example_tr": "Eski modellere kıyasla yeni motor yüzde kırk daha az yakıt kullanıyor.",
+  "similar": [
+   "in comparison with",
+   "relative to"
+  ],
+  "confused_with": [
+   "contrary to"
+  ],
+  "yds": {
+   "count": 16,
+   "exams": [
+    "2022-1",
+    "2021-2",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2018-3",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2"
+   ],
+   "as_option": 1,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 7.0,
+  "aliases": []
+ },
+ {
+  "id": "similarly",
+  "text": "similarly",
+  "function": "comparison",
+  "slot": "adverb_sentence",
+  "tr": [
+   "benzer şekilde"
+  ],
+  "note": "cümle başı + virgül",
+  "example_en": "Children learn languages by imitation. Similarly, young birds learn songs from adults.",
+  "example_tr": "Çocuklar dilleri taklit yoluyla öğrenir. Benzer şekilde yavru kuşlar da şarkıları yetişkinlerden öğrenir.",
+  "similar": [
+   "likewise",
+   "in the same way"
+  ],
+  "confused_with": [
+   "simultaneously",
+   "conversely"
+  ],
+  "yds": {
+   "count": 4,
+   "exams": [
+    "2026-2",
+    "2018-1",
+    "2017-1"
+   ],
+   "as_option": 3,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 6.0,
+  "aliases": []
+ },
+ {
+  "id": "like",
+  "text": "like",
+  "function": "comparison",
+  "slot": "preposition_noun",
+  "tr": [
+   "gibi"
+  ],
+  "note": "+ isim/zamir (benzerlik veya örnek)",
+  "example_en": "Like many island species, the bird has lost the ability to fly.",
+  "example_tr": "Birçok ada türü gibi bu kuş da uçma yeteneğini kaybetmiş.",
+  "similar": [
+   "similar to",
+   "just as"
+  ],
+  "confused_with": [
+   "unlike",
+   "alike",
+   "as"
+  ],
+  "yds": {
+   "count": 106,
+   "exams": [
+    "2026-2",
+    "2026-1",
+    "2025-1",
+    "2024-2",
+    "2024-1",
+    "2023-2",
+    "2023-1",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 3,
+  "aliases": []
+ },
+ {
+  "id": "in-comparison-with",
+  "text": "in comparison with / to",
+  "function": "comparison",
+  "slot": "preposition_noun",
+  "tr": [
+   "-e kıyasla"
+  ],
+  "note": "+ isim",
+  "example_en": "In comparison with cities, rural areas have fewer doctors per person.",
+  "example_tr": "Şehirlere kıyasla kırsal bölgelerde kişi başına daha az doktor var.",
+  "similar": [
+   "compared with",
+   "relative to"
+  ],
+  "confused_with": [
+   "in contrast to"
+  ],
+  "yds": {
+   "count": 4,
+   "exams": [
+    "2021-1",
+    "2018-2",
+    "2017-1"
+   ],
+   "as_option": 3,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 4.5,
+  "aliases": []
+ },
+ {
+  "id": "in-the-same-way",
+  "text": "in the same way",
+  "function": "comparison",
+  "slot": "adverb_sentence",
+  "tr": [
+   "aynı şekilde"
+  ],
+  "note": "cümle başı + virgül",
+  "example_en": "In the same way, social media shapes how young people see themselves.",
+  "example_tr": "Aynı şekilde sosyal medya gençlerin kendilerini nasıl gördüklerini biçimlendiriyor.",
+  "similar": [
+   "likewise",
+   "similarly"
+  ],
+  "confused_with": [
+   "by the way"
+  ],
+  "yds": {
+   "count": 4,
+   "exams": [
+    "2021-1",
+    "2019-2",
+    "2017-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 3.5,
+  "aliases": []
+ },
+ {
+  "id": "the-more-the-more",
+  "text": "the more ... the more (the -er ... the -er)",
+  "function": "comparison",
+  "slot": "correlative",
+  "tr": [
+   "ne kadar çok ... o kadar ...",
+   "-dikçe"
+  ],
+  "note": "the + karşılaştırmalı ..., the + karşılaştırmalı",
+  "example_en": "The longer the exposure lasts, the greater the damage to the skin.",
+  "example_tr": "Maruz kalma ne kadar uzun sürerse cilde verilen zarar o kadar büyük olur.",
+  "similar": [
+   "as ... -dikçe"
+  ],
+  "confused_with": [
+   "more and more"
+  ],
+  "yds": {
+   "count": 6,
+   "exams": [
+    "2020-1",
+    "2019-2",
+    "2019-1",
+    "2017-1"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 2,
+  "aliases": []
+ },
+ {
+  "id": "likewise",
+  "text": "likewise",
+  "function": "comparison",
+  "slot": "adverb_sentence",
+  "tr": [
+   "aynı şekilde",
+   "benzer biçimde"
+  ],
+  "note": "cümle başı + virgül",
+  "example_en": "Bees rely on flowers for food; likewise, many flowers depend on bees for pollination.",
+  "example_tr": "Arılar besin için çiçeklere bağlı; aynı şekilde birçok çiçek tozlaşma için arılara bağlı.",
+  "similar": [
+   "similarly",
+   "in the same way",
+   "equally"
+  ],
+  "confused_with": [
+   "likely",
+   "otherwise"
+  ],
+  "yds": {
+   "count": 0,
+   "exams": [],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 1.5,
+  "aliases": []
+ },
+ {
+  "id": "such-as",
+  "text": "such as",
+  "function": "example",
+  "slot": "preposition_noun",
+  "tr": [
+   "gibi",
+   "örneğin"
+  ],
+  "note": "+ isim listesi (örnek verir)",
+  "example_en": "Diseases such as malaria are spread by mosquitoes.",
+  "example_tr": "Sıtma gibi hastalıklar sivrisinekler tarafından yayılır.",
+  "similar": [
+   "like",
+   "including",
+   "for example"
+  ],
+  "confused_with": [
+   "such ... that",
+   "so as to",
+   "as such"
+  ],
+  "yds": {
+   "count": 110,
+   "exams": [
+    "2026-2",
+    "2025-3",
+    "2025-2",
+    "2025-1",
+    "2024-2",
+    "2024-1",
+    "2023-2",
+    "2023-1",
+    "2022-2",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 7,
+   "as_answer": 2
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "for-example",
+  "text": "for example / for instance",
+  "function": "example",
+  "slot": "adverb_sentence",
+  "tr": [
+   "örneğin"
+  ],
+  "note": "cümle başı/ortası + virgül",
+  "example_en": "Some metals, for example copper, conduct electricity very efficiently.",
+  "example_tr": "Bazı metaller, örneğin bakır, elektriği çok verimli iletir.",
+  "similar": [
+   "for instance",
+   "e.g.",
+   "to illustrate"
+  ],
+  "confused_with": [
+   "such as (isimden önce)"
+  ],
+  "yds": {
+   "count": 55,
+   "exams": [
+    "2026-2",
+    "2026-1",
+    "2025-3",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 8,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 8.0,
+  "aliases": []
+ },
+ {
+  "id": "in-other-words",
+  "text": "in other words / that is to say",
+  "function": "example",
+  "slot": "adverb_sentence",
+  "tr": [
+   "başka bir deyişle",
+   "yani"
+  ],
+  "note": "yeniden ifade eder",
+  "example_en": "The species is endemic; in other words, it exists nowhere else on Earth.",
+  "example_tr": "Tür endemik; başka bir deyişle dünyanın başka hiçbir yerinde bulunmuyor.",
+  "similar": [
+   "namely",
+   "that is"
+  ],
+  "confused_with": [
+   "on the other hand"
+  ],
+  "yds": {
+   "count": 9,
+   "exams": [
+    "2026-1",
+    "2021-2",
+    "2021-1",
+    "2019-3",
+    "2019-2",
+    "2017-2",
+    "2017-1"
+   ],
+   "as_option": 2,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 5.0,
+  "aliases": []
+ },
+ {
+  "id": "including",
+  "text": "including",
+  "function": "example",
+  "slot": "preposition_noun",
+  "tr": [
+   "dahil",
+   "-de dahil olmak üzere"
+  ],
+  "note": "+ isim",
+  "example_en": "Several factors, including diet and sleep, affect concentration.",
+  "example_tr": "Beslenme ve uyku da dahil olmak üzere birçok etken konsantrasyonu etkiler.",
+  "similar": [
+   "such as",
+   "like"
+  ],
+  "confused_with": [
+   "included",
+   "except"
+  ],
+  "yds": {
+   "count": 40,
+   "exams": [
+    "2025-2",
+    "2025-1",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2017-2",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 3,
+  "aliases": []
+ },
+ {
+  "id": "namely",
+  "text": "namely",
+  "function": "example",
+  "slot": "adverb_sentence",
+  "tr": [
+   "yani",
+   "şöyle ki"
+  ],
+  "note": "önceki ifadeyi tam olarak belirtir",
+  "example_en": "Only one element was missing, namely the funding needed to continue.",
+  "example_tr": "Sadece bir unsur eksikti, yani devam etmek için gereken fon.",
+  "similar": [
+   "that is",
+   "in other words",
+   "i.e."
+  ],
+  "confused_with": [
+   "nearly",
+   "merely"
+  ],
+  "yds": {
+   "count": 0,
+   "exams": [],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 0,
+  "aliases": []
+ },
+ {
+  "id": "in-conclusion",
+  "text": "in conclusion / to sum up / in short",
+  "function": "emphasis",
+  "slot": "adverb_sentence",
+  "tr": [
+   "sonuç olarak",
+   "kısacası"
+  ],
+  "note": "özetler",
+  "example_en": "In short, the evidence supports a gradual approach to reform.",
+  "example_tr": "Kısacası kanıtlar reforma aşamalı bir yaklaşımı destekliyor.",
+  "similar": [
+   "in brief",
+   "overall",
+   "to conclude"
+  ],
+  "confused_with": [
+   "consequently"
+  ],
+  "yds": {
+   "count": 4,
+   "exams": [
+    "2021-2",
+    "2019-3",
+    "2018-2",
+    "2015-2"
+   ],
+   "as_option": 4,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 6.0,
+  "aliases": []
+ },
+ {
+  "id": "in-fact",
+  "text": "in fact / as a matter of fact",
+  "function": "emphasis",
+  "slot": "adverb_sentence",
+  "tr": [
+   "aslında",
+   "hatta",
+   "gerçekte"
+  ],
+  "note": "düzeltme veya güçlendirme",
+  "example_en": "The desert is not lifeless; in fact, it supports hundreds of species.",
+  "example_tr": "Çöl cansız değil; aslında yüzlerce türe ev sahipliği yapıyor.",
+  "similar": [
+   "indeed",
+   "actually"
+  ],
+  "confused_with": [
+   "in effect"
+  ],
+  "yds": {
+   "count": 13,
+   "exams": [
+    "2024-2",
+    "2023-2",
+    "2021-2",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2015-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 4.0,
+  "aliases": []
+ },
+ {
+  "id": "in-particular",
+  "text": "in particular / particularly / especially",
+  "function": "emphasis",
+  "slot": "adverb_sentence",
+  "tr": [
+   "özellikle"
+  ],
+  "note": "bir öğeyi öne çıkarır",
+  "example_en": "Older adults, in particular, benefit from regular strength training.",
+  "example_tr": "Özellikle yaşlı yetişkinler düzenli kuvvet antrenmanından fayda görür.",
+  "similar": [
+   "especially",
+   "specifically",
+   "notably"
+  ],
+  "confused_with": [
+   "in general"
+  ],
+  "yds": {
+   "count": 5,
+   "exams": [
+    "2021-1",
+    "2019-1",
+    "2018-2",
+    "2017-1",
+    "2015-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 3.5,
+  "aliases": []
+ },
+ {
+  "id": "indeed",
+  "text": "indeed",
+  "function": "emphasis",
+  "slot": "adverb_sentence",
+  "tr": [
+   "gerçekten de",
+   "hatta"
+  ],
+  "note": "önceki ifadeyi güçlendirir",
+  "example_en": "The effects were significant; indeed, some patients recovered completely.",
+  "example_tr": "Etkiler belirgindi; hatta bazı hastalar tamamen iyileşti.",
+  "similar": [
+   "in fact",
+   "actually"
+  ],
+  "confused_with": [
+   "instead"
+  ],
+  "yds": {
+   "count": 7,
+   "exams": [
+    "2024-1",
+    "2021-2",
+    "2021-1",
+    "2018-2",
+    "2015-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 2,
+  "aliases": []
+ },
+ {
+  "id": "above-all",
+  "text": "above all",
+  "function": "emphasis",
+  "slot": "adverb_sentence",
+  "tr": [
+   "her şeyden önce",
+   "en önemlisi"
+  ],
+  "note": "en önemli noktayı vurgular",
+  "example_en": "Above all, the project aims to improve access to clean water.",
+  "example_tr": "Proje her şeyden önce temiz suya erişimi iyileştirmeyi amaçlıyor.",
+  "similar": [
+   "most importantly"
+  ],
+  "confused_with": [
+   "after all"
+  ],
+  "yds": {
+   "count": 3,
+   "exams": [
+    "2021-2",
+    "2018-3"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 1.5,
+  "aliases": []
+ },
+ {
+  "id": "after-all",
+  "text": "after all",
+  "function": "emphasis",
+  "slot": "adverb_sentence",
+  "tr": [
+   "ne de olsa",
+   "sonuçta"
+  ],
+  "note": "açıklayıcı gerekçe verir",
+  "example_en": "We should protect wetlands; after all, they filter much of our drinking water.",
+  "example_tr": "Sulak alanları korumalıyız; ne de olsa içme suyumuzun çoğunu onlar süzüyor.",
+  "similar": [
+   "since"
+  ],
+  "confused_with": [
+   "above all",
+   "at last"
+  ],
+  "yds": {
+   "count": 3,
+   "exams": [
+    "2021-2",
+    "2019-3",
+    "2016-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 2,
+  "aliases": []
+ },
+ {
+  "id": "when",
+  "text": "when",
+  "function": "time",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-diğinde",
+   "-ince"
+  ],
+  "note": "+ cümle (zaman yan cümlesinde will kullanılmaz)",
+  "example_en": "When water freezes, it expands by about nine percent.",
+  "example_tr": "Su donduğunda hacmi yaklaşık yüzde dokuz genişler.",
+  "similar": [
+   "as",
+   "once",
+   "whenever"
+  ],
+  "confused_with": [
+   "if",
+   "while"
+  ],
+  "yds": {
+   "count": 298,
+   "exams": [
+    "2026-2",
+    "2026-1",
+    "2025-3",
+    "2025-2",
+    "2025-1",
+    "2024-2",
+    "2024-1",
+    "2023-2",
+    "2023-1",
+    "2022-2",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 11,
+   "as_answer": 2
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "after",
+  "text": "after",
+  "function": "time",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-den sonra"
+  ],
+  "note": "+ cümle / isim / V-ing",
+  "example_en": "After the factory closed, the river slowly recovered.",
+  "example_tr": "Fabrika kapandıktan sonra nehir yavaş yavaş eski haline döndü.",
+  "similar": [
+   "once",
+   "following"
+  ],
+  "confused_with": [
+   "afterwards"
+  ],
+  "yds": {
+   "count": 115,
+   "exams": [
+    "2026-1",
+    "2025-2",
+    "2025-1",
+    "2024-1",
+    "2023-2",
+    "2023-1",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 4,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 5.5,
+  "aliases": []
+ },
+ {
+  "id": "during",
+  "text": "during",
+  "function": "time",
+  "slot": "preposition_noun",
+  "tr": [
+   "sırasında",
+   "boyunca"
+  ],
+  "note": "+ isim (cümle almaz)",
+  "example_en": "Many animals hibernate during the coldest months.",
+  "example_tr": "Birçok hayvan en soğuk aylar boyunca kış uykusuna yatar.",
+  "similar": [
+   "throughout",
+   "in the course of"
+  ],
+  "confused_with": [
+   "while",
+   "for"
+  ],
+  "yds": {
+   "count": 98,
+   "exams": [
+    "2024-2",
+    "2024-1",
+    "2023-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 4,
+   "as_answer": 2
+  },
+  "priority": 1,
+  "score": 5.5,
+  "aliases": []
+ },
+ {
+  "id": "before",
+  "text": "before",
+  "function": "time",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-den önce"
+  ],
+  "note": "+ cümle / isim / V-ing",
+  "example_en": "Before the printing press was invented, books were copied by hand.",
+  "example_tr": "Matbaa icat edilmeden önce kitaplar elle kopyalanırdı.",
+  "similar": [
+   "prior to"
+  ],
+  "confused_with": [
+   "by the time",
+   "ago"
+  ],
+  "yds": {
+   "count": 70,
+   "exams": [
+    "2026-2",
+    "2026-1",
+    "2025-3",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 7,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "until",
+  "text": "until / till",
+  "function": "time",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-e kadar",
+   "-inceye dek"
+  ],
+  "note": "+ cümle veya isim",
+  "example_en": "The patients were monitored until their symptoms disappeared.",
+  "example_tr": "Hastalar belirtileri kaybolana kadar izlendi.",
+  "similar": [
+   "up to",
+   "till"
+  ],
+  "confused_with": [
+   "unless",
+   "by"
+  ],
+  "yds": {
+   "count": 63,
+   "exams": [
+    "2026-1",
+    "2024-2",
+    "2023-2",
+    "2023-1",
+    "2022-1",
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2019-1",
+    "2018-3",
+    "2018-2",
+    "2018-1",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 12,
+   "as_answer": 1
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "as-soon-as",
+  "text": "as soon as",
+  "function": "time",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-ir -mez"
+  ],
+  "note": "+ cümle",
+  "example_en": "As soon as the results arrived, the team began writing the report.",
+  "example_tr": "Sonuçlar gelir gelmez ekip raporu yazmaya başladı.",
+  "similar": [
+   "once",
+   "immediately after",
+   "no sooner ... than"
+  ],
+  "confused_with": [
+   "as long as",
+   "as far as"
+  ],
+  "yds": {
+   "count": 10,
+   "exams": [
+    "2021-2",
+    "2021-1",
+    "2020-1",
+    "2019-3",
+    "2019-2",
+    "2017-2",
+    "2017-1",
+    "2016-2",
+    "2015-2"
+   ],
+   "as_option": 3,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 6.5,
+  "aliases": []
+ },
+ {
+  "id": "no-sooner-than",
+  "text": "no sooner ... than / hardly ... when",
+  "function": "time",
+  "slot": "correlative",
+  "tr": [
+   "-ir -mez",
+   "daha ... -mişti ki"
+  ],
+  "note": "cümle başında devrik: No sooner had ... than ...",
+  "example_en": "No sooner had the dam been completed than cracks appeared in its walls.",
+  "example_tr": "Baraj tamamlanır tamamlanmaz duvarlarında çatlaklar belirdi.",
+  "similar": [
+   "as soon as",
+   "barely ... when",
+   "scarcely ... when"
+  ],
+  "confused_with": [
+   "no longer",
+   "not only ... but also"
+  ],
+  "yds": {
+   "count": 2,
+   "exams": [
+    "2018-1"
+   ],
+   "as_option": 1,
+   "as_answer": 0
+  },
+  "priority": 1,
+  "score": 5.0,
+  "aliases": []
+ },
+ {
+  "id": "meanwhile",
+  "text": "meanwhile / in the meantime",
+  "function": "time",
+  "slot": "adverb_sentence",
+  "tr": [
+   "bu arada",
+   "bu sırada"
+  ],
+  "note": "cümle başı + virgül",
+  "example_en": "Prices kept rising. Meanwhile, wages remained almost unchanged.",
+  "example_tr": "Fiyatlar artmaya devam etti. Bu arada ücretler neredeyse hiç değişmedi.",
+  "similar": [
+   "at the same time",
+   "simultaneously"
+  ],
+  "confused_with": [
+   "while",
+   "meantime"
+  ],
+  "yds": {
+   "count": 3,
+   "exams": [
+    "2026-2",
+    "2020-1",
+    "2017-1"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 3.5,
+  "aliases": []
+ },
+ {
+  "id": "subsequently",
+  "text": "subsequently",
+  "function": "time",
+  "slot": "adverb_sentence",
+  "tr": [
+   "daha sonra",
+   "ardından"
+  ],
+  "note": "zaman sırası (sonuç değil)",
+  "example_en": "The disease was first identified in 1981 and subsequently spread worldwide.",
+  "example_tr": "Hastalık ilk olarak 1981'de tanımlandı ve ardından dünya geneline yayıldı.",
+  "similar": [
+   "later",
+   "afterwards"
+  ],
+  "confused_with": [
+   "consequently"
+  ],
+  "yds": {
+   "count": 1,
+   "exams": [
+    "2024-1"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 2,
+  "score": 2.5,
+  "aliases": []
+ },
+ {
+  "id": "not-until",
+  "text": "not until / it was not until ... that",
+  "function": "time",
+  "slot": "correlative",
+  "tr": [
+   "ancak ... -ince",
+   "-e kadar ... değil"
+  ],
+  "note": "'It was not until 1928 that ...' = ancak 1928'de ...",
+  "example_en": "The bridge did not reopen until engineers had replaced every damaged cable.",
+  "example_tr": "Mühendisler hasarlı her kabloyu değiştirene kadar köprü yeniden açılmadı.",
+  "similar": [
+   "only when",
+   "only after"
+  ],
+  "confused_with": [
+   "unless"
+  ],
+  "yds": {
+   "count": 12,
+   "exams": [
+    "2019-3",
+    "2019-1",
+    "2018-1",
+    "2017-2",
+    "2015-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0,
+   "context": null
+  },
+  "priority": 3,
+  "score": 2,
+  "aliases": []
+ },
+ {
+  "id": "once",
+  "text": "once",
+  "function": "time",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-ir -mez",
+   "-dikten sonra",
+   "bir kez ... -ince"
+  ],
+  "note": "+ cümle",
+  "example_en": "Once the virus enters a cell, it begins to replicate.",
+  "example_tr": "Virüs bir hücreye girer girmez çoğalmaya başlar.",
+  "similar": [
+   "as soon as",
+   "after",
+   "when"
+  ],
+  "confused_with": [
+   "once (bir zamanlar)"
+  ],
+  "yds": {
+   "count": 5,
+   "exams": [
+    "2026-2",
+    "2020-1",
+    "2017-2",
+    "2017-1"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 2,
+  "aliases": []
+ },
+ {
+  "id": "prior-to",
+  "text": "prior to",
+  "function": "time",
+  "slot": "preposition_noun",
+  "tr": [
+   "-den önce"
+  ],
+  "note": "+ isim / V-ing (resmi)",
+  "example_en": "Participants fasted for twelve hours prior to the test.",
+  "example_tr": "Katılımcılar testten önce on iki saat aç kaldı.",
+  "similar": [
+   "before",
+   "ahead of"
+  ],
+  "confused_with": [
+   "due to"
+  ],
+  "yds": {
+   "count": 4,
+   "exams": [
+    "2023-1",
+    "2019-3"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 1.5,
+  "aliases": []
+ },
+ {
+  "id": "by-the-time",
+  "text": "by the time",
+  "function": "time",
+  "slot": "conjunction_clause",
+  "tr": [
+   "-diği zamana kadar",
+   "-inceye kadar"
+  ],
+  "note": "ana cümlede perfect: By the time X, Y had/will have ...",
+  "example_en": "By the time the rescue team arrived, the fire had destroyed the forest.",
+  "example_tr": "Kurtarma ekibi gelene kadar yangın ormanı yok etmişti.",
+  "similar": [
+   "before",
+   "until"
+  ],
+  "confused_with": [
+   "at the time",
+   "in time"
+  ],
+  "yds": {
+   "count": 3,
+   "exams": [
+    "2019-3",
+    "2019-1",
+    "2016-2"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 2,
+  "aliases": []
+ },
+ {
+  "id": "whenever",
+  "text": "whenever",
+  "function": "time",
+  "slot": "conjunction_clause",
+  "tr": [
+   "ne zaman ... -se",
+   "her ... -diğinde"
+  ],
+  "note": "+ cümle",
+  "example_en": "Whenever the temperature drops below zero, the pipes are at risk of bursting.",
+  "example_tr": "Sıcaklık sıfırın altına her düştüğünde boruların patlama riski oluyor.",
+  "similar": [
+   "every time",
+   "each time"
+  ],
+  "confused_with": [
+   "whatever",
+   "whereas"
+  ],
+  "yds": {
+   "count": 3,
+   "exams": [
+    "2021-2",
+    "2019-1",
+    "2017-1"
+   ],
+   "as_option": 0,
+   "as_answer": 0
+  },
+  "priority": 3,
+  "score": 2,
+  "aliases": []
+ }
+]

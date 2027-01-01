@@ -1,0 +1,1603 @@
+[
+ {
+  "id": "tenses",
+  "title_tr": "Tense'ler (Zamanlar)",
+  "order": 1,
+  "level": "B1",
+  "summary_tr": "YDS'nin en sık sorulan gramer konusu: boşluğa uygun zaman, cümledeki zaman belirteçlerinden (since, by the time, so far, last year…) ve cümleler arası mantıktan bulunur.",
+  "body_md": "### Fiil zamanlarının YDS özeti\n\n| Zaman | Biçim | Tipik işaret | Anlam |\n|---|---|---|---|\n| Simple Present | V1 / V1+s | always, usually, every year, genel doğrular | alışkanlık, genel gerçek |\n| Present Continuous | am/is/are + V-ing | now, at the moment, these days | şu an / geçici süreç |\n| Present Perfect | has/have + V3 | since, for, so far, recently, yet, already, ever | geçmişte başlayıp bugüne bağlanan ya da şimdiyi etkileyen olay |\n| Present Perfect Continuous | has/have been + V-ing | since / for + süre, lately | bugüne dek süren, süreklilik vurgusu |\n| Simple Past | V2 | yesterday, last year, in 1990, ago | geçmişte bitmiş, zamanı belli olay |\n| Past Continuous | was/were + V-ing | while, when (kesen olay) | geçmişte devam eden eylem |\n| Past Perfect | had + V3 | by the time, before, after, already | geçmişteki bir noktadan önce olan |\n| Past Perfect Continuous | had been + V-ing | for / since + süre (geçmişte) | geçmiş noktaya dek süren eylem |\n| Simple Future | will + V1 | tomorrow, next week, probably | karar, tahmin |\n| Future Perfect | will have + V3 | by + gelecek zaman | gelecekte bir noktaya dek tamamlanmış olacak |\n| Future in the Past | would + V1 | anlatım geçmişteyse | geçmişten bakınca gelecek |\n\n### Üç temel karar\n1. **Zaman belirteci var mı?** `since 1990`, `so far`, `lately`, `up to now` → Present Perfect. `in 1969`, `last year`, `ago` → Simple Past.\n2. **İki olay arasında sıra var mı?** Önce olan olay **Past Perfect**, sonra olan **Simple Past**: *By the time he arrived, the film had started.*\n3. **Zaman cümleciğinde gelecek anlamı** olsa bile fiil şimdiki zamandır: *When she **arrives**, we will leave.* (`will arrive` yanlış.)\n\n### Durum (stative) fiilleri\n`know, believe, belong, seem, need, own, prefer, contain` gibi fiiller genelde **-ing almaz**: *The sample **belongs** to…* (✗ is belonging).\n\n### Kullanım ayrıntıları\n- `This is the first time …` + **Present Perfect**: *This is the first time the city has experienced a drought.*\n- `It is the second time …` aynı kalıp; geçmişte anlatılıyorsa `It was the first time … had + V3`.\n- `Since` + geçmiş zaman noktası, ana cümle Present Perfect. `for` + süre.\n- `By the end of / by next year` → Future Perfect: *By 2030 they will have built…*",
+  "yds_tips_md": "- **Çift boşluklu sorular** (ör. `---- / ----`): her iki boşluğun zamanını ayrı ayrı belirleyip şıkları eleyin. Genellikle tek boşluğa bakmak bile 2–3 şıkkı eler.\n- **Zaman belirteci önce**: `since`, `so far`, `in recent years`, `by the time` gibi ipuçlarını önce işaretleyin.\n- Bilimsel/akademik metinlerde Present Perfect (araştırmalar *has shown*) ve Simple Present (*suggests*) çok sık; \"bulgu\" bildirirken Simple Past (*found*) da görülür.\n- Cümlede **iki farklı zaman çerçevesi** varsa (geçmiş + bugün), boşlukların farklı zamanlarda olması beklenir: `was … has become`.",
+  "traps_md": "- `since + zaman noktası` ile **Simple Past** kullanmak yanlış: ✗ *Since 2010 he worked here.* → *has worked*.\n- Zaman cümleciğinde `will` kullanmak: ✗ *when the results will be published*.\n- `ago` ile Present Perfect kullanılmaz: ✗ *He has left two years ago.*\n- Stative fiillere Continuous eklemek: ✗ *is knowing, is belonging*.\n- `would` yalnızca geçmişten bakılan gelecek ya da koşul cümlesidir; ana cümle şimdiki zamandaysa `will` gerekir.",
+  "examples": [
+   {
+    "en": "The economy has grown steadily since the reforms of 1995.",
+    "tr": "Ekonomi, 1995 reformlarından beri istikrarlı biçimde büyüdü."
+   },
+   {
+    "en": "By the time the rescue team arrived, the climbers had been waiting for ten hours.",
+    "tr": "Kurtarma ekibi geldiğinde dağcılar on saattir bekliyordu."
+   },
+   {
+    "en": "Researchers found that the drug reduced pain in most patients.",
+    "tr": "Araştırmacılar ilacın çoğu hastada ağrıyı azalttığını buldu."
+   },
+   {
+    "en": "When the new bridge opens next year, traffic will move much faster.",
+    "tr": "Yeni köprü gelecek yıl açıldığında trafik çok daha hızlı akacak."
+   },
+   {
+    "en": "This is the first time the museum has attracted more than a million visitors.",
+    "tr": "Müzenin bir milyondan fazla ziyaretçi çekmesi ilk kez oluyor."
+   },
+   {
+    "en": "While the engineers were testing the engine, a fire broke out.",
+    "tr": "Mühendisler motoru test ederken yangın çıktı."
+   },
+   {
+    "en": "In 1900 nobody expected that the world would change so quickly.",
+    "tr": "1900'de kimse dünyanın bu kadar hızlı değişeceğini beklemiyordu."
+   },
+   {
+    "en": "By 2040 scientists will have mapped the entire seabed.",
+    "tr": "2040'a kadar bilim insanları tüm deniz tabanının haritasını çıkarmış olacak."
+   }
+  ],
+  "linker_ids": [],
+  "exercise_ids": [
+   "gr-tense-001",
+   "gr-tense-002",
+   "gr-tense-003",
+   "gr-tense-004",
+   "gr-tense-005",
+   "gr-tense-006",
+   "gr-tense-007",
+   "gr-tense-008",
+   "gr-tense-009",
+   "gr-tense-010",
+   "gr-tense-011",
+   "gr-tense-012",
+   "gr-tense-013",
+   "gr-tense-014",
+   "gr-tense-015",
+   "gr-tense-016"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "modals",
+  "title_tr": "Modal'lar (Kip Fiilleri)",
+  "order": 2,
+  "level": "B1",
+  "summary_tr": "Modal'lar olasılık, zorunluluk, izin, yetenek ve geçmişe dair çıkarım bildirir. YDS'de en çok \"modal + have + V3\" (geçmiş çıkarımı ve pişmanlık) ile zorunluluk/yasak ayrımı sorulur.",
+  "body_md": "### Anlam haritası\n\n| Anlam | Şimdi / gelecek | Geçmiş |\n|---|---|---|\n| Kesin çıkarım | must + V1 | **must have + V3** (olmuş olmalı) |\n| İmkânsız çıkarım | cannot / can't + V1 | **cannot have + V3** (olmuş olamaz) |\n| Olasılık | may / might / could + V1 | **may / might / could have + V3** (olmuş olabilir) |\n| Zorunluluk | must, have to, need to | had to + V1 |\n| Yasak | must not, may not, cannot | — |\n| Gereksizlik | do not have to, need not | **needn't have + V3** (yaptı ama gerekmiyordu) |\n| Tavsiye | should, ought to, had better | **should have + V3** (yapmalıydı, yapmadı) |\n| Yetenek | can, be able to | could, was able to |\n| Gerçekleşmemiş olasılık | — | **could have + V3** (yapabilirdi, yapmadı) |\n| Geçmiş alışkanlık | — | used to, would (tekrar eden eylem) |\n\n### Önemli ayrımlar\n- **must not** = yasak; **do not have to / need not** = zorunlu değil.\n- `must have + V3` kesin çıkarım; `can't have + V3` tersi. Çıkarımın **kanıtı** cümlede olur (*since, because, there are no signs of…*).\n- `should have + V3` geçmişteki eksiklik/pişmanlık: *The government should have acted earlier.*\n- `would` geçmiş alışkanlığında **durum fiilleriyle** kullanılmaz: *used to own* (✗ would own).\n- `had better` + V1: güçlü tavsiye / uyarı (olumsuz: `had better not`).\n- Modal'dan sonra fiil her zaman yalın hâldedir; **to almaz** (ought to ve have to hariç).",
+  "yds_tips_md": "- Boşluktan önce/sonra **bir \"kanıt\" cümleciği** (*since…, because…, otherwise…*) varsa çoğunlukla çıkarım modalı (must / cannot / may + have V3) aranır.\n- İkili boşluklarda ikinci boşluk çoğunlukla \"yapısal ortak\" ister: *…cannot be examined / could move* gibi iki modal birbirinden bağımsız anlam taşır; her biri için ayrı sorun: izin mi, olasılık mı, zorunluluk mu?\n- Güvenlik, kural ve bilimsel olasılık metinlerinde `may / might / can` sık; kesinlik gerektiren yerde `will / must`.\n- `otherwise` ve \"if not\" içeren cümlelerde `would (have)` aranabilir.",
+  "traps_md": "- ✗ *You must not hurry; the train was late* → gereksizlik için **needn't have hurried**.\n- ✗ *must to go*, *can to see*: modal + **to** yok.\n- `can't have + V3` ile `needn't have + V3` karıştırılır: biri çıkarım, biri gereksizlik.\n- `could` belirli bir geçmiş başarıyı değil, genel yeteneği anlatır; belirli başarıda `was able to` / `managed to`.\n- `may` yasaklayıcı olabilir (*may not enter*) — bağlama bakın.",
+  "examples": [
+   {
+    "en": "The tomb must have been sealed for centuries, since the air inside was perfectly preserved.",
+    "tr": "Mezar yüzyıllarca mühürlü kalmış olmalı, çünkü içerideki hava mükemmel korunmuştu."
+   },
+   {
+    "en": "He cannot have written the letter; he was abroad at the time.",
+    "tr": "Mektubu o yazmış olamaz; o sırada yurtdışındaydı."
+   },
+   {
+    "en": "You must not use mobile phones in the laboratory.",
+    "tr": "Laboratuvarda cep telefonu kullanmamalısınız (yasak)."
+   },
+   {
+    "en": "Visitors do not have to book in advance; tickets are sold at the door.",
+    "tr": "Ziyaretçilerin önceden rezervasyon yaptırması gerekmiyor; biletler kapıda satılıyor."
+   },
+   {
+    "en": "The team should have tested the software before releasing it.",
+    "tr": "Ekip yazılımı yayımlamadan önce test etmeliydi."
+   },
+   {
+    "en": "We could have won the match, but we missed too many chances.",
+    "tr": "Maçı kazanabilirdik ama çok fazla fırsatı kaçırdık."
+   },
+   {
+    "en": "In the 1950s few families used to own a television.",
+    "tr": "1950'lerde pek az ailenin televizyonu vardı."
+   },
+   {
+    "en": "Unless emissions fall, sea levels may rise by a metre by the end of the century.",
+    "tr": "Salımlar düşmezse deniz seviyesi yüzyıl sonuna dek bir metre yükselebilir."
+   }
+  ],
+  "linker_ids": [],
+  "exercise_ids": [
+   "gr-modal-001",
+   "gr-modal-002",
+   "gr-modal-003",
+   "gr-modal-004",
+   "gr-modal-005",
+   "gr-modal-006",
+   "gr-modal-007",
+   "gr-modal-008",
+   "gr-modal-009",
+   "gr-modal-010",
+   "gr-modal-011",
+   "gr-modal-012",
+   "gr-modal-013",
+   "gr-modal-014",
+   "gr-modal-015",
+   "gr-modal-016"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "passive_voice",
+  "title_tr": "Edilgen Çatı (Passive Voice)",
+  "order": 3,
+  "level": "B1",
+  "summary_tr": "Eylemi yapan değil, eylemden etkilenen öne çıkar: be + V3. YDS'de zaman + çatı birleşimi, modal + passive ve nesnesiz (edilgen olamayan) fiiller sorulur.",
+  "body_md": "### Biçim: be + V3 (be, zamana göre çekimlenir)\n\n| Zaman | Passive |\n|---|---|\n| Simple Present | is / are done |\n| Simple Past | was / were done |\n| Present Perfect | has / have been done |\n| Past Perfect | had been done |\n| Future | will be done |\n| Present Continuous | is / are being done |\n| Past Continuous | was / were being done |\n| Modal | can / must / should + be done; modal + have been done |\n| Infinitive | to be done; to have been done |\n| Gerund | being done; having been done |\n\n### Ne zaman edilgen?\n- Fail bilinmiyor, önemsiz ya da genel: *Hundreds of species are lost every year.*\n- Bilimsel / resmî yazım: *The samples were analysed…*\n- Fail vurgulanacaksa `by` ile eklenir.\n\n### Edilgen olmayan fiiller (nesnesiz = intransitive)\n`happen, occur, take place, arise, appear, seem, exist, consist of, belong to, last, fall, rise, die, remain` — **edilgen olmaz**: ✗ *was occurred*, ✓ *occurred*.\n\n### Özel yapılar\n- **Bildirme (reporting) passive**: *It is said that… / He is said to be…; The painting is thought to have been painted…*\n- **İki nesneli fiiller**: *She was given a prize.* (give, offer, send, show, tell)\n- **get-passive** (gündelik): *got injured*.\n- **Ettirgen make → passive'de to alır**: *He was made to repeat it.*",
+  "yds_tips_md": "- Boşluktan sonra **nesne varsa** (a new tax, the data) fiil büyük olasılıkla etken; **nesne yoksa** ve fail `by` ile gelecekse edilgen.\n- Zaman ipucu + çatı: *by the end of next year* + convert → *will have been converted*.\n- `Little / Hardly any / Few` ile başlayan cümlelerde fiil sıklıkla edilgen: *Little was known about…*\n- Infinitive/gerund soruları da çoğu kez edilgendir: *the right to be informed*, *to have been stolen*.",
+  "traps_md": "- Nesnesiz fiilleri edilgen yapmak: ✗ *The accident was occurred.*\n- `have + V3` ile `have been + V3`'ü karıştırmak: *has been built* (edilgen) / *has built* (etken).\n- Etken cümlede nesne bırakıp edilgen fiil seçmek.\n- Reporting passive'de geçmişe bakarken `to have been V3` gerekir.",
+  "examples": [
+   {
+    "en": "Large areas of rainforest are cleared every year to make room for farmland.",
+    "tr": "Her yıl geniş yağmur ormanı alanları tarım arazisi açmak için temizleniyor."
+   },
+   {
+    "en": "The first telephone exchange was built in 1878.",
+    "tr": "İlk telefon santrali 1878'de kuruldu."
+   },
+   {
+    "en": "Many accidents could have been avoided if drivers had been more careful.",
+    "tr": "Sürücüler daha dikkatli olsaydı birçok kaza önlenebilirdi."
+   },
+   {
+    "en": "The painting is thought to have been painted in the sixteenth century.",
+    "tr": "Tablonun on altıncı yüzyılda yapıldığı düşünülüyor."
+   },
+   {
+    "en": "Little was known about the disease until the 1980s.",
+    "tr": "1980'lere kadar hastalık hakkında çok az şey biliniyordu."
+   },
+   {
+    "en": "The old factory will have been converted into a museum by the end of next year.",
+    "tr": "Eski fabrika gelecek yıl sonuna kadar müzeye dönüştürülmüş olacak."
+   },
+   {
+    "en": "The documents are reported to have been stolen during the burglary.",
+    "tr": "Belgelerin soygun sırasında çalındığı bildiriliyor."
+   },
+   {
+    "en": "Several loopholes had been pointed out before the law came into force.",
+    "tr": "Yasa yürürlüğe girmeden önce birkaç boşluğa dikkat çekilmişti."
+   }
+  ],
+  "linker_ids": [],
+  "exercise_ids": [
+   "gr-pass-001",
+   "gr-pass-002",
+   "gr-pass-003",
+   "gr-pass-004",
+   "gr-pass-005",
+   "gr-pass-006",
+   "gr-pass-007",
+   "gr-pass-008",
+   "gr-pass-009",
+   "gr-pass-010",
+   "gr-pass-011",
+   "gr-pass-012",
+   "gr-pass-013",
+   "gr-pass-014",
+   "gr-pass-015",
+   "gr-pass-016"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "gerunds_infinitives",
+  "title_tr": "Gerund ve Infinitive",
+  "order": 4,
+  "level": "B2",
+  "summary_tr": "Bir fiilden sonra gelen fiilin -ing mi, to + V mi, yalın mı olacağını belirleyen kalıplar. YDS'de ikili boşluklarda, fiil kalıplarını ve edat + -ing kuralını bilmek hızlı eleme sağlar.",
+  "body_md": "### Fiilden sonra ne gelir?\n\n**Gerund (-ing) alanlar:** enjoy, avoid, suggest, recommend, consider, deny, admit, risk, postpone, delay, mind, keep, resist, involve, finish, miss, practise, imagine, can't help, give up, mention, appreciate\n\n**to-infinitive alanlar:** decide, plan, hope, expect, afford, manage, refuse, fail, tend, seem, appear, offer, promise, agree, pretend, threaten, learn, aim, intend, wish, `have yet to`\n\n**Fiil + nesne + to-inf:** allow, enable, require, force, encourage, persuade, advise, ask, expect, remind, warn, urge, invite, cause, order, tell, want\n\n**Yalın (to'suz) fiil:** make / let / have + nesne + V1 (*made them work*); duyu fiilleri (see, hear, watch) + nesne + V1/-ing; modal'lar. **Passive'de make → to alır:** *They were made to work.*\n\n### Anlam değiştirenler\n| Fiil | + -ing | + to |\n|---|---|---|\n| remember / forget | geçmişi: *I remember visiting* | yapılacak işi: *Remember to lock* |\n| stop | bırakmak: *stopped smoking* | amaç: *stopped to smoke* |\n| try | denemek: *try adding salt* | çabalamak: *try to open* |\n| regret | pişmanlık: *regret saying* | haber vermek: *regret to inform* |\n\n### Edat + -ing\nEdattan sonra fiil **her zaman -ing** olur: *by controlling, without asking, instead of ignoring, in addition to working, after leaving.*\n**Edat olan \"to\"** da -ing alır: *look forward to seeing, be used to working, object to paying, be committed to improving, key to understanding, contribute to reducing.*\n\n### Diğer kalıplar\n- Sıfat + to-inf: *able, likely, unlikely, reluctant, eager, bound, about* to\n- *too … to*, *enough … to*, *(only) to* sonuç, amaç `to`\n- *It is no use / worth / (not) worth + -ing*\n- *be/get used to -ing* alışmak ≠ *used to V1* eskiden\n- Perfect: *to have done / having done* (daha önce olmuş); passive: *to be done / being done*",
+  "yds_tips_md": "- Boşluktan **önceki fiile veya edata** bakın; kalıp çoğunlukla onu belirler (*began making / to make* ikisi de olur; *enable … to*, *possible to* → to).\n- `with + nesne + V-ing` (*with new railroads spreading*) isim + ing = eş zamanlı durum.\n- \"the first / only / last person **to** suggest\" → sıra sayısı + to-inf.\n- Edat sonrası cevap şıklarında hem `to V` hem `-ing` varsa **-ing**'i seçin.",
+  "traps_md": "- ✗ *look forward to see*, ✗ *object to pay* (edat to + -ing).\n- ✗ *enjoy to read*, ✗ *suggest to go*, ✗ *avoid to make*.\n- ✗ *let them to go*; ✓ *let them go.*\n- `used to + V1` ile `be used to + -ing` karıştırılır.\n- Anlamı değiştiren fiiller (stop, remember) bağlamla seçilir.",
+  "examples": [
+   {
+    "en": "Many governments have considered lowering the minimum voting age.",
+    "tr": "Birçok hükümet asgari oy verme yaşını düşürmeyi değerlendirdi."
+   },
+   {
+    "en": "Researchers have yet to find a cure for the disease.",
+    "tr": "Araştırmacılar hastalık için henüz bir tedavi bulamadı."
+   },
+   {
+    "en": "The manager made the employees work extra hours.",
+    "tr": "Müdür çalışanları fazladan mesai yaptırdı."
+   },
+   {
+    "en": "He admitted having copied the confidential file.",
+    "tr": "Gizli dosyayı kopyaladığını itiraf etti."
+   },
+   {
+    "en": "We look forward to seeing you at the conference.",
+    "tr": "Sizi konferansta görmeyi dört gözle bekliyoruz."
+   },
+   {
+    "en": "Remember to switch off the lights before you leave.",
+    "tr": "Çıkmadan önce ışıkları kapatmayı unutma."
+   },
+   {
+    "en": "By controlling the temperature, farmers can increase their yields.",
+    "tr": "Sıcaklığı kontrol ederek çiftçiler verimlerini artırabilir."
+   },
+   {
+    "en": "She is believed to have been the first woman to cross the desert on foot.",
+    "tr": "Çölü yaya geçen ilk kadın olduğuna inanılıyor."
+   },
+   {
+    "en": "The tunnel was too narrow for two lorries to pass at once.",
+    "tr": "Tünel iki kamyonun aynı anda geçmesi için fazla dardı."
+   }
+  ],
+  "linker_ids": [],
+  "exercise_ids": [
+   "gr-ger-001",
+   "gr-ger-002",
+   "gr-ger-003",
+   "gr-ger-004",
+   "gr-ger-005",
+   "gr-ger-006",
+   "gr-ger-007",
+   "gr-ger-008",
+   "gr-ger-009",
+   "gr-ger-010",
+   "gr-ger-011",
+   "gr-ger-012",
+   "gr-ger-013",
+   "gr-ger-014",
+   "gr-ger-015",
+   "gr-ger-016",
+   "gr-ger-017"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "participle_reduction",
+  "title_tr": "Kısaltma (Participle ve Cümlecik Kısaltma)",
+  "order": 5,
+  "level": "B2",
+  "summary_tr": "Zarf ve sıfat cümleciklerini -ing / V3 / being ile kısaltma. Ortak özne ve etken/edilgen anlam doğru yapıyı belirler; YDS'de boşluk çoğunlukla -ing, V3 ya da having V3 arasındadır.",
+  "body_md": "### Kısaltmanın temel kuralı\nİki cümlenin **öznesi aynıysa** (ya da sıfat cümleciğinde özne bağlaç ise) yan cümleyi kısaltabiliriz.\n\n| Uzun biçim | Kısa biçim | Kural |\n|---|---|---|\n| *The man who lives next door…* | *The man living next door…* | etken → **V-ing** |\n| *The data which were collected…* | *The data collected…* | edilgen → **V3** |\n| *As he felt tired, he went home.* | *Feeling tired, he went home.* | etken → V-ing |\n| *Because it was built in 1932, the bridge…* | *Built in 1932, the bridge…* | edilgen → V3 / Being V3 |\n| *After he had finished…* | ***Having finished…*** | önce olan → having V3 |\n| *After she emerged from…* | *After emerging from…* | bağlaç kalabilir: after, before, while, when, since, although |\n\n### Önemli noktalar\n- **Etken ↔ V-ing, edilgen ↔ V3.** Soruda önce özne–fiil ilişkisine bakın: özne eylemi mi yapıyor yoksa eylemden mi etkileniyor?\n- **Önce–sonra**: bitmiş ve daha önce olan eylem → `Having + V3`; edilgen önceyse `Having been + V3`.\n- **Olumsuz:** *Not knowing the answer, …* / *Having not…* değil, **Not having…**.\n- **with + isim + V-ing/V3**: *with prices rising, with the work finished.*\n- **Sıfat cümleciği kısaltma**: relative pronoun + be silinir: *the report (which was) published last year*.\n- **Zarf anlamlı bağlaçlar** kısaltmada kalabilir: *Although living abroad, …*, *Since moving here, …*\n\n### Asılı participle (dangling)\nKısaltılan cümleciğin öznesi ana cümlenin özneyle aynı olmalıdır:\n✗ *Walking down the street, the rain started.* ✓ *Walking down the street, I felt the rain start.*",
+  "yds_tips_md": "- Şıklarda `-ing`, `to V`, `V3`, `having V3` karışımı varsa önce **özne–eylem ilişkisi**, sonra **zaman sırası** kontrol edilir.\n- İsimden sonra boşluk: *new railroads ---- across Europe* → ing (railroads yayılıyor, eş zamanlı); *the data ---- last year* → V3 (toplanan).\n- `After / before / while / by / on / without` + **V-ing** yan cümle kısaltması çok sorulur.\n- Kısaltma tek başına \"bağlaç\" gibi anlam taşır: neden, zaman, koşul; cümleye mantıken uyup uymadığına bakın.",
+  "traps_md": "- ✗ *The woman spoken to the police* (etken: speaking). ✗ *The tickets selling online* (edilgen: sold).\n- `Having + V3` yerine `V-ing` seçmek: bitmiş eylem önceyse having.\n- `Being` bırakılabilir ama `Having been`'i unutmayın: *Having been warned, …*\n- Özne uyuşmazlığı (dangling participle).",
+  "examples": [
+   {
+    "en": "The company, founded in 1998, now employs over three thousand people.",
+    "tr": "1998'de kurulan şirket bugün üç binden fazla kişi çalıştırıyor."
+   },
+   {
+    "en": "Having finished the experiment, the students wrote their reports.",
+    "tr": "Deneyi bitiren öğrenciler raporlarını yazdı."
+   },
+   {
+    "en": "Not knowing the language, he found it hard to communicate.",
+    "tr": "Dili bilmediği için iletişim kurmakta zorlandı."
+   },
+   {
+    "en": "The factors affecting climate change are complex.",
+    "tr": "İklim değişikliğini etkileyen etkenler karmaşıktır."
+   },
+   {
+    "en": "With oil prices rising, many families are cutting their expenses.",
+    "tr": "Petrol fiyatları yükselirken birçok aile harcamalarını kısıyor."
+   },
+   {
+    "en": "The measures taken last year have not solved the problem.",
+    "tr": "Geçen yıl alınan önlemler sorunu çözmedi."
+   },
+   {
+    "en": "After emerging victorious from the war, the country faced an economic crisis.",
+    "tr": "Savaştan zaferle çıktıktan sonra ülke ekonomik bir krizle karşılaştı."
+   },
+   {
+    "en": "Compared with other regions, the coast receives far more rainfall.",
+    "tr": "Diğer bölgelerle karşılaştırıldığında kıyı çok daha fazla yağış alıyor."
+   }
+  ],
+  "linker_ids": [],
+  "exercise_ids": [
+   "gr-red-001",
+   "gr-red-002",
+   "gr-red-003",
+   "gr-red-004",
+   "gr-red-005",
+   "gr-red-006",
+   "gr-red-007",
+   "gr-red-008",
+   "gr-red-009",
+   "gr-red-010",
+   "gr-red-011",
+   "gr-red-012",
+   "gr-red-013",
+   "gr-red-014",
+   "gr-red-015",
+   "gr-red-016"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "relative_clauses",
+  "title_tr": "Sıfat Cümlecikleri (Relative Clauses)",
+  "order": 6,
+  "level": "B1",
+  "summary_tr": "Bir ismi niteleyen who, which, that, whose, whom, where, when cümlecikleri. YDS'de doğru relative'i, edatlı yapıları ve defining/non-defining ayrımını bilmek yeter.",
+  "body_md": "### Relative'ler\n\n| Relative | Kullanım | Örnek |\n|---|---|---|\n| who | insan, özne | *the scientist **who** discovered…* |\n| whom | insan, nesne (resmî) | *the person **whom** we met* |\n| which | nesne / hayvan | *the study **which** appeared…* |\n| that | defining (insan / nesne) | *the book **that** I read* |\n| whose | aitlik (ismin önünde) | *a country **whose** economy…* |\n| where | yer | *the lab **where** it happened* |\n| when | zaman | *the year **when** it began* |\n| why | sebep (the reason) | *the reason **why**…* |\n\n### Defining ve non-defining\n- **Defining**: kimliği belirler, virgül yok, `that` olabilir: *The students **who** passed…*\n- **Non-defining**: ek bilgi, virgüllü, **that olmaz**: *Dr. Yılmaz, **who** is the head of the unit, …*\n- **Cümleyi niteleyen `which`**: *The prices rose, **which** surprised everyone.*\n\n### Edatlı relative\n*the people **with whom** we worked* = *the people (who) we worked **with***. Resmî yazıda edat + whom/which: *in which, by which, to whom, of which*. Bu durumda **that kullanılmaz**.\n\n### Nicelik + of + relative\n*some of which, many of whom, none of whom, both of which, most of whom*: *Several experts, **most of whom** were professors, …*\n\n### Relative'in yokluğu\nRelative **nesne** ise düşebilir: *the book (that) I read*. **Özne** ise düşmez; ancak kısaltma ile düşer (→ participle_reduction konusu).\n\n### whose / what / that farkı\n- `whose + isim` aitlik: *the company **whose** profits fell*\n- `what` = \"şey ki\" (isim cümleciği, nounc): *What he said was…*; öncülü olan ismi niteleyemez: ✗ *the thing what*.",
+  "yds_tips_md": "- Boşluktan önceki isme bakın: **insan mı, nesne mi, yer mi, zaman mı?** Sonra boşluktan sonra **özne mi nesne mi** geldiğini kontrol edin (özne eksikse relative özne, tam cümle varsa nesne ya da where).\n- İsimden sonra **isim** geliyorsa (*whose profits*) → `whose`.\n- Virgül + `which` → non-defining; `that` seçeneği otomatik elenir.\n- `all, everything, something, the only, the first` + **that** tercih edilir.",
+  "traps_md": "- ✗ *the place where I live in* (edat ve where birlikte): ✓ *the place where I live* ya da *the place I live in*.\n- ✗ *the man whom he is a doctor* → whose / who.\n- Non-defining cümlecikte `that` ✗.\n- `what` ile `which` karışıklığı: öncül isim varsa which/that, yoksa what.\n- Edat + that ✗: *in that, to that* → in which, to which.",
+  "examples": [
+   {
+    "en": "The scientist who discovered the enzyme was awarded a prize.",
+    "tr": "Enzimi keşfeden bilim insanına ödül verildi."
+   },
+   {
+    "en": "This is the laboratory where the experiments were carried out.",
+    "tr": "Burası deneylerin yapıldığı laboratuvar."
+   },
+   {
+    "en": "The company whose profits fell sharply has announced layoffs.",
+    "tr": "Karı sert düşen şirket işten çıkarma açıkladı."
+   },
+   {
+    "en": "The report, which was published last week, has caused controversy.",
+    "tr": "Geçen hafta yayımlanan rapor tartışma yarattı."
+   },
+   {
+    "en": "Several experts, most of whom were professors, signed the petition.",
+    "tr": "Çoğu profesör olan birkaç uzman dilekçeyi imzaladı."
+   },
+   {
+    "en": "The method by which the samples were tested has been criticised.",
+    "tr": "Örneklerin test edildiği yöntem eleştirildi."
+   },
+   {
+    "en": "2008 was the year when the global crisis began.",
+    "tr": "2008, küresel krizin başladığı yıldı."
+   },
+   {
+    "en": "Everything that he said turned out to be true.",
+    "tr": "Söylediği her şey doğru çıktı."
+   }
+  ],
+  "linker_ids": [],
+  "exercise_ids": [
+   "gr-relcl-001",
+   "gr-relcl-002",
+   "gr-relcl-003",
+   "gr-relcl-004",
+   "gr-relcl-005",
+   "gr-relcl-006",
+   "gr-relcl-007",
+   "gr-relcl-008",
+   "gr-relcl-009",
+   "gr-relcl-010",
+   "gr-relcl-011",
+   "gr-relcl-012",
+   "gr-relcl-013",
+   "gr-relcl-014",
+   "gr-relcl-015",
+   "gr-relcl-016"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "noun_clauses",
+  "title_tr": "İsim Cümlecikleri (Noun Clauses)",
+  "order": 7,
+  "level": "B2",
+  "summary_tr": "Cümle içinde özne, nesne ya da tümleç görevi gören that, wh- (what, why, how…), whether / if cümlecikleri. YDS'de that ↔ what ↔ whether seçimi ve düz cümle sırası sorulur.",
+  "body_md": "### Üç tür\n| Tür | Giriş sözcüğü | Örnek |\n|---|---|---|\n| Bildirme | **that** | *Scientists believe **that** the climate is changing.* |\n| Soru | **what, who, which, whose, when, where, why, how** | *No one knows **why** it failed.* |\n| Evet/hayır | **whether / if** | *We don't know **whether** the plan will work.* |\n\n### Temel kurallar\n1. **Düz cümle sırası**: soru kalıbı değil: ✗ *I wonder why did it fail.* ✓ *I wonder why it failed.*\n2. **that** cümleciğin içinde görev almaz (bağlaç). **what** ise cümleciğin içinde özne/nesnedir ve \"şey(ler)\" demektir: *What he said was wrong* ≈ *The thing that he said…*\n3. **whether** her konumda kullanılır; **if** yalnızca fiil/sıfat sonrasında nesne cümleciğinde (özne ya da edat sonrası ✗). *Whether he will come is unclear.*; *The question of **whether** to go…*\n4. **whatever, whoever, whenever, however** = \"ne olursa / kim olursa…\": *Whoever wins will be rewarded.*\n5. **The fact that**, **the idea that**, **the claim that** gibi isim + that: isim cümleciği açıklar.\n6. **it … that** yapısı: *It is clear that…, It is believed that…, It is important that…*\n7. **Soru sözcüğü + to-inf**: *how to solve it, what to do.*\n8. Edat sonrası: *depends on **whether**…* ve *interested in **what**…* (that ✗; whether/what/how).\n\n### Çift yapılar\n`whether … or (not)`, `whether or not`: *whether the project will succeed or not*.",
+  "yds_tips_md": "- Boşluğun bulunduğu cümleciğin **içinde eksik bir öğe var mı?** Özne ya da nesne eksikse **what / who / which**; eksik yoksa **that**.\n- Cümleciğin başındaki boşluk + özne yerine geçecekse **whether / what / that** sorusu: *---- he will accept is not known* → whether.\n- Edattan sonra `that` kullanılmaz; `whether`, `what`, `how`, `why` gelir.\n- Cloze'da `how / what / why / where / when` içeren şıklarda önce fiilin ihtiyacını belirleyin (nesne mi, durum bilgisi mi).",
+  "traps_md": "- Dolaylı soruda devrik sıra: ✗ *do not know where is he.*\n- `if` ile `whether`: ✗ *The question if he is right* → whether.\n- `that` yerine `what` kullanmak: ✗ *The report showed what the economy grew* → that.\n- `what` ile `which`: önceki isim varsa which, yoksa what.\n- *The fact that* sonrasında **tam cümle** gelir (relative değil).",
+  "examples": [
+   {
+    "en": "Experts agree that the climate is changing faster than expected.",
+    "tr": "Uzmanlar iklimin beklenenden hızlı değiştiği konusunda hemfikir."
+   },
+   {
+    "en": "No one knows why the experiment failed.",
+    "tr": "Deneyin neden başarısız olduğunu kimse bilmiyor."
+   },
+   {
+    "en": "Whether the plan will succeed depends on public support.",
+    "tr": "Planın başarılı olup olmayacağı halkın desteğine bağlı."
+   },
+   {
+    "en": "What the committee decided surprised everyone.",
+    "tr": "Komitenin karar verdiği şey herkesi şaşırttı."
+   },
+   {
+    "en": "It is widely believed that stress affects memory.",
+    "tr": "Stresin belleği etkilediğine yaygın olarak inanılıyor."
+   },
+   {
+    "en": "The study shows how the disease spreads through water.",
+    "tr": "Çalışma hastalığın su yoluyla nasıl yayıldığını gösteriyor."
+   },
+   {
+    "en": "Whoever completes the course first will receive a certificate.",
+    "tr": "Kursu ilk bitiren kişi sertifika alacak."
+   },
+   {
+    "en": "The fact that prices have doubled worries consumers.",
+    "tr": "Fiyatların iki katına çıkması tüketicileri endişelendiriyor."
+   }
+  ],
+  "linker_ids": [],
+  "exercise_ids": [
+   "gr-nounc-001",
+   "gr-nounc-002",
+   "gr-nounc-003",
+   "gr-nounc-004",
+   "gr-nounc-005",
+   "gr-nounc-006",
+   "gr-nounc-007",
+   "gr-nounc-008",
+   "gr-nounc-009",
+   "gr-nounc-010",
+   "gr-nounc-011",
+   "gr-nounc-012",
+   "gr-nounc-013",
+   "gr-nounc-014",
+   "gr-nounc-015",
+   "gr-nounc-016"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "conditionals",
+  "title_tr": "Koşul Cümleleri ve Wish (If / Wish)",
+  "order": 8,
+  "level": "B1",
+  "summary_tr": "If cümlelerinin dört tipi, karışık tipler, unless / provided that / in case gibi koşul bağlaçları ile wish, as if, if only, it's high time yapıları.",
+  "body_md": "### Dört temel tip\n\n| Tip | If cümleciği | Ana cümle | Anlam |\n|---|---|---|---|\n| 0 | Simple Present | Simple Present | genel doğru: *If you heat ice, it melts.* |\n| 1 | Simple Present | will / can / may + V1 | gerçek olasılık: *If it rains, we will stay.* |\n| 2 | Simple Past (be → were) | would / could + V1 | şimdiki/gelecek hayalî durum: *If I had more time, I would help.* |\n| 3 | Past Perfect | would have + V3 | geçmişe dönük hayalî: *If he had known, he would have acted.* |\n| Karışık | Past Perfect | would + V1 | geçmiş sebep → şimdiki sonuç: *If she had studied, she would be a doctor now.* |\n\n### Koşul bağlaçları (anlam aynı, yapı If gibi)\n`unless` (= if … not), `provided / providing (that)`, `as long as`, `on condition that`, `supposing / suppose`, `in case` (= önlem olarak), `otherwise` (= yoksa, ayrı cümlede), `but for / without` (= olmasaydı), `even if` (= olsa bile).\n- `unless` zaten olumsuz: ✗ *unless he doesn't come*.\n- `in case + Simple Present`: *Take an umbrella in case it rains.* (will ✗)\n\n### Wish / if only\n| Yapı | Anlam | Örnek |\n|---|---|---|\n| wish + Simple Past | şimdiki üzüntü | *I wish I had more time.* |\n| wish + Past Perfect | geçmiş pişmanlık | *I wish I had left earlier.* |\n| wish + would | şikâyet / gelecek isteği | *I wish it would stop raining.* |\n| as if / as though + Past | gerçek dışı benzetme | *He talks as if he knew everything.* |\n| It's (high) time + Past | \"artık … zamanı geldi\" | *It's high time we took action.* |\n| would rather + Past | tercih (başkasının eylemi) | *I'd rather you stayed.* |",
+  "yds_tips_md": "- Boşluktan **hem if cümleciğine hem ana cümleye** bakın; ikisi birbirini tamamlar. *If the government **had increased** … the project **would not have collapsed**.*\n- `Unless` sorusunda ana cümle genellikle olumlu (*will continue*).\n- `Were / Had / Should` ile başlayan cümleler \"if\"in devrik hâlidir → `inversion` konusu.\n- `wish`, `as if`, `it's high time` hep **bir basamak geri zaman** ister.",
+  "traps_md": "- ✗ *If it will rain* (if cümleciğinde will yok).\n- ✗ *unless … not*.\n- ✗ *If I would have known* → had known.\n- `in case` ≠ `if`: *in case it rains* = yağarsa diye (önlem).\n- Karışık tipte zaman ipuçlarını (*now / yesterday*) gözden kaçırmak.",
+  "examples": [
+   {
+    "en": "If the government had increased funding last year, the project would not have collapsed.",
+    "tr": "Hükümet geçen yıl fonu artırsaydı proje çökmezdi."
+   },
+   {
+    "en": "Unless the rules are enforced strictly, illegal fishing will continue.",
+    "tr": "Kurallar sıkı uygulanmazsa yasa dışı avcılık sürecek."
+   },
+   {
+    "en": "I wish I had heard the warning earlier.",
+    "tr": "Keşke uyarıyı daha erken duysaydım."
+   },
+   {
+    "en": "Take a coat in case it gets cold later.",
+    "tr": "Daha sonra hava soğursa diye bir ceket al."
+   },
+   {
+    "en": "If she had accepted the offer, she would be living in London now.",
+    "tr": "Teklifi kabul etseydi şimdi Londra'da yaşıyor olurdu."
+   },
+   {
+    "en": "Provided that the weather remains favourable, the expedition will set off on Monday.",
+    "tr": "Hava elverişli kalırsa keşif gezisi pazartesi yola çıkacak."
+   },
+   {
+    "en": "It is high time the government took measures to protect the forests.",
+    "tr": "Hükümetin ormanları korumak için önlem alma zamanı geldi."
+   },
+   {
+    "en": "Without the support of volunteers, the festival would not have been possible.",
+    "tr": "Gönüllülerin desteği olmasaydı festival mümkün olmazdı."
+   }
+  ],
+  "linker_ids": [],
+  "exercise_ids": [
+   "gr-cond-001",
+   "gr-cond-002",
+   "gr-cond-003",
+   "gr-cond-004",
+   "gr-cond-005",
+   "gr-cond-006",
+   "gr-cond-007",
+   "gr-cond-008",
+   "gr-cond-009",
+   "gr-cond-010",
+   "gr-cond-011",
+   "gr-cond-012",
+   "gr-cond-013",
+   "gr-cond-014",
+   "gr-cond-015",
+   "gr-cond-016"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "adverbial_clauses",
+  "title_tr": "Zarf Cümlecikleri (Zaman, Yer, Tarz)",
+  "order": 9,
+  "level": "B1",
+  "summary_tr": "Ana cümleye zaman, yer ve tarz bilgisi ekleyen yan cümlecikler. YDS'de en çok zaman bağlaçları (when, while, until, once, by the time…) ve zaman cümleciğindeki fiil zamanı sorulur.",
+  "body_md": "### Zaman bağlaçları\n\n| Bağlaç | Anlam / not |\n|---|---|\n| when | -dığında; hem kısa hem uzun eylem |\n| while / as | -ken (eş zamanlı, devam eden eylem); *as* = aynı anda gelişim |\n| before / after | önce / sonra |\n| until / till | -e kadar (olumlu fiille birlikte \"sürdü\" anlamı) |\n| as soon as / once / the moment | -ır -maz, -dıktan sonra |\n| by the time | -diğinde (bitmiş durum); ana cümle çoğu kez Perfect |\n| since / ever since | -den beri (ana cümle Present Perfect) |\n| every time / whenever | her -dığında |\n| no sooner … than / hardly … when | -ır -maz (devrik, → inversion) |\n\n### Zaman cümleciğinde fiil zamanı\n- Gelecek anlamı bile olsa zaman cümleciğinde **will yoktur**: *As soon as the results **are** out, we will…*\n- `By the time` + Simple Present → ana cümle **Future Perfect**: *By the time the software is released, engineers **will have been testing** it…*\n- `By the time` + Simple Past → ana cümle **Past Perfect**.\n- `Since` + Simple Past → ana cümle **Present Perfect**.\n\n### Yer ve tarz\n- **Yer:** where, wherever, anywhere, everywhere: *Wildflowers grow wherever there is sunlight.*\n- **Tarz:** as (-diği gibi), **as if / as though** (sanki), **just as … so** (tıpkı … gibi), like (edat): *Just as the telephone changed communication, the Internet has changed work.*\n- **Karşılaştırma:** as … as, than (→ comparisons).\n\n### Diğer zarf cümlecikleri\nNeden (*because, since, as*), sonuç (*so … that*), koşul (*if, unless*), taviz (*although*), amaç (*so that*) — bunlar ilgili bağlaç konularında.",
+  "yds_tips_md": "- Boşluk bağlaç ise önce **iki cümle arasındaki ilişkiyi** (zaman mı, tezat mı, neden mi) belirleyin, sonra zaman uyumuna bakın.\n- `while` hem zaman hem zıtlık anlamındadır: *while* + devam eden eylem = zaman; *while* + karşıtlık = \"oysa\".\n- `until` → olumlu cümlede süreklilik, olumsuz cümlede \"-e kadar … olmadı\": *Not much was known until 2003.*\n- `once` ve `as soon as` kısa bir olayın hemen ardından geleni anlatır.",
+  "traps_md": "- ✗ *when it will rain*, ✗ *after he will arrive*.\n- `since` neden de olabilir (= because); zaman ise ana cümle Perfect olur.\n- `while` ve `whereas` birbirine yakın ama `whereas` sadece zıtlık.\n- `as` hem zaman, hem neden, hem tarz → cümle anlamına bak.",
+  "examples": [
+   {
+    "en": "When the first photographs were exhibited in 1839, many painters feared for their art.",
+    "tr": "İlk fotoğraflar 1839'da sergilendiğinde birçok ressam sanatları için endişelendi."
+   },
+   {
+    "en": "Not much was known about the disease until researchers sequenced its genome in 2003.",
+    "tr": "Araştırmacılar 2003'te genomunu çözene kadar hastalık hakkında pek az şey biliniyordu."
+   },
+   {
+    "en": "The match will start as soon as the rain stops.",
+    "tr": "Yağmur durur durmaz maç başlayacak."
+   },
+   {
+    "en": "By the time the ambulance arrived, the injured man had lost consciousness.",
+    "tr": "Ambulans geldiğinde yaralı adam bilincini yitirmişti."
+   },
+   {
+    "en": "Wildflowers grow wherever there is enough sunlight and moisture.",
+    "tr": "Yabani çiçekler yeterli ışık ve nem olan her yerde yetişir."
+   },
+   {
+    "en": "He behaved as if he had never met her before.",
+    "tr": "Onu daha önce hiç görmemiş gibi davrandı."
+   },
+   {
+    "en": "Just as the telephone transformed communication, the Internet has changed the way we work.",
+    "tr": "Telefon iletişimi nasıl dönüştürdüyse İnternet de çalışma biçimimizi öyle değiştirdi."
+   },
+   {
+    "en": "Ever since the factory opened, the river has been badly polluted.",
+    "tr": "Fabrika açıldığından beri nehir ağır biçimde kirlendi."
+   }
+  ],
+  "linker_ids": [],
+  "exercise_ids": [
+   "gr-advcl-001",
+   "gr-advcl-002",
+   "gr-advcl-003",
+   "gr-advcl-004",
+   "gr-advcl-005",
+   "gr-advcl-006",
+   "gr-advcl-007",
+   "gr-advcl-008",
+   "gr-advcl-009",
+   "gr-advcl-010",
+   "gr-advcl-011",
+   "gr-advcl-012",
+   "gr-advcl-013",
+   "gr-advcl-014",
+   "gr-advcl-015",
+   "gr-advcl-016"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "prepositions",
+  "title_tr": "Edatlar (Bağımlı Edatlar ve Zaman/Yer Edatları)",
+  "order": 10,
+  "level": "B1",
+  "summary_tr": "Her YDS'de iki gramer sorusu (10–11) ve cloze'da iki soru edat bilgisi ister. Çoğu bağımlı edat kalıbı (isim / fiil / sıfat + edat) ezberlenmelidir; zaman ve yer edatları ise mantıkla seçilir.",
+  "body_md": "### 1. Bağımlı edat kalıpları (en çok sorulanlar)\n\n**Sıfat + edat:** aware **of**, concerned **with / about**, dependent **on**, responsible **for**, capable **of**, familiar **with**, famous **for**, similar **to**, different **from**, typical **of**, essential **to**, sensitive **to**, afraid **of**, based **on**, committed **to**, interested **in**, responsible **to**.\n\n**Fiil + edat:** consist **of**, depend / rely / insist **on**, result **in** (sonuç) / result **from** (neden), contribute **to**, lead **to**, focus **on**, benefit **from**, suffer **from**, refer **to**, apply **to / for**, differ **from**, protect **from / against**, prevent **from**, participate **in**, succeed **in**, specialise **in**, derive **from**, account **for**, comply **with**, cope **with**, attribute … **to**, lack (edatsız), regard … **as**.\n\n**İsim + edat:** increase / decrease / change **in**, demand **for**, effect / impact / influence **on**, reason **for**, solution **to**, access **to**, cause **of**, lack **of**, difference **between**, attitude **towards**, role **in**, evidence **of / for**, damage **to**, need **for**, relationship **between / with**, information **on / about**, protection **against / from**.\n\n### 2. Zaman edatları\n| Edat | Kullanım |\n|---|---|\n| **at** | saat, an: *at noon* |\n| **on** | gün, tarih: *on 12 May* |\n| **in** | ay, yıl, yüzyıl, mevsim: *in 1946* |\n| **since / for** | başlangıç noktası / süre |\n| **by / until** | **by** = en geç (tek seferlik), **until** = süren bir eylem için |\n| **during / throughout / over** | boyunca |\n| **within** | süre içinde |\n| **from … to / until** | -den -e |\n\n### 3. Yer ve yön edatları\n**in** (içinde), **on** (üzerinde, temas), **at** (nokta), **among** (üçten fazla), **between** (iki), **across** (karşıdan karşıya / boyunca yayılan), **through** (içinden), **along** (boyunca), **around**, **beneath / above**, **opposite**, **beyond** (ötesinde), **towards**.\n\n### 4. Edat öbekleri → `clause_vs_phrase`\n*due to, thanks to, in terms of, in spite of…* gibi edat öbekleri ayrı konudadır.",
+  "yds_tips_md": "- Boşluktan **önceki sözcüğe** bakın: edatı genellikle o belirler (*role **in**, access **to**, attitude **towards***).\n- İkili boşlukta (**--- / ---**) iki kalıbı ayrı ayrı doğrulayın; çoğunlukla tek kalıbı kesin bilmek 2–3 şıkkı eler.\n- Zaman edatı şıklarında **sürenin türünü** düşünün: nokta mı (*at, on, in*), süre mi (*for, during, over*), başlangıç mı (*since*)?\n- *result in / result from* ve *protect from / against* gibi iki edatın da doğru olabildiği durumlarda **şıklarda diğer seçenek yanlış** olur.",
+  "traps_md": "- ✗ *depend of*, ✗ *interested on*, ✗ *different than* (BrE'de from/to).\n- `since` yerine `for`, `during` yerine `for` karıştırılır: *for three years / during the war*.\n- `result in` (sonuca yol açmak) ↔ `result from` (…den kaynaklanmak).\n- `between` (iki) ↔ `among` (çok).\n- Edat + that ✗, edat + gerund ✓.",
+  "examples": [
+   {
+    "en": "Sleep plays a crucial role in memory.",
+    "tr": "Uyku belleğte çok önemli bir rol oynar."
+   },
+   {
+    "en": "Patients suffering from chronic pain may benefit from the new therapy.",
+    "tr": "Kronik ağrı çeken hastalar yeni tedaviden yararlanabilir."
+   },
+   {
+    "en": "There has been a sharp increase in the demand for renewable energy.",
+    "tr": "Yenilenebilir enerjiye talepte keskin bir artış oldu."
+   },
+   {
+    "en": "The law prevents companies from dumping waste.",
+    "tr": "Yasa şirketlerin atık dökmesini engeller."
+   },
+   {
+    "en": "The prize was awarded to him in recognition of his contribution to physics.",
+    "tr": "Ödül, fiziğe katkısının takdiri olarak ona verildi."
+   },
+   {
+    "en": "During the nineteenth century, railways spread across Europe at an astonishing speed.",
+    "tr": "On dokuzuncu yüzyılda demiryolları Avrupa'ya şaşırtıcı bir hızla yayıldı."
+   },
+   {
+    "en": "The company has been losing money since 2019.",
+    "tr": "Şirket 2019'dan beri zarar ediyor."
+   },
+   {
+    "en": "Children are very sensitive to changes in routine.",
+    "tr": "Çocuklar rutindeki değişikliklere çok duyarlıdır."
+   }
+  ],
+  "linker_ids": [],
+  "exercise_ids": [
+   "gr-prep-001",
+   "gr-prep-002",
+   "gr-prep-003",
+   "gr-prep-004",
+   "gr-prep-005",
+   "gr-prep-006",
+   "gr-prep-007",
+   "gr-prep-008",
+   "gr-prep-009",
+   "gr-prep-010",
+   "gr-prep-011",
+   "gr-prep-012",
+   "gr-prep-013",
+   "gr-prep-014",
+   "gr-prep-015",
+   "gr-prep-016",
+   "gr-prep-017",
+   "gr-prep-018"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "correlatives",
+  "title_tr": "İkili Bağlaçlar (Correlative Conjunctions)",
+  "order": 11,
+  "level": "B2",
+  "summary_tr": "YDS'nin her sınavda en az bir kez ve genelde 15. soruda sorduğu konu: iki boşluğun birlikte çalıştığı ikili yapılar. Çiftin her iki yarısını ve cümledeki anlam ilişkisini bilmek yeter.",
+  "body_md": "### Çiftler ve işlevleri\n\n| Çift | Anlam | Not |\n|---|---|---|\n| **both … and** | hem … hem | çoğul fiil |\n| **not only … but (also)** | yalnız … değil, … da | *Not only* başta ise **devrik** |\n| **either … or** | ya … ya | fiil yakın özneye uyar |\n| **neither … nor** | ne … ne | olumsuz anlam; fiil olumlu |\n| **whether … or (not)** | … ya da … olup olmadığı | isim cümleciği / koşul |\n| **so … that** | o kadar … ki (sıfat/zarf) | *so + adj + that* |\n| **such … that** | o kadar … ki (isim) | *such a + adj + noun + that* |\n| **as … as** | -kadar | eşitlik; olumsuz: *not as/so … as* |\n| **the more … the more** | ne kadar … o kadar | karşılaştırma + karşılaştırma |\n| **no sooner … than / hardly (scarcely) … when** | -ır -maz | devrik yapı |\n| **not until … (did/was)** | ancak … -ince | devrik |\n| **rather … than / would rather … than** | … yerine | |\n| **just as … so** | tıpkı … gibi | |\n| **between … and, from … to** | arasında; -den -e | edat çifti |\n\n### Dikkat edilecekler\n1. **Yapısal paralellik:** çiftin iki yarısından sonra **aynı dilbilgisel öğe** gelir: *both **cheaper and** cleaner*, *either **in** Paris or **in** Rome*.\n2. **so / such:** *so* + sıfat/zarf; *such (a)* + (sıfat) + isim. *so many/much/few/little* + isim.\n3. **neither … nor** ile **olumlu fiil** kullanılır (çift olumsuzluk olmaz).\n4. **whether … or** bir **seçenek** sunar, **either … or** ise bir **tercih** yaptırır.\n5. **Ayrıntı:** *not only … but also* = *both … and* + vurgu; *as well as* eşdeğer ama çift değil.",
+  "yds_tips_md": "- Boşluklar **çift** ise önce kesin olmayan yarıyı ele; **sentez** anlamını bulun: ikisi mi geçerli (**both / not only**), biri mi (**either**), hiçbiri mi (**neither**), sonuç mu (**so … that**)?\n- **that** ile devam ediyorsa (…… that) → **so/such**.\n- **than** varsa → **rather … than, no sooner … than, more … than**; **when** varsa → **hardly/scarcely … when**.\n- **or** ise **either/whether/rather**; **and** ise **both** / (not only…but also).\n- Cümle anlamı olumsuzsa (*… failed, so …*) **neither … nor** düşünün.",
+  "traps_md": "- ✗ *Both A or B*, ✗ *Neither A or B*, ✗ *Either A nor B*.\n- *such* + sıfat (✗ *such boring*) ✓ *such a boring film / so boring.*\n- ✗ *no sooner … when*, ✗ *hardly … than* (doğrusu *no sooner … than*, *hardly … when*).\n- `as … as` olumsuzda `so … as` de olabilir.\n- *Not only* başta ise **özne–yardımcı fiil yer değiştirir**; sonra gelen *but also* değişmez.",
+  "examples": [
+   {
+    "en": "The disease affects both children and adults.",
+    "tr": "Hastalık hem çocukları hem yetişkinleri etkiliyor."
+   },
+   {
+    "en": "Neither the tax cuts nor the new subsidies have stimulated the economy.",
+    "tr": "Ne vergi indirimleri ne de yeni teşvikler ekonomiyi canlandırabildi."
+   },
+   {
+    "en": "Scientists are still debating whether the universe will expand forever or eventually collapse.",
+    "tr": "Bilim insanları evrenin sonsuza dek genişleyip genişlemeyeceğini ya da sonunda çöküp çökmeyeceğini hâlâ tartışıyor."
+   },
+   {
+    "en": "The play was so boring that half of the audience left before the interval.",
+    "tr": "Oyun o kadar sıkıcıydı ki seyircilerin yarısı ara vermeden çıktı."
+   },
+   {
+    "en": "It was such a cold winter that many rivers froze completely.",
+    "tr": "O kadar soğuk bir kıştı ki birçok nehir tamamen dondu."
+   },
+   {
+    "en": "The more carbon dioxide the oceans absorb, the more acidic they become.",
+    "tr": "Okyanuslar ne kadar çok karbondioksit emerse o kadar asitleşir."
+   },
+   {
+    "en": "No sooner had the crisis ended than the government introduced new restrictions.",
+    "tr": "Kriz biter bitmez hükümet yeni kısıtlamalar getirdi."
+   },
+   {
+    "en": "Employees may either take a cash bonus or choose extra holiday days.",
+    "tr": "Çalışanlar ya nakit prim alabilir ya da fazladan izin günü seçebilir."
+   }
+  ],
+  "linker_ids": [
+   "not-only-but-also",
+   "either-or",
+   "neither-nor",
+   "both-and",
+   "whether-or",
+   "as-as",
+   "the-more-the-more",
+   "such-that",
+   "so-that-result",
+   "too-to",
+   "no-sooner-than",
+   "not-until"
+  ],
+  "exercise_ids": [
+   "gr-corr-001",
+   "gr-corr-002",
+   "gr-corr-003",
+   "gr-corr-004",
+   "gr-corr-005",
+   "gr-corr-006",
+   "gr-corr-007",
+   "gr-corr-008",
+   "gr-corr-009",
+   "gr-corr-010",
+   "gr-corr-011",
+   "gr-corr-012",
+   "gr-corr-013",
+   "gr-corr-014",
+   "gr-corr-015",
+   "gr-corr-016"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "clause_vs_phrase",
+  "title_tr": "Bağlaç mı, Edat mı? (although ↔ despite)",
+  "order": 12,
+  "level": "B2",
+  "summary_tr": "YDS'nin 16. gramer sorusu ve cloze'daki birçok boşluk aynı sınavı yapar: Boşluktan sonra cümle mi (özne + fiil) yoksa isim öbeği mi var? Cümle ise bağlaç, isim ise edat öbeği.",
+  "body_md": "### Altın kural\n| Boşluktan sonra | Gerekir | Örnek |\n|---|---|---|\n| **özne + fiil** (cümle) | **bağlaç** | *Although it rained, …* |\n| **isim / isim öbeği / V-ing** | **edat (öbeği)** | *Despite the rain, …* |\n\n### Sıkça çiftlenen anlamlar\n| Anlam | Bağlaç (+ cümle) | Edat (+ isim / V-ing) |\n|---|---|---|\n| taviz (-e rağmen) | although, though, even though, even if, while | **despite, in spite of**, regardless of, notwithstanding |\n| neden | because, since, as | **because of, due to, owing to, thanks to***, as a result of, on account of |\n| zıtlık | while, whereas | **unlike, in contrast to, as opposed to, contrary to** |\n| amaç | so that, in order that | **in order to + V1, so as to + V1, for the purpose of, with the aim of + V-ing** |\n| koşul | if, unless, in case, provided that | **in case of, in the event of, without, but for** |\n| ekleme | — | **in addition to, as well as, besides, apart from, along with** |\n| ayrım | — | **except (for), apart from, other than** |\n| örnek | — | **such as, like, including** |\n| yerine | — | **instead of, rather than, in place of** |\n| konu | — | **in terms of, regarding, with regard to, concerning, as for** |\n| yöntem | — | **by means of, through, by + V-ing** |\n| kaynak | — | **according to** |\n\n\\* *thanks to* = olumlu neden (\"sayesinde\"); *due to / owing to* = nötr / olumsuz neden.\n\n### Edat öbeklerinin yapısı\n`despite / in spite of / because of / due to + isim` veya `+ V-ing`. Cümle gerekiyorsa **the fact that** ile bağlaç yapılır: *Despite **the fact that** it rained, …*\n### Anlam, yapı kadar önemli\nBoşluktan sonra isim var diye hemen edat seçmeyin: anlam da uymalıdır. *Thanks to* ile *because of* ikisi de neden ifade eder ama olumlu/olumsuz ayrımı yapılır; *rather than* ile *instead of* ikisi de \"yerine\" ama farklı kullanım (rather than + V1 / V-ing / isim).",
+  "yds_tips_md": "- İlk adım: boşluktan sonra **fiil (çekimli)** var mı? Varsa bağlaç. \"the\", \"his\", \"its\" + isim → edat.\n- İkinci adım: **anlam** (taviz / neden / zıtlık…).\n- `despite` ve `in spite of` sonrası **of** ikilisi (✗ *despite of*) ve **the fact that** kalıbı sorulur.\n- *due to* ile *because of* arasında YDS'de ince fark aranmaz; `thanks to` bağlamı olumlu olmalı.\n- Boşlukta `contrary to`, `similar to`, `according to`, `compared with` gibi *to/with* ile biten öbekler, çoğunlukla anlam testidir.",
+  "traps_md": "- ✗ *Although the rain*, ✗ *Despite it rained*, ✗ *Because the fog*.\n- ✗ *despite of*, ✗ *in spite*; doğrusu *in spite of*.\n- `such as` (örnek) ile `as well as` (ve; -in yanı sıra) karıştırılır.\n- `in case` (önlem için) ≠ `if`; `in case of` + isim.\n- `instead of` ≠ `instead` (zarf).",
+  "examples": [
+   {
+    "en": "Despite the heavy rain, the match went ahead as planned.",
+    "tr": "Şiddetli yağmura rağmen maç planlandığı gibi oynandı."
+   },
+   {
+    "en": "Although it rained heavily, the match went ahead as planned.",
+    "tr": "Şiddetli yağmur yağmasına rağmen maç planlandığı gibi oynandı."
+   },
+   {
+    "en": "The flight was cancelled because of the dense fog over the airport.",
+    "tr": "Havalimanını kaplayan yoğun sis nedeniyle uçuş iptal edildi."
+   },
+   {
+    "en": "Thanks to the efforts of the rescue teams, most passengers survived.",
+    "tr": "Kurtarma ekiplerinin çabaları sayesinde yolcuların çoğu hayatta kaldı."
+   },
+   {
+    "en": "Most participants preferred the online format, whereas a few insisted on attending in person.",
+    "tr": "Katılımcıların çoğu çevrimiçi formatı tercih etti; birkaçı ise yüz yüze katılmakta ısrar etti."
+   },
+   {
+    "en": "Unlike his brother, Tom has no interest in music.",
+    "tr": "Kardeşinden farklı olarak Tom'un müziğe ilgisi yok."
+   },
+   {
+    "en": "In case of a power cut, the hospital relies on its own generators.",
+    "tr": "Elektrik kesintisi durumunda hastane kendi jeneratörlerine güvenir."
+   },
+   {
+    "en": "The council raised taxes in order to improve public transport.",
+    "tr": "Belediye toplu taşımayı geliştirmek için vergileri artırdı."
+   }
+  ],
+  "linker_ids": [
+   "although",
+   "though",
+   "even-though",
+   "despite",
+   "in-spite-of",
+   "because",
+   "because-of",
+   "due-to",
+   "thanks-to",
+   "owing-to",
+   "as-a-result-of",
+   "instead-of",
+   "rather-than",
+   "unlike",
+   "as-opposed-to",
+   "in-case",
+   "in-case-of",
+   "regardless-of",
+   "such-as",
+   "as-well-as",
+   "apart-from",
+   "besides",
+   "except-for",
+   "along-with",
+   "in-addition-to",
+   "in-contrast-to",
+   "in-order-to",
+   "with-the-aim-of",
+   "for-the-purpose-of",
+   "so-that"
+  ],
+  "exercise_ids": [
+   "gr-cvp-001",
+   "gr-cvp-002",
+   "gr-cvp-003",
+   "gr-cvp-004",
+   "gr-cvp-005",
+   "gr-cvp-006",
+   "gr-cvp-007",
+   "gr-cvp-008",
+   "gr-cvp-009",
+   "gr-cvp-010",
+   "gr-cvp-011",
+   "gr-cvp-012",
+   "gr-cvp-013",
+   "gr-cvp-014",
+   "gr-cvp-015",
+   "gr-cvp-016",
+   "gr-cvp-017",
+   "gr-cvp-018"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "linkers_contrast",
+  "title_tr": "Bağlaçlar: Zıtlık ve Taviz",
+  "order": 13,
+  "level": "B2",
+  "summary_tr": "Zıtlık (iki durum birbirine karşıt) ile taviz (beklenenin tersi bir sonuç) bağlaçları. Her sınavda çok sayıda soru bu işleve düşer; yapı (bağlaç / zarf / edat) ve noktalamayla seçilir.",
+  "body_md": "### İşlev: ZITLIK (contrast) — iki şey birbirinin karşıtı\n| Yapı | Sözcükler | Kullanım |\n|---|---|---|\n| Bağlaç (iki cümleyi bağlar) | **but, yet, while, whereas** | *Sales rose, **but** profits fell.* |\n| Zarf (yeni cümle / ; ile) | **however, in contrast, by contrast, on the other hand, conversely** | *…; **however**, …* |\n| Edat | **unlike, in contrast to, as opposed to, instead of, rather than** | *Unlike his brother, …* |\n| Düzeltme | **on the contrary** | önceki ifadeyi **reddeder**: *He isn't lazy. **On the contrary**, he works hard.* |\n| Yerine | **instead, instead of, rather than** | |\n\n### İşlev: TAVİZ (concession) — beklenenin tersi\n| Yapı | Sözcükler | Kullanım |\n|---|---|---|\n| Bağlaç | **although, though, even though, even if, while, no matter (how)** | *Although it was late, …* |\n| Zarf | **nevertheless, nonetheless, even so, still, all the same** | *It rained. **Nevertheless**, …* |\n| Edat | **despite, in spite of, regardless of, irrespective of, notwithstanding** | *Despite the rain, …* |\n\n### Hızlı ayırım\n- **but ≠ however**: but → cümlenin ortasında, noktalama: *…, but …*. however → noktalı virgülden ya da noktadan sonra, sonra virgül: *…; however, …*\n- **although / though / even though**: arkasından cümle gelir; *even though* daha güçlü; *though* sonda da kullanılır (konuşma).\n- **yet** hem bağlaç (*cheap, yet effective*) hem zarf.\n- **while / whereas**: iki durumun **karşılaştırması**; *while* aynı zamanda zaman bağlacı.\n- **on the other hand ⟷ on the one hand** ikilisi; **by contrast** = tam karşıtlık.\n- **on the contrary** ≠ **in contrast**: birincisi *önceki ifadeyi çürütür*.",
+  "yds_tips_md": "- Boşluğun **sol ve sağındaki iki bölüm** arasındaki ilişkiyi belirleyin: karşıtlık mı, beklenmeyen sonuç mu?\n- Beklenmeyen sonuç (taviz): *Although it was expensive, they bought it.* — \"pahalı\" ise \"almamaları\" beklenirdi.\n- Noktalama ipucu: boşluk virgül + sonrası cümle ise **zarf**, bağlaç olmaz (*however, nevertheless*).\n- Yapı sorusuyla birlikte (clause_vs_phrase): bağlaç sonrası **cümle**, edat sonrası **isim**.",
+  "traps_md": "- ✗ *Although … but …* (although ve but birlikte kullanılmaz).\n- ✗ *Despite of*, ✗ *In spite the weather*.\n- *however* ile cümleleri virgülle birleştirmek ✗ (virgül yerine ; veya nokta).\n- `Whereas` ve `Whether` karışıklığı.\n- `On the contrary` ile `On the other hand`: ilki reddeder, ikincisi başka bir görüş sunar.",
+  "examples": [
+   {
+    "en": "Many species can survive drought, but few can tolerate prolonged heat.",
+    "tr": "Birçok tür kuraklığa dayanabilir ama çok azı uzun süreli sıcağa dayanır."
+   },
+   {
+    "en": "The experiment was carefully designed; nevertheless, the results were inconsistent.",
+    "tr": "Deney dikkatle tasarlandı; yine de sonuçlar tutarsızdı."
+   },
+   {
+    "en": "Although the results were inconsistent, the team decided to publish them.",
+    "tr": "Sonuçlar tutarsız olmasına rağmen ekip yayımlamaya karar verdi."
+   },
+   {
+    "en": "Urban populations are growing rapidly, while rural populations are declining.",
+    "tr": "Kentsel nüfus hızla artarken kırsal nüfus azalıyor."
+   },
+   {
+    "en": "In the north, winters are long and cold; in contrast, in the south they are mild.",
+    "tr": "Kuzeyde kışlar uzun ve soğuk; buna karşılık güneyde ılıman."
+   },
+   {
+    "en": "He is not lazy. On the contrary, he is one of the hardest-working employees.",
+    "tr": "O tembel değil. Aksine en çok çalışan çalışanlardan biri."
+   },
+   {
+    "en": "Despite the heavy criticism, the minister refused to resign.",
+    "tr": "Ağır eleştirilere rağmen bakan istifa etmeyi reddetti."
+   },
+   {
+    "en": "No matter how hard they tried, the engineers could not repair the cable.",
+    "tr": "Ne kadar uğraşırlarsa uğraşsınlar mühendisler kabloyu onaramadı."
+   },
+   {
+    "en": "Prices have risen sharply. Even so, demand for housing remains strong.",
+    "tr": "Fiyatlar keskin biçimde yükseldi. Buna rağmen konut talebi güçlü kalıyor."
+   }
+  ],
+  "linker_ids": [
+   "but",
+   "yet",
+   "while",
+   "whereas",
+   "however",
+   "in-contrast",
+   "by-contrast",
+   "on-the-other-hand",
+   "on-the-contrary",
+   "instead",
+   "instead-of",
+   "rather-than",
+   "unlike",
+   "as-opposed-to",
+   "although",
+   "though",
+   "even-though",
+   "even-if",
+   "despite",
+   "in-spite-of",
+   "regardless-of",
+   "nevertheless",
+   "nonetheless",
+   "even-so",
+   "still",
+   "no-matter",
+   "irrespective-of",
+   "notwithstanding"
+  ],
+  "exercise_ids": [
+   "gr-lkcon-001",
+   "gr-lkcon-002",
+   "gr-lkcon-003",
+   "gr-lkcon-004",
+   "gr-lkcon-005",
+   "gr-lkcon-006",
+   "gr-lkcon-007",
+   "gr-lkcon-008",
+   "gr-lkcon-009",
+   "gr-lkcon-010",
+   "gr-lkcon-011",
+   "gr-lkcon-012",
+   "gr-lkcon-013",
+   "gr-lkcon-014",
+   "gr-lkcon-015",
+   "gr-lkcon-016",
+   "gr-lkcon-017"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "linkers_cause_result",
+  "title_tr": "Bağlaçlar: Neden ve Sonuç",
+  "order": 14,
+  "level": "B2",
+  "summary_tr": "Neden bildiren bağlaçlar (because, since, as, now that…) ve sonuç bildiren geçiş ifadeleri (therefore, consequently, so, thus…). Yapı (bağlaç / zarf / edat) ve noktalama, bu konuda seçimi belirler.",
+  "body_md": "### NEDEN (cause)\n| Yapı | Sözcükler | Not |\n|---|---|---|\n| Bağlaç | **because, since, as, now that, given that, seeing that, in that, for** | *Now that* = \"-diğine göre\"; *in that* = \"şu anlamda ki\"; *for* mektup üslubunda |\n| Edat | **because of, due to, owing to, thanks to, as a result of, on account of** | + isim / V-ing; *thanks to* olumlu |\n| Cümle başı | **Since / As + cümle, …** | neden önce verilir |\n\n### SONUÇ (result)\n| Yapı | Sözcükler | Not |\n|---|---|---|\n| Bağlaç | **so** | *…, so …* (virgül + so); amaç **so that** ayrıdır |\n| Zarf (geçiş) | **therefore, thus, consequently, as a result, accordingly, hence** | noktalı virgül / nokta + virgül; *hence* + isim de gelir |\n| Çift yapı | **so … that, such … that, too … to, enough … to** | → correlatives konusu |\n| Zarf-fiil | **thereby + V-ing** | *…, thereby improving* |\n\n### Hızlı kararlar\n- **Cümle mi, isim mi?** → because / because of kuralı (clause_vs_phrase).\n- **Neden mi, sonuç mu?** Önce olan neden, sonra olan sonuçtur: *Prices rose; **consequently**, demand fell.* (yükseliş neden, düşüş sonuç)\n- **Noktalama:** *however, therefore, thus* gibi zarflar iki cümleyi **kendileri bağlamaz**: ✗ *…, therefore …* (virgülle). ✓ *…; therefore, …* ya da *… . Therefore, …*\n- **since / as** → hem zaman hem neden. Neden anlamında **bilinen** gerekçeyi verir.\n- **now that** = -diğine göre (yeni durum).",
+  "yds_tips_md": "- Boşluğun **iki yanındaki cümlelerin yönü** (A → B neden–sonuç mu, B → A mı) bilinmeden bağlaç seçilmez: ok yönünü çizin.\n- Sonuç zarfları (**therefore, thus, as a result, consequently**) neredeyse aynı anlamda; YDS tekil seçenek vermez ama zıt anlamlıları (however, instead) eler.\n- Aynı soruda hem `so` hem `therefore` varsa **noktalamaya** ve boşluğun yerine bakın: cümle ortasında `, so` ; cümle başında `Therefore,`.\n- `Since` bir cümlenin başında ise **neden** (zaman değil) olduğunu doğrulayın (ana fiil Present Perfect değilse).",
+  "traps_md": "- ✗ *Because of it rained* (cümle için because).\n- ✗ *so* + isim: *so a cold winter* → such a.\n- `Owing to` ve `due to` aynıdır; `thanks to` yalnızca olumlu.\n- `therefore` ile `so` aynı cümlede birlikte ✗.\n- `since` ile `for` karıştırmayın (süre).",
+  "examples": [
+   {
+    "en": "Mobile operators focus their investment on dense urban districts, so remote villages often have no signal at all.",
+    "tr": "Operatörler yatırımlarını yoğun kent mahallelerine yöneltir; bu yüzden uzak köyler çoğu zaman hiç sinyal alamaz."
+   },
+   {
+    "en": "Large economies consume a great share of the world's energy; consequently, their policies strongly influence oil prices.",
+    "tr": "Büyük ekonomiler dünya enerjisinin büyük kısmını tüketir; sonuç olarak politikaları petrol fiyatlarını güçlü biçimde etkiler."
+   },
+   {
+    "en": "Now that most employees work from home, the company has reduced its office space.",
+    "tr": "Çalışanların çoğu evden çalıştığına göre şirket ofis alanını küçülttü."
+   },
+   {
+    "en": "The company cut emissions by 40 per cent, thereby improving its public image.",
+    "tr": "Şirket salımları yüzde 40 azaltarak kamuoyundaki imajını iyileştirdi."
+   },
+   {
+    "en": "The soil is too poor to grow crops.",
+    "tr": "Toprak ürün yetiştirmek için fazla fakir."
+   },
+   {
+    "en": "Prices of raw materials have doubled; hence manufacturers have had to raise their prices.",
+    "tr": "Hammadde fiyatları iki katına çıktı; dolayısıyla üreticiler fiyatlarını artırmak zorunda kaldı."
+   },
+   {
+    "en": "The law has been criticised in that it fails to protect small businesses.",
+    "tr": "Yasa, küçük işletmeleri korumadığı için eleştirildi."
+   },
+   {
+    "en": "Since the road was blocked by snow, the convoy took a longer route.",
+    "tr": "Yol karla kapandığı için konvoy daha uzun bir rotaya yöneldi."
+   }
+  ],
+  "linker_ids": [
+   "because",
+   "as-cause",
+   "since",
+   "given-that",
+   "now-that",
+   "in-that",
+   "seeing-that",
+   "for-cause",
+   "because-of",
+   "due-to",
+   "owing-to",
+   "thanks-to",
+   "as-a-result-of",
+   "on-account-of",
+   "therefore",
+   "thus",
+   "as-a-result",
+   "accordingly",
+   "consequently",
+   "hence",
+   "thereby",
+   "so",
+   "such-that",
+   "so-that-result",
+   "too-to"
+  ],
+  "exercise_ids": [
+   "gr-lkcau-001",
+   "gr-lkcau-002",
+   "gr-lkcau-003",
+   "gr-lkcau-004",
+   "gr-lkcau-005",
+   "gr-lkcau-006",
+   "gr-lkcau-007",
+   "gr-lkcau-008",
+   "gr-lkcau-009",
+   "gr-lkcau-010",
+   "gr-lkcau-011",
+   "gr-lkcau-012",
+   "gr-lkcau-013",
+   "gr-lkcau-014",
+   "gr-lkcau-015",
+   "gr-lkcau-016",
+   "gr-lkcau-017"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "linkers_addition_example",
+  "title_tr": "Bağlaçlar: Ekleme, Örnek, Karşılaştırma ve Vurgu",
+  "order": 15,
+  "level": "B2",
+  "summary_tr": "Bilgi ekleyen, örnek veren, benzerlik kuran ve vurgulayan bağlaçlar. Çoğunlukla paragraf akışına uyan geçiş ifadesi seçtirir; edat öbeklerinde yapı kuralı da devreye girer.",
+  "body_md": "### Ekleme (addition)\n| Yapı | Sözcükler | Not |\n|---|---|---|\n| Zarf | **in addition, moreover, furthermore, additionally, what is more, besides** | yeni cümle başında, virgülle |\n| Edat | **in addition to, as well as, apart from, besides, along with** | + isim / V-ing |\n| Çift | **not only … but also, both … and** | → correlatives |\n| Bağlaç | **and, also, too** | |\n\n### Örnek ve açıklama\n| Amaç | Sözcükler |\n|---|---|\n| örnek | **for example / for instance**, **such as**, **including**, **like** |\n| açıklama | **that is (to say), in other words, namely, i.e.** |\n| öne çıkarma | **in particular, especially, notably** |\n\n### Benzerlik / karşılaştırma\n**similarly, likewise, in the same way, in the same manner**; **just as … so**; **like** (edat); **compared with / to**, **in comparison with**.\n\n### Vurgu ve özet\n| İşlev | Sözcükler |\n|---|---|\n| gerçekten, hatta | **in fact, indeed, actually, as a matter of fact** |\n| her şeyden önce | **above all, first and foremost** |\n| nitekim, zaten | **after all** (gerekçe ekler) |\n| özet / sonuç | **in short, in brief, to sum up, in conclusion, overall, all in all** |\n\n### Pratik kurallar\n- `such as` + örnekler listesi; `including` listeyi **içine alır**; `like` edattır.\n- `as well as` ve `in addition to` ek bilgi verir, ikisi de **edat**tır (+ isim / V-ing).\n- `moreover / furthermore / in addition` cümleler arasında kullanılır; **but ile birlikte ✗**.\n- `in other words` = aynı fikri **farklı** ifade eder.",
+  "yds_tips_md": "- Cloze'da boşluk tek bir geçiş ifadesidir: **önceki cümlede ne verildiği**, **sonrakinde ne eklendiği**nin ilişkisine bakın (aynı yönde mi → addition / similarly; zıt mı → contrast).\n- Edat öbeği şıkları (as well as / apart from / such as) için **boşluktan sonrası isim mi?** sorusu önce gelir.\n- `Similarly / likewise` yalnızca iki aynı yönde fikri bağlar; zıtlık kuruyorsa elenir.\n- `In fact` bir önceki fikri **pekiştirir**, çoğu zaman şiddetlendirir.",
+  "traps_md": "- ✗ *such as* ile *as well as* karışıklığı.\n- ✗ *in addition* + isim (doğrusu in addition to + isim).\n- `for example` cümle içinde sayılan örneği, `such as` ise isimden sonra gelen örnek listesini başlatır.\n- `besides` hem edat hem zarf: *besides the cost* / *Besides, it is risky.*\n- `like` ile `such as`: akademik yazımda such as tercih edilir.",
+  "examples": [
+   {
+    "en": "The new policy will reduce emissions. Moreover, it will create thousands of jobs.",
+    "tr": "Yeni politika salımı azaltacak. Ayrıca binlerce iş yaratacak."
+   },
+   {
+    "en": "Many Mediterranean countries, such as Spain and Greece, rely heavily on tourism.",
+    "tr": "İspanya ve Yunanistan gibi birçok Akdeniz ülkesi turizme büyük ölçüde bağımlıdır."
+   },
+   {
+    "en": "In addition to the heavy workload, the team faced tight deadlines.",
+    "tr": "Ağır iş yüküne ek olarak ekip sıkı teslim tarihleriyle karşılaştı."
+   },
+   {
+    "en": "Wind turbines produce no emissions. Similarly, solar panels generate electricity without polluting the air.",
+    "tr": "Rüzgâr türbinleri salım üretmez. Benzer şekilde güneş panelleri de havayı kirletmeden elektrik üretir."
+   },
+   {
+    "en": "The device is small and light; in other words, it is easy to carry.",
+    "tr": "Cihaz küçük ve hafif; yani taşıması kolay."
+   },
+   {
+    "en": "Several countries, including Norway, Sweden and Finland, have introduced similar laws.",
+    "tr": "Norveç, İsveç ve Finlandiya dahil birkaç ülke benzer yasalar getirdi."
+   },
+   {
+    "en": "The customers were furious; they had, after all, been waiting for three hours.",
+    "tr": "Müşteriler öfkeliydi; sonuçta üç saattir bekliyorlardı."
+   },
+   {
+    "en": "Apart from the cost, the proposal is also criticised for its environmental impact.",
+    "tr": "Maliyetinin yanı sıra öneri çevresel etkisi nedeniyle de eleştiriliyor."
+   }
+  ],
+  "linker_ids": [
+   "in-addition",
+   "moreover",
+   "furthermore",
+   "additionally",
+   "what-is-more",
+   "besides",
+   "as-well-as",
+   "in-addition-to",
+   "apart-from",
+   "along-with",
+   "not-only-but-also",
+   "both-and",
+   "similarly",
+   "likewise",
+   "in-the-same-way",
+   "in-comparison-with",
+   "compared-to",
+   "just-as",
+   "for-example",
+   "such-as",
+   "including",
+   "namely",
+   "in-other-words",
+   "in-particular",
+   "in-fact",
+   "indeed",
+   "above-all",
+   "after-all",
+   "in-conclusion"
+  ],
+  "exercise_ids": [
+   "gr-lkadd-001",
+   "gr-lkadd-002",
+   "gr-lkadd-003",
+   "gr-lkadd-004",
+   "gr-lkadd-005",
+   "gr-lkadd-006",
+   "gr-lkadd-007",
+   "gr-lkadd-008",
+   "gr-lkadd-009",
+   "gr-lkadd-010",
+   "gr-lkadd-011",
+   "gr-lkadd-012",
+   "gr-lkadd-013",
+   "gr-lkadd-014",
+   "gr-lkadd-015",
+   "gr-lkadd-016"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "linkers_condition_purpose_time",
+  "title_tr": "Bağlaçlar: Koşul, Amaç ve Zaman",
+  "order": 16,
+  "level": "B2",
+  "summary_tr": "Koşul (if, unless, provided that), amaç (so that, in order to, lest) ve zaman (when, until, once, prior to) bağlaçlarını işlevlerine göre toplayan konu. Yapı farkları ve fiil zamanı kuralları sınavda ayırt edicidir.",
+  "body_md": "### KOŞUL\n| İşlev | Sözcükler |\n|---|---|\n| genel koşul | **if** |\n| olumsuz koşul | **unless** (= if … not), **otherwise** (yoksa; zarf) |\n| şart | **provided / providing (that), as long as, on condition that, only if, assuming that, supposing** |\n| önlem | **in case** (+ cümle), **in case of / in the event of** (+ isim) |\n| …olmasaydı | **but for / without** + isim |\n| seçenek | **whether … or (not)** |\n- Koşul cümleciğinde **will kullanılmaz**; Simple Present gelecek anlamlıdır.\n- *Only if* ve *unless* ikisi de \"yalnızca … ise\": *Only if / Unless …*\n\n### AMAÇ\n| Yapı | Sözcükler | Not |\n|---|---|---|\n| + V1 | **to, in order to, so as to** | özne aynı |\n| + cümle | **so that, in order that** | genelde can / could / will / would |\n| olumsuz amaç | **lest … (should) + V1**, **for fear that**, **in order not to** | resmî |\n| + isim / V-ing | **for the purpose of, with the aim of, with a view to** | |\n\n### ZAMAN\n| Sözcük | Not |\n|---|---|\n| **when, whenever, as, while, as soon as, once, the moment** | zaman cümleciğinde **will yok** |\n| **before, after, until, till, by the time, since** | |\n| **during, throughout, over, prior to, within** | + isim |\n| **no sooner … than, hardly … when, not until** | devrik; → inversion |\n| **meanwhile, subsequently, thereafter, previously** | zarf; cümle başı |",
+  "yds_tips_md": "- Sınav sorularında **amaç** (so that, in order to, with the aim of) çoğunlukla **yapı** üzerinden çözülür: sonrası *V1 / cümle / isim / V-ing*?\n- `Otherwise` = \"aksi hâlde\": ilk cümle bir koşul / uyarı, ikinci cümle olumsuz sonuç.\n- **in case + Simple Present** önlem; **if + Simple Present** olasılık.\n- Zaman bağlaçlarında zaman uyumu (when / until / once + present) → adverbial_clauses.",
+  "traps_md": "- ✗ *in order that to*, ✗ *so as for*.\n- ✗ *unless … not*.\n- *provided* (that) ve *as long as* sonrasında will yok.\n- `in case of` + isim (✗ *in case of he comes*).\n- `lest` olumsuz anlam taşır: ✗ *lest … not*.\n- `during` + isim, `while` + cümle.",
+  "examples": [
+   {
+    "en": "The trial will go ahead provided that the witnesses are available.",
+    "tr": "Tanıklar hazır bulunursa dava devam edecek."
+   },
+   {
+    "en": "But for the government's support, the project would never have been completed.",
+    "tr": "Hükümetin desteği olmasaydı proje asla tamamlanamazdı."
+   },
+   {
+    "en": "Students were not rushed, lest they should make careless mistakes.",
+    "tr": "Dikkatsiz hata yapmasınlar diye öğrenciler acele ettirilmedi."
+   },
+   {
+    "en": "The council raised taxes so that it could improve public transport.",
+    "tr": "Belediye toplu taşımayı iyileştirebilmek için vergileri artırdı."
+   },
+   {
+    "en": "Many scientists work long hours with the aim of finding a cure.",
+    "tr": "Birçok bilim insanı bir tedavi bulmak amacıyla uzun saatler çalışıyor."
+   },
+   {
+    "en": "Check the settings before you start the machine.",
+    "tr": "Makineyi çalıştırmadan önce ayarları kontrol edin."
+   },
+   {
+    "en": "The device will not operate unless the safety cover is closed.",
+    "tr": "Güvenlik kapağı kapalı olmadıkça cihaz çalışmaz."
+   },
+   {
+    "en": "Not until the 1990s did most households own a computer.",
+    "tr": "Ancak 1990'lardan sonra çoğu hanede bilgisayar vardı."
+   }
+  ],
+  "linker_ids": [
+   "if",
+   "unless",
+   "provided-that",
+   "as-long-as",
+   "only-if",
+   "supposing",
+   "assuming-that",
+   "on-condition-that",
+   "in-case",
+   "in-case-of",
+   "in-the-event-of",
+   "but-for",
+   "otherwise",
+   "whether-or",
+   "so-that",
+   "in-order-that",
+   "in-order-to",
+   "so-as-to",
+   "for-the-purpose-of",
+   "with-the-aim-of",
+   "for-fear-that",
+   "lest",
+   "when",
+   "after",
+   "before",
+   "until",
+   "as-soon-as",
+   "once",
+   "by-the-time",
+   "whenever",
+   "during",
+   "prior-to",
+   "no-sooner-than",
+   "not-until",
+   "meanwhile",
+   "subsequently"
+  ],
+  "exercise_ids": [
+   "gr-lkcpt-001",
+   "gr-lkcpt-002",
+   "gr-lkcpt-003",
+   "gr-lkcpt-004",
+   "gr-lkcpt-005",
+   "gr-lkcpt-006",
+   "gr-lkcpt-007",
+   "gr-lkcpt-008",
+   "gr-lkcpt-009",
+   "gr-lkcpt-010",
+   "gr-lkcpt-011",
+   "gr-lkcpt-012",
+   "gr-lkcpt-013",
+   "gr-lkcpt-014",
+   "gr-lkcpt-015",
+   "gr-lkcpt-016",
+   "gr-lkcpt-017"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "comparisons",
+  "title_tr": "Karşılaştırmalar (Comparatives ve Superlatives)",
+  "order": 17,
+  "level": "B1",
+  "summary_tr": "Eşitlik, üstünlük ve en üstünlük yapıları; the more … the more, katlama (twice as … as), that/those of ve less/least. YDS'de sıfat/zarf biçimiyle birlikte paralel yapı da sınanır.",
+  "body_md": "### Temel yapılar\n| Yapı | Kalıp | Örnek |\n|---|---|---|\n| Eşitlik | **as + sıfat/zarf + as** | *as fast as* |\n| Olumsuz eşitlik | **not as / not so … as** | *not as reliable as* |\n| Üstünlük | **sıfat-er / more + sıfat + than** | *larger than, more reliable than* |\n| Eksiklik | **less + sıfat + than** | *less successful than* |\n| En üstünlük | **the sıfat-est / the most + sıfat** (+ in / of) | *the largest in the world* |\n| En azlık | **the least + sıfat** | |\n| Çift karşılaştırma | **the + comp. …, the + comp. …** | *The higher the temperature, the faster the reaction.* |\n| Artan | **comp. and comp.** | *more and more difficult, increasingly* |\n| Katlama | **twice / three times / half + as … as** | *twice as high as* |\n\n### Biçim kuralları\n- Tek heceli ve -y ile biten iki heceli sıfatlar **-er/-est**: *large → larger, early → earlier*.\n- Çok heceli sıfatlar **more/most**: *more important*. Düzensizler: good-better-best, bad-worse-worst, far-farther/further, little-less-least, much/many-more-most.\n- **Güçlendirici** (much, far, a lot, considerably, slightly) **comparative'den önce** gelir: *far more diverse*. **very** ✗ comparative ile: ✗ *very cheaper*.\n- `by far the + superlative`: *by far the most experienced*.\n- `one of the + superlative + çoğul isim`.\n- Karşılaştırılan öğeler **paralel** olmalı: *The population of Istanbul is larger than **that** of Ankara.* (that/those of tekrarını önler)\n- `the same … as`, `similar to`, `different from`, `compared with/to`, `like / unlike`.",
+  "yds_tips_md": "- Boşluktan **sonra than / as** var ise, boşlukta comparative veya eşitlik yapısı olur (more … than; as … as).\n- **The … the …** yapısı iki boşluğu birlikte ister: ikisinde de *the + comparative*.\n- `that of / those of` seçimi karşılaştırılan ismin tekil / çoğul olmasına bağlıdır.\n- `much / far / a lot` + comparative, `very` + sıfat / superlative (*the very best*).",
+  "traps_md": "- ✗ *more larger*, ✗ *most easiest* (çift işaret).\n- ✗ *as … than*, ✗ *more … as*.\n- ✗ *the Istanbul's population is larger than Ankara* (paralellik) → *than that of Ankara*.\n- ✗ *very more*, ✗ *much expensive* (doğrusu *far/much more expensive*).\n- Üstünlük \"in/of\" ile: *the best **in** the class / **of** all*.",
+  "examples": [
+   {
+    "en": "Renewable energy is becoming more and more competitive as costs fall.",
+    "tr": "Maliyetler düştükçe yenilenebilir enerji giderek daha rekabetçi oluyor."
+   },
+   {
+    "en": "The population of Istanbul is much larger than that of Ankara.",
+    "tr": "İstanbul'un nüfusu Ankara'nınkinden çok daha fazla."
+   },
+   {
+    "en": "The higher the temperature, the faster the reaction.",
+    "tr": "Sıcaklık ne kadar yüksekse tepkime o kadar hızlı olur."
+   },
+   {
+    "en": "This year's temperatures are twice as high as last year's.",
+    "tr": "Bu yılın sıcaklıkları geçen yılınkinin iki katı."
+   },
+   {
+    "en": "Her second novel was less successful than her first.",
+    "tr": "İkinci romanı birincisinden daha az başarılıydı."
+   },
+   {
+    "en": "The costs of living in the capital are higher than those in smaller towns.",
+    "tr": "Başkentteki yaşam maliyetleri küçük kasabalardakinden yüksek."
+   },
+   {
+    "en": "Of all the planets, Jupiter has the most moons.",
+    "tr": "Gezegenler arasında en çok uydu Jüpiter'de."
+   },
+   {
+    "en": "Music takes as many forms as there are cultures.",
+    "tr": "Müzik, kültür sayısı kadar biçim alır."
+   }
+  ],
+  "linker_ids": [
+   "as-as",
+   "the-more-the-more",
+   "compared-to",
+   "in-comparison-with",
+   "like",
+   "unlike"
+  ],
+  "exercise_ids": [
+   "gr-comp-001",
+   "gr-comp-002",
+   "gr-comp-003",
+   "gr-comp-004",
+   "gr-comp-005",
+   "gr-comp-006",
+   "gr-comp-007",
+   "gr-comp-008",
+   "gr-comp-009",
+   "gr-comp-010",
+   "gr-comp-011",
+   "gr-comp-012",
+   "gr-comp-013",
+   "gr-comp-014",
+   "gr-comp-015",
+   "gr-comp-016",
+   "gr-comp-017"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "quantifiers_determiners",
+  "title_tr": "Niceleyiciler ve Belirleyiciler (Quantifiers / Determiners)",
+  "order": 18,
+  "level": "B1",
+  "summary_tr": "Sayılabilir/sayılamaz ayrımı, much-many-few-little, some-any-no, each-every, both-either-neither, all-most, a number of / the number of gibi nicelik sözcükleri ve artikel kullanımı.",
+  "body_md": "### Sayılabilir mi, sayılamaz mı?\n| | Sayılabilir çoğul | Sayılamaz |\n|---|---|---|\n| çok | many, a large number of, a great many | much, a large amount of, a great deal of |\n| az (yetersiz) | few, fewer | little, less |\n| biraz (yeterli) | a few | a little |\n| ikisi | a lot of, plenty of, lots of, most, some, any, no, enough, all | |\n\n- **Sayılamaz** sık görülenler: *information, advice, research, evidence, progress, news, equipment, furniture, knowledge, money, damage, traffic, weather, work* → **a/an almaz, çoğul olmaz**, fiil **tekil**: *The information is …*\n- **few / little** → olumsuz, \"yetersiz\"; **a few / a little** → olumlu, \"birkaç / biraz var\".\n\n### Sayısal ifadeler\n- **the number of** + çoğul isim + **tekil** fiil: *The number of students has risen.*\n- **a number of** + çoğul isim + **çoğul** fiil: *A number of students have complained.*\n- **a large amount of / a great deal of** + sayılamaz.\n- **several, a couple of, various, numerous** + çoğul.\n\n### Both / either / neither — iki; none / any / all — üç ve fazlası\n| | İki öğe | Üç ve fazlası |\n|---|---|---|\n| ikisi / hepsi | both | all |\n| biri | either | any |\n| hiçbiri | neither | none |\n| her biri | each | each / every |\n\n- *each / every / either / neither* + **tekil** isim ve fiil.\n- *each of / either of / neither of* + the + çoğul isim + tekil fiil (gündelik dilde çoğul da olur).\n\n### Most / almost / mostly\n- **most** + isim: *Most people …*; **most of the** + isim\n- **almost all (of the)**, **almost every**, **almost the whole** — `almost` sıfat/zamir öncesi kullanılamaz: ✗ *almost people*.\n- **mostly** = çoğunlukla (zarf).\n\n### Another / other / others / the other\n*another* + tekil sayılabilir isim; *other* + çoğul; *others* = diğerleri (yalın); *the other(s)* = geri kalan belirli olan(lar).\n\n### Artikel\n*a/an* ilk sözü; *the* belirli/biricik; **hiçbir artikel**: genel çoğul/sayılamaz (*Education is …*), kıtalar, çoğu ülke. *the + sıfat* = ... kesim (*the poor, the elderly*).",
+  "yds_tips_md": "- Boşluktan sonraki **ismin türü** (sayılabilir / sayılamaz, tekil / çoğul) → önce bu belirlenir; sonra **anlam** (az / çok / yeterli).\n- `much / little` genellikle olumsuz ve soru cümlelerinde; olumlu cümlede `a lot of` / `a great deal of`.\n- *of* + zamir / belirleyici: *most of the, some of them, each of the*; **of** + zamirde \"the\" gerekmez: *both of them*.\n- İki öğeden bahsediyorsa both / either / neither; üç ve fazlasında all / any / none.",
+  "traps_md": "- ✗ *informations, advices, researches, furnitures*.\n- ✗ *a few information* → *a little information*.\n- ✗ *the amount of students* → *the number of*.\n- ✗ *almost people* / ✓ *almost all people*, *most people*.\n- ✗ *each students* (each + tekil isim).\n- `none of the + çoğul` + tekil veya çoğul fiil kabul edilir; `neither` ise çoğunlukla tekil.",
+  "examples": [
+   {
+    "en": "Most of the participants completed the questionnaire.",
+    "tr": "Katılımcıların çoğu anketi tamamladı."
+   },
+   {
+    "en": "There is very little evidence to support the theory.",
+    "tr": "Kuramı destekleyecek çok az kanıt var."
+   },
+   {
+    "en": "A number of students have complained about the new schedule.",
+    "tr": "Birkaç öğrenci yeni programdan şikâyet etti."
+   },
+   {
+    "en": "The number of students who study abroad has risen sharply.",
+    "tr": "Yurtdışında okuyan öğrenci sayısı keskin biçimde arttı."
+   },
+   {
+    "en": "Neither of the two proposals was accepted.",
+    "tr": "İki öneriden hiçbiri kabul edilmedi."
+   },
+   {
+    "en": "Each student must submit a project by Friday.",
+    "tr": "Her öğrenci cuma gününe kadar bir proje teslim etmeli."
+   },
+   {
+    "en": "A large amount of money has been spent on the project.",
+    "tr": "Projeye büyük miktarda para harcandı."
+   },
+   {
+    "en": "Almost the whole population was affected by the drought.",
+    "tr": "Nüfusun neredeyse tamamı kuraklıktan etkilendi."
+   }
+  ],
+  "linker_ids": [],
+  "exercise_ids": [
+   "gr-quant-001",
+   "gr-quant-002",
+   "gr-quant-003",
+   "gr-quant-004",
+   "gr-quant-005",
+   "gr-quant-006",
+   "gr-quant-007",
+   "gr-quant-008",
+   "gr-quant-009",
+   "gr-quant-010",
+   "gr-quant-011",
+   "gr-quant-012",
+   "gr-quant-013",
+   "gr-quant-014",
+   "gr-quant-015",
+   "gr-quant-016"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "inversion",
+  "title_tr": "Devrik Cümleler (Inversion)",
+  "order": 19,
+  "level": "C1",
+  "summary_tr": "Olumsuz ya da kısıtlayıcı bir zarf cümlenin başına geldiğinde özne ile yardımcı fiil yer değiştirir: Never had I seen…, Not only did…, Hardly had…, Should you need… YDS'de özellikle not only, no sooner, hardly, rarely ve koşul devrikleri çıkar.",
+  "body_md": "### Mantık\nOlumsuz/kısıtlayıcı ifade başa gelirse **yardımcı fiil + özne + ana fiil**; yardımcı fiil yoksa **do / does / did** eklenir.\n\n*Never **have I seen** such a thing.* — *Rarely **do scientists agree**.*\n\n### Devrik yapıyı tetikleyenler\n| Grup | İfadeler | Örnek |\n|---|---|---|\n| Olumsuz zarflar | never, rarely, seldom, hardly, scarcely, barely, little, nowhere | *Little **did they know**…* |\n| Not … | not only, not until, not since, not once | *Not only **did** the plan fail…* |\n| no | no sooner … than, under no circumstances, on no account, in no way, at no time | *Under no circumstances **should** …* |\n| only | only after, only when, only if, only then, only by | *Only after the results were verified **did** …* |\n| so/such | so + sıfat, such + isim | *So severe **was** the damage that…* |\n| Koşul | Were, Had, Should (if yerine) | *Had I known, … / Should you need…, / Were it not for…* |\n| Karşılaştırma | than, as ile (resmî) | *…as did his father* |\n| Ek yapılar | neither / nor, so + yardımcı fiil | *So do I. Neither has she.* |\n| Konum | here, there, in/on + yer | *Here comes the bus.* |\n\n### Özel kalıplar\n- **no sooner had … than …** / **hardly (scarcely) had … when …**: ilk cümlede **Past Perfect (devrik)**, ikincisi **Simple Past**.\n- **Not until + zaman/cümle** → ana cümleyi devirir: *Not until 1990 did …*\n- **Only + zarf/cümle** → ana cümleyi devirir: *Only when it cools does …*\n- **Not only** … **but also**: devrik ilk bölümde.\n- **Were / Had / Should** koşulu: *Had the engineers been careful, …* = *If the engineers had been careful, …*",
+  "yds_tips_md": "- Cümleyi **başındaki ifadeye** göre çözün: Never/Rarely/Hardly/No sooner/Not only/Only … → devrik gelir.\n- Boşlukta \"**did the team publish**\" gibi **yardımcı + özne + fiil** biçimi yazılmışsa devrik gerekir; \"**the team published**\" düz sırasıdır.\n- Aynı cümlede **iki yarım**: *Hardly had … when …*; *No sooner had … than …*. Yanlış eşleşmeler (hardly … than) elenir.\n- Koşul devriğinde `Were / Had / Should` ilk sözcüktür; `if` birlikte ✗.",
+  "traps_md": "- ✗ *Never I have seen*, ✗ *Not only the experiment failed*.\n- ✗ *Hardly had … than* (when olmalı).\n- ✗ *If had I known* (if + devrik ✗).\n- Devrik yapıda ana fiil **yalın** hâle döner: *did he know* (✗ *did he knew*).\n- `Only` yalnızca devriği **zarfla** tetikler; *Only the director knew* (özne) devrik olmaz.",
+  "examples": [
+   {
+    "en": "Never before had the residents experienced such a devastating storm.",
+    "tr": "Sakinler daha önce hiç böylesine yıkıcı bir fırtına yaşamamıştı."
+   },
+   {
+    "en": "Hardly had the speech begun when the microphone failed.",
+    "tr": "Konuşma başlar başlamaz mikrofon bozuldu."
+   },
+   {
+    "en": "Not only did the experiment fail, but it also damaged the equipment.",
+    "tr": "Deney yalnızca başarısız olmadı, ekipmana da zarar verdi."
+   },
+   {
+    "en": "Under no circumstances should the door be left unlocked.",
+    "tr": "Hiçbir koşulda kapı kilitsiz bırakılmamalı."
+   },
+   {
+    "en": "Only after the results had been verified did the team publish its findings.",
+    "tr": "Sonuçlar doğrulandıktan sonra ekip bulgularını yayımladı."
+   },
+   {
+    "en": "Should you need any assistance, please contact the help desk.",
+    "tr": "Yardıma ihtiyacınız olursa lütfen yardım masasına başvurun."
+   },
+   {
+    "en": "Little did the villagers know that the dam was about to collapse.",
+    "tr": "Köylüler barajın çökmek üzere olduğundan habersizdi."
+   },
+   {
+    "en": "Nowhere else in the country can you find such diverse wildlife.",
+    "tr": "Ülkenin başka hiçbir yerinde bu kadar çeşitli yaban hayatı bulamazsınız."
+   }
+  ],
+  "linker_ids": [],
+  "exercise_ids": [
+   "gr-inv-001",
+   "gr-inv-002",
+   "gr-inv-003",
+   "gr-inv-004",
+   "gr-inv-005",
+   "gr-inv-006",
+   "gr-inv-007",
+   "gr-inv-008",
+   "gr-inv-009",
+   "gr-inv-010",
+   "gr-inv-011",
+   "gr-inv-012",
+   "gr-inv-013",
+   "gr-inv-014",
+   "gr-inv-015",
+   "gr-inv-016",
+   "gr-inv-017"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "causative",
+  "title_tr": "Ettirgen Yapılar (Causative)",
+  "order": 20,
+  "level": "B2",
+  "summary_tr": "Bir işin başkasına yaptırılması ya da bir şeyin başka bir şeye neden olması: have / get / make / let / help / cause / force / allow + nesne + fiil biçimi. Doğru kalıp, nesneden sonra gelen fiilin biçimini belirler.",
+  "body_md": "### Kalıplar\n\n| Fiil | Kalıp | Örnek |\n|---|---|---|\n| **have** (yaptırmak) | have + kişi + **V1** | *He had the assistant prepare the files.* |\n| **have** (yaptırmak) | have + şey + **V3** | *She had her car repaired.* |\n| **get** | get + kişi + **to V1** | *We got the technician to repair it.* |\n| **get** | get + şey + **V3** | *I got my passport renewed.* |\n| **make** (zorlamak) | make + kişi + **V1** | *The film made the audience laugh.* |\n| make (edilgen) | be made + **to V1** | *Employees were made to work late.* |\n| **let** (izin vermek) | let + kişi + **V1** | *They let the protesters march.* |\n| **help** | help + kişi + **(to) V1** | *She helped him (to) solve it.* |\n| **allow / enable / require / force / cause / persuade / encourage** | + kişi + **to V1** | *The law requires companies to report.* |\n\n### Ek bilgiler\n- **have + şey + V3** hem ettirgen hem de **kötü deneyim** (başa gelen) için kullanılır: *He had his wallet stolen.*\n- **need + V-ing** edilgen anlamlı: *The car needs repairing* = *needs to be repaired.*\n- **want / like / prefer + şey + V3**: *I want it done today.*\n- **Yönlendirme:** `have` = otoriteyle (yetkili), `get` = ikna / uğraş sonucu.\n- **make** edilgende to alır: ✗ *were made work* → *were made to work.*",
+  "yds_tips_md": "- Boşluktan önceki **ettirgen fiili** bulun (have, get, make, let, help, force…), sonra **nesne kişi mi, şey mi** bakın: kişi → V1 / to V1; şey → V3.\n- **make / let / have** + kişi → yalın fiil; **get / force / allow** + kişi → **to**.\n- `Stem'de to var` (… to disclose, … to close): fiil `require, allow, force, enable` gibi to-gerektiren bir fiil olmalı.\n- *Having something done* kalıplarının edilgen anlamı: işi yapan kişi belirtilmez.",
+  "traps_md": "- ✗ *made them to work*, ✗ *let them to go*.\n- ✗ *had the car repair* (şey → V3: repaired).\n- ✗ *get him repair* (get + kişi + to V1).\n- `help` hem yalın fiil hem to alır, iki biçimi de kabul eder.\n- `allow` ile `let`: *allow + to*, *let + yalın*.",
+  "examples": [
+   {
+    "en": "The company had its entire website redesigned by a professional agency.",
+    "tr": "Şirket web sitesinin tamamını profesyonel bir ajansa yeniden tasarlattı."
+   },
+   {
+    "en": "We got the technician to repair the faulty equipment before the inspection.",
+    "tr": "Denetimden önce teknisyene arızalı ekipmanı onarttık."
+   },
+   {
+    "en": "The teacher made the students repeat the experiment three times.",
+    "tr": "Öğretmen öğrencilere deneyi üç kez tekrarlattı."
+   },
+   {
+    "en": "She is having her car repaired at the moment.",
+    "tr": "Şu an arabasını tamir ettiriyor."
+   },
+   {
+    "en": "The new law requires companies to disclose their emissions.",
+    "tr": "Yeni yasa şirketlerin salımlarını açıklamasını zorunlu kılıyor."
+   },
+   {
+    "en": "The film made the audience roar with laughter.",
+    "tr": "Film seyirciyi kahkahaya boğdu."
+   },
+   {
+    "en": "The authorities let the protesters march peacefully.",
+    "tr": "Yetkililer göstericilerin barışçıl yürümesine izin verdi."
+   },
+   {
+    "en": "He had his wallet stolen on the train.",
+    "tr": "Trende cüzdanı çalındı."
+   }
+  ],
+  "linker_ids": [],
+  "exercise_ids": [
+   "gr-caus-001",
+   "gr-caus-002",
+   "gr-caus-003",
+   "gr-caus-004",
+   "gr-caus-005",
+   "gr-caus-006",
+   "gr-caus-007",
+   "gr-caus-008",
+   "gr-caus-009",
+   "gr-caus-010",
+   "gr-caus-011",
+   "gr-caus-012",
+   "gr-caus-013",
+   "gr-caus-014",
+   "gr-caus-015",
+   "gr-caus-016",
+   "gr-caus-017"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "cleft_emphasis",
+  "title_tr": "Vurgu Yapıları (It is … that, What … is)",
+  "order": 21,
+  "level": "B2",
+  "summary_tr": "Cümlenin bir öğesini öne çıkaran yarık (cleft) yapılar: It is / was … that / who, What … is …, All that …, The reason … is that …, ve emphatic do. YDS'de that–what–which–who seçimi ve not … but yapısı sorulur.",
+  "body_md": "### It-cleft: *It is / was + vurgulanan öğe + that / who*\n- Özne: *It was Marie Curie **who** won two Nobel prizes.*\n- Nesne: *It was the experiment **that** failed.*\n- Zarf/zaman: *It was in 1928 **that** Fleming discovered penicillin.*\n- Olumsuzluk: *It was **not until** the 1960s **that** the technique became available.*\n- Neden: *It was **because** the government failed to act **that** the crisis became serious.*\n\n### What-cleft: *What + özne + fiil + be + vurgu*\n*What the committee needs **is** a clear timetable.* / *What surprised us **was** the speed.* / *What he did **was** (to) ignore the warning.*\n- **All that / The only thing that / The thing that / The reason why**: *All that we need is more time.* *The reason why the experiment failed **is that** …* (because değil, **that**)\n\n### Subjunctive: *It is essential / important / vital / necessary that + özne + V1*\n*It is essential that every participant **follow** the instructions.* (özne ne olursa olsun yalın fiil)\n\n### Diğer\n- **Emphatic do/does/did**: *The patient **did** take the medicine, but …*\n- **not X but Y**: *It is not the cost **but** the quality that matters.*\n- **It takes + süre + to V**: *It takes years of training **to become** a surgeon.*",
+  "yds_tips_md": "- **that / who** seçimi: vurgulanan öğe kişi ise *who*, diğerleri *that*.\n- `what` cleft'in öznesini \"şey\" olarak alır; `that` ise onu tamamlar. Boşluktan sonra **bir fiil mi, tam cümle mi** var? Fiil eksikse `what / that`.\n- `It is … that` yapısında araya giren öğe **sözcük veya cümlecik** olabilir: *It is because … that …*.\n- `All / The only thing / Everything` + **that** (what ✗).",
+  "traps_md": "- ✗ *All what we need*, ✗ *The thing what*.\n- ✗ *The reason why … is because …* (resmî: **is that**).\n- ✗ *It is essential that he follows* (subjunctive: follow).\n- ✗ *It was in 1928 when …* (yazılı dilde that).\n- `what` ile `which` karışıklığı.",
+  "examples": [
+   {
+    "en": "It was in 1928 that Fleming discovered penicillin.",
+    "tr": "Penisilini Fleming 1928'de keşfetti."
+   },
+   {
+    "en": "What the committee needs is a clear timetable.",
+    "tr": "Komitenin ihtiyacı olan şey net bir takvim."
+   },
+   {
+    "en": "It was not until the 1960s that the technique became widely available.",
+    "tr": "Teknik ancak 1960'larda yaygın olarak kullanılabilir hâle geldi."
+   },
+   {
+    "en": "It is the lack of sleep that affects concentration most.",
+    "tr": "Konsantrasyonu en çok etkileyen şey uykusuzluk."
+   },
+   {
+    "en": "All that we need is a little more time.",
+    "tr": "Tek ihtiyacımız biraz daha zaman."
+   },
+   {
+    "en": "It is essential that every participant follow the instructions carefully.",
+    "tr": "Her katılımcının talimatları dikkatle izlemesi şart."
+   },
+   {
+    "en": "It takes years of training to become a competent surgeon.",
+    "tr": "Yetkin bir cerrah olmak yıllarca eğitim gerektirir."
+   },
+   {
+    "en": "It is thanks to volunteers that the festival can take place every year.",
+    "tr": "Festivalin her yıl yapılabilmesi gönüllüler sayesinde."
+   }
+  ],
+  "linker_ids": [],
+  "exercise_ids": [
+   "gr-cleft-001",
+   "gr-cleft-002",
+   "gr-cleft-003",
+   "gr-cleft-004",
+   "gr-cleft-005",
+   "gr-cleft-006",
+   "gr-cleft-007",
+   "gr-cleft-008",
+   "gr-cleft-009",
+   "gr-cleft-010",
+   "gr-cleft-011",
+   "gr-cleft-012",
+   "gr-cleft-013",
+   "gr-cleft-014",
+   "gr-cleft-015",
+   "gr-cleft-016"
+  ],
+  "osym_question_ids": []
+ },
+ {
+  "id": "subject_verb_agreement",
+  "title_tr": "Özne–Fiil Uyumu (Agreement)",
+  "order": 22,
+  "level": "B2",
+  "summary_tr": "Fiilin öznenin sayısına uyması: the number of / a number of, each / every, neither / either, sayılamaz isimler, topluluk isimleri, sonu -s olan tekil sözcükler ve araya giren ifadeler. YDS'de çoğunlukla boşluk ikilisinin ilkinde gizli bir uyum hatası aranır.",
+  "body_md": "### Tekil fiil isteyenler\n- **each, every, everyone, everything, no one, nobody, one of the + çoğul, either, neither** (+ of + çoğul bile): *Each of the proposals **was** examined.*\n- **the number of** + çoğul: *The number of students **has** risen.*\n- **sayılamaz isimler**: *information, advice, research, news, progress, evidence, equipment* → *The information **is** …*\n- **-s ile biten tekil sözcükler**: *economics, mathematics, physics, politics, news, measles, the United States.*\n- **Gerund / isim cümleciği özneler**: *Reading widely **improves** …; What the public wants **is** …*\n- **Zaman, para, mesafe** (bir bütün olarak): *Ten years **is** a long time.*\n\n### Çoğul fiil isteyenler\n- **a number of / several / both / few / many** + çoğul isim.\n- **people, police, cattle, the poor / the elderly** (the + sıfat): *The police **are** …*\n- **Çift öğeli sözcükler**: *scissors, trousers, glasses.*\n\n### Özel durumlar\n| Durum | Kural | Örnek |\n|---|---|---|\n| **as well as, along with, together with, with, in addition to** | fiil asıl özneye uyar | *The manager, together with his staff, **is** …* |\n| **either … or, neither … nor, not only … but also** | fiil **yakın özneye** uyar | *Neither the manager nor his assistants **were** aware.* |\n| **there is / are** | fiil sonraki isme uyar | *There **were** several reasons.* |\n| **one of the + çoğul + who / that** | fiil çoğul isme uyar | *one of the scientists who **worked** …* |\n| **kesir / yüzde + of + isim** | fiil isme uyar | *Two-thirds of the workers **are** …* |\n| **Topluluk isimleri** (team, staff, committee, government) | birlik → tekil; üyeler → çoğul (BrE) | *The committee **has** decided / **are** divided.* |\n| **a variety of / a range of** + çoğul | çoğul | *A range of options **are** available.* |\n\n### Zamir ve ilgi\nZamir öncülüne uyar: *Each student must bring **his or her / their** …*",
+  "yds_tips_md": "- Önce **gerçek özneyi** bulun: araya giren edat öbeği (*of …, together with …*) özneyi değiştirmez.\n- `the number of` ↔ `a number of` en sık çıkan çift: **tekil / çoğul**.\n- İkili boşluk sorularında fiil seçenekleri **has / have** biçiminde ayrışırsa özneyi arayın.\n- Sayılamaz isim → tekil fiil + *much / little*, ✗ *many*.",
+  "traps_md": "- ✗ *The number of students have increased*; ✗ *A number of students has complained*.\n- ✗ *The information are*, ✗ *The advice were*.\n- ✗ *The manager, together with his staff, are* (fiil manager'a uyar).\n- ✗ *Neither … nor* sonrası fiilin ilk özneye uyması.\n- ✗ *Economics are* (tekil).",
+  "examples": [
+   {
+    "en": "The number of students who study abroad has risen sharply.",
+    "tr": "Yurtdışında okuyan öğrenci sayısı keskin biçimde arttı."
+   },
+   {
+    "en": "A number of students have complained about the new schedule.",
+    "tr": "Birkaç öğrenci yeni programdan şikâyet etti."
+   },
+   {
+    "en": "Neither the manager nor his assistants were aware of the problem.",
+    "tr": "Ne müdür ne de yardımcıları sorundan haberdardı."
+   },
+   {
+    "en": "Each of the proposals was carefully examined.",
+    "tr": "Önerilerin her biri dikkatle incelendi."
+   },
+   {
+    "en": "The information provided in the brochure is inaccurate.",
+    "tr": "Broşürdeki bilgi hatalı."
+   },
+   {
+    "en": "The police have been investigating the case since last week.",
+    "tr": "Polis davayı geçen haftadan beri soruşturuyor."
+   },
+   {
+    "en": "There were several reasons why the project failed.",
+    "tr": "Projenin başarısız olmasının birkaç nedeni vardı."
+   },
+   {
+    "en": "The elderly are more likely to suffer from loneliness.",
+    "tr": "Yaşlılar yalnızlık çekmeye daha yatkın."
+   }
+  ],
+  "linker_ids": [],
+  "exercise_ids": [
+   "gr-agr-001",
+   "gr-agr-002",
+   "gr-agr-003",
+   "gr-agr-004",
+   "gr-agr-005",
+   "gr-agr-006",
+   "gr-agr-007",
+   "gr-agr-008",
+   "gr-agr-009",
+   "gr-agr-010",
+   "gr-agr-011",
+   "gr-agr-012",
+   "gr-agr-013",
+   "gr-agr-014",
+   "gr-agr-015",
+   "gr-agr-016",
+   "gr-agr-017"
+  ],
+  "osym_question_ids": []
+ }
+]

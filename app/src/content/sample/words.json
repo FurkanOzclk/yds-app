@@ -1,0 +1,2104 @@
+[
+  {
+    "id": "identify",
+    "lemma": "identify",
+    "pos": [
+      "verb"
+    ],
+    "cefr": "B2",
+    "cefr_source": "cefrj",
+    "tr": [
+      "tanımlamak",
+      "belirlemek",
+      "teşhis etmek",
+      "özdeşleşmek (identify with)"
+    ],
+    "def_en": "to recognise or discover who or what something is",
+    "example_en": "Scientists have identified several genes linked to an increased risk of diabetes.",
+    "example_tr": "Bilim insanları, artan diyabet riskiyle bağlantılı birkaç geni belirledi.",
+    "family": [
+      "identification",
+      "identity",
+      "identifiable"
+    ],
+    "synonyms": [
+      "recognise",
+      "pinpoint",
+      "determine"
+    ],
+    "yds": {
+      "count": 33,
+      "exams": [
+        "2023-1",
+        "2022-2",
+        "2021-2",
+        "2021-1",
+        "2020-1",
+        "2019-3",
+        "2019-2",
+        "2019-1",
+        "2018-3",
+        "2018-2",
+        "2018-1",
+        "2017-2",
+        "2016-2"
+      ],
+      "as_option": 1,
+      "as_answer": 1,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question",
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 1,
+    "score": 12.0
+  },
+  {
+    "id": "alter",
+    "lemma": "alter",
+    "pos": [
+      "verb"
+    ],
+    "cefr": "B2",
+    "cefr_source": "cefrj",
+    "tr": [
+      "değiştirmek",
+      "değişmek"
+    ],
+    "def_en": "to change something, usually slightly, or to become different",
+    "example_en": "Deforestation can significantly alter rainfall patterns across an entire region.",
+    "example_tr": "Ormansızlaşma, bütün bir bölgedeki yağış düzenini önemli ölçüde değiştirebilir.",
+    "family": [
+      "alteration",
+      "altered",
+      "unaltered"
+    ],
+    "synonyms": [
+      "change",
+      "modify",
+      "transform"
+    ],
+    "yds": {
+      "count": 18,
+      "exams": [
+        "2021-2",
+        "2021-1",
+        "2019-2",
+        "2019-1",
+        "2018-2",
+        "2018-1",
+        "2017-2",
+        "2016-2"
+      ],
+      "as_option": 3,
+      "as_answer": 1,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question",
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 5,
+    "score": 11.5
+  },
+  {
+    "id": "controversy",
+    "lemma": "controversy",
+    "pos": [
+      "noun"
+    ],
+    "cefr": "B2",
+    "cefr_source": "cefrj",
+    "tr": [
+      "tartışma",
+      "anlaşmazlık",
+      "ihtilaf"
+    ],
+    "def_en": "public disagreement or argument about something",
+    "example_en": "The use of animals in medical research remains a subject of controversy.",
+    "example_tr": "Tıbbi araştırmalarda hayvan kullanımı tartışma konusu olmaya devam ediyor.",
+    "family": [
+      "controversial",
+      "controversially"
+    ],
+    "synonyms": [
+      "dispute",
+      "debate",
+      "disagreement"
+    ],
+    "yds": {
+      "count": 6,
+      "exams": [
+        "2021-2",
+        "2018-3",
+        "2018-2",
+        "2017-2",
+        "2015-2"
+      ],
+      "as_option": 1,
+      "as_answer": 1,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "nawl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question",
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 9,
+    "score": 11.5
+  },
+  {
+    "id": "enhance",
+    "lemma": "enhance",
+    "pos": [
+      "verb"
+    ],
+    "cefr": "B2",
+    "cefr_source": "cefrj",
+    "tr": [
+      "geliştirmek",
+      "artırmak",
+      "iyileştirmek"
+    ],
+    "def_en": "to improve the quality, value or strength of something",
+    "example_en": "Regular reading can enhance children's vocabulary and imagination.",
+    "example_tr": "Düzenli okuma, çocukların kelime dağarcığını ve hayal gücünü geliştirebilir.",
+    "family": [
+      "enhancement",
+      "enhanced"
+    ],
+    "synonyms": [
+      "improve",
+      "boost",
+      "strengthen"
+    ],
+    "yds": {
+      "count": 16,
+      "exams": [
+        "2021-2",
+        "2021-1",
+        "2019-3",
+        "2019-2",
+        "2018-2",
+        "2017-2",
+        "2017-1"
+      ],
+      "as_option": 1,
+      "as_answer": 1,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question",
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 6,
+    "score": 11.0
+  },
+  {
+    "id": "shift",
+    "lemma": "shift",
+    "pos": [
+      "noun",
+      "verb"
+    ],
+    "cefr": "B2",
+    "cefr_source": "cefrj",
+    "tr": [
+      "değişim",
+      "kayma",
+      "vardiya",
+      "değiştirmek"
+    ],
+    "def_en": "a change in position, direction or opinion; to move or change",
+    "example_en": "There has been a major shift in public attitudes towards renewable energy.",
+    "example_tr": "Yenilenebilir enerjiye yönelik kamu tutumlarında büyük bir değişim yaşandı.",
+    "family": [],
+    "synonyms": [
+      "change",
+      "transition",
+      "move"
+    ],
+    "yds": {
+      "count": 7,
+      "exams": [
+        "2020-1",
+        "2019-3",
+        "2018-3",
+        "2017-1",
+        "2016-2"
+      ],
+      "as_option": 1,
+      "as_answer": 1,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question",
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 3,
+    "score": 11.0
+  },
+  {
+    "id": "conduct",
+    "lemma": "conduct",
+    "pos": [
+      "verb",
+      "noun"
+    ],
+    "cefr": "B2",
+    "cefr_source": "cefrj",
+    "tr": [
+      "yürütmek",
+      "yapmak (araştırma vb.)",
+      "iletmek",
+      "davranış"
+    ],
+    "def_en": "to organise and carry out an activity; behaviour",
+    "example_en": "The university conducted a large survey on the eating habits of young adults.",
+    "example_tr": "Üniversite, genç yetişkinlerin beslenme alışkanlıkları üzerine kapsamlı bir anket yürüttü.",
+    "family": [
+      "conductor",
+      "conductive",
+      "conduction"
+    ],
+    "synonyms": [
+      "carry out",
+      "perform",
+      "behaviour"
+    ],
+    "yds": {
+      "count": 15,
+      "exams": [
+        "2025-3",
+        "2021-2",
+        "2020-1",
+        "2019-2",
+        "2019-1",
+        "2018-3",
+        "2018-2",
+        "2017-2",
+        "2015-2"
+      ],
+      "as_option": 1,
+      "as_answer": 0,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 2,
+    "score": 10.5
+  },
+  {
+    "id": "implement",
+    "lemma": "implement",
+    "pos": [
+      "verb",
+      "noun"
+    ],
+    "cefr": "B2",
+    "cefr_source": "cefrj",
+    "tr": [
+      "uygulamak",
+      "hayata geçirmek",
+      "alet, araç"
+    ],
+    "def_en": "to put a plan or decision into action; a tool",
+    "example_en": "The city implemented a new recycling programme to reduce household waste.",
+    "example_tr": "Belediye, evsel atıkları azaltmak için yeni bir geri dönüşüm programı uyguladı.",
+    "family": [
+      "implementation"
+    ],
+    "synonyms": [
+      "carry out",
+      "execute",
+      "tool"
+    ],
+    "yds": {
+      "count": 11,
+      "exams": [
+        "2025-3",
+        "2021-2",
+        "2020-1",
+        "2018-2",
+        "2018-1",
+        "2017-1",
+        "2015-2"
+      ],
+      "as_option": 1,
+      "as_answer": 0,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 4,
+    "score": 10.5
+  },
+  {
+    "id": "comprise",
+    "lemma": "comprise",
+    "pos": [
+      "verb"
+    ],
+    "cefr": "C1",
+    "cefr_source": "octanove",
+    "tr": [
+      "oluşmak",
+      "kapsamak",
+      "oluşturmak"
+    ],
+    "def_en": "to consist of or be made up of particular parts",
+    "example_en": "The committee comprises experts from medicine, law and environmental science.",
+    "example_tr": "Komite, tıp, hukuk ve çevre bilimi alanlarından uzmanlardan oluşur.",
+    "family": [],
+    "synonyms": [
+      "consist of",
+      "include",
+      "constitute"
+    ],
+    "yds": {
+      "count": 9,
+      "exams": [
+        "2025-3",
+        "2024-1",
+        "2019-3"
+      ],
+      "as_option": 1,
+      "as_answer": 1,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question",
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 7,
+    "score": 10.5
+  },
+  {
+    "id": "objective",
+    "lemma": "objective",
+    "pos": [
+      "noun",
+      "adjective"
+    ],
+    "cefr": "B1",
+    "cefr_source": "cefrj",
+    "tr": [
+      "amaç",
+      "hedef",
+      "nesnel (sıfat)"
+    ],
+    "def_en": "something you plan to achieve; based on facts, not feelings",
+    "example_en": "The main objective of the project is to improve literacy rates in rural areas.",
+    "example_tr": "Projenin temel amacı kırsal bölgelerdeki okuryazarlık oranlarını artırmaktır.",
+    "family": [
+      "objectively",
+      "objectivity",
+      "object"
+    ],
+    "synonyms": [
+      "goal",
+      "aim",
+      "target"
+    ],
+    "yds": {
+      "count": 9,
+      "exams": [
+        "2019-2",
+        "2019-1",
+        "2018-2",
+        "2018-1",
+        "2017-2",
+        "2017-1"
+      ],
+      "as_option": 1,
+      "as_answer": 1,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question",
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 5,
+    "score": 10.5
+  },
+  {
+    "id": "commit",
+    "lemma": "commit",
+    "pos": [
+      "verb"
+    ],
+    "cefr": "B1",
+    "cefr_source": "cefrj",
+    "tr": [
+      "işlemek (suç)",
+      "kendini adamak (be committed to)",
+      "taahhüt etmek"
+    ],
+    "def_en": "to do something wrong or illegal; to promise to support something",
+    "example_en": "Many countries have committed to reducing carbon emissions by half before 2030.",
+    "example_tr": "Pek çok ülke, 2030'dan önce karbon emisyonlarını yarıya indirmeyi taahhüt etti.",
+    "family": [
+      "commitment",
+      "committed",
+      "committee"
+    ],
+    "synonyms": [
+      "pledge",
+      "devote",
+      "perpetrate"
+    ],
+    "yds": {
+      "count": 14,
+      "exams": [
+        "2020-1",
+        "2019-2",
+        "2017-1",
+        "2016-2"
+      ],
+      "as_option": 2,
+      "as_answer": 1,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question",
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 4,
+    "score": 10.0
+  },
+  {
+    "id": "regulate",
+    "lemma": "regulate",
+    "pos": [
+      "verb"
+    ],
+    "cefr": "B2",
+    "cefr_source": "cefrj",
+    "tr": [
+      "düzenlemek",
+      "denetlemek",
+      "ayarlamak"
+    ],
+    "def_en": "to control something, especially by rules or a natural process",
+    "example_en": "Sleep helps regulate the hormones that control appetite and mood.",
+    "example_tr": "Uyku, iştahı ve ruh halini kontrol eden hormonları düzenlemeye yardımcı olur.",
+    "family": [
+      "regulation",
+      "regulator",
+      "regulatory",
+      "deregulate"
+    ],
+    "synonyms": [
+      "control",
+      "govern",
+      "adjust"
+    ],
+    "yds": {
+      "count": 10,
+      "exams": [
+        "2025-2",
+        "2022-2",
+        "2019-2",
+        "2018-3",
+        "2018-2"
+      ],
+      "as_option": 1,
+      "as_answer": 0,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 2,
+    "score": 10.0
+  },
+  {
+    "id": "exclude",
+    "lemma": "exclude",
+    "pos": [
+      "verb"
+    ],
+    "cefr": "B2",
+    "cefr_source": "cefrj",
+    "tr": [
+      "dışlamak",
+      "hariç tutmak",
+      "dışarıda bırakmak"
+    ],
+    "def_en": "to deliberately not include someone or something",
+    "example_en": "Patients with heart problems were excluded from the clinical trial for safety reasons.",
+    "example_tr": "Kalp sorunu olan hastalar güvenlik nedeniyle klinik deneyden hariç tutuldu.",
+    "family": [
+      "exclusion",
+      "exclusive",
+      "exclusively"
+    ],
+    "synonyms": [
+      "omit",
+      "leave out",
+      "bar"
+    ],
+    "yds": {
+      "count": 5,
+      "exams": [
+        "2025-3",
+        "2021-1",
+        "2018-2",
+        "2016-2",
+        "2015-2"
+      ],
+      "as_option": 2,
+      "as_answer": 0,
+      "as_option_vocab": 2,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 3,
+    "score": 10.0
+  },
+  {
+    "id": "dimension",
+    "lemma": "dimension",
+    "pos": [
+      "noun"
+    ],
+    "cefr": "B2",
+    "cefr_source": "cefrj",
+    "tr": [
+      "boyut",
+      "yön",
+      "ölçü"
+    ],
+    "def_en": "a measurement of size; a particular aspect of a situation",
+    "example_en": "Climate change has an important social dimension that is often ignored.",
+    "example_tr": "İklim değişikliğinin sıklıkla göz ardı edilen önemli bir sosyal boyutu vardır.",
+    "family": [
+      "dimensional"
+    ],
+    "synonyms": [
+      "aspect",
+      "facet",
+      "size"
+    ],
+    "yds": {
+      "count": 3,
+      "exams": [
+        "2018-1",
+        "2017-2",
+        "2015-2"
+      ],
+      "as_option": 1,
+      "as_answer": 0,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 4,
+    "score": 10.0
+  },
+  {
+    "id": "prevalence",
+    "lemma": "prevalence",
+    "pos": [
+      "noun"
+    ],
+    "cefr": "C1",
+    "cefr_source": "estimated",
+    "tr": [
+      "yaygınlık",
+      "sıklık"
+    ],
+    "def_en": "how common something is within a group or area",
+    "example_en": "The prevalence of obesity among children has increased sharply over the last decade.",
+    "example_tr": "Son on yılda çocuklar arasında obezitenin yaygınlığı keskin biçimde arttı.",
+    "family": [
+      "prevalent",
+      "prevail"
+    ],
+    "synonyms": [
+      "frequency",
+      "incidence",
+      "commonness"
+    ],
+    "yds": {
+      "count": 3,
+      "exams": [
+        "2021-1",
+        "2018-3",
+        "2017-2"
+      ],
+      "as_option": 1,
+      "as_answer": 1,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "nawl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question",
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": null,
+    "score": 10.0
+  },
+  {
+    "id": "allocate",
+    "lemma": "allocate",
+    "pos": [
+      "verb"
+    ],
+    "cefr": "C1",
+    "cefr_source": "estimated",
+    "tr": [
+      "ayırmak",
+      "tahsis etmek",
+      "dağıtmak"
+    ],
+    "def_en": "to give or set aside something for a particular purpose",
+    "example_en": "The government allocated additional funds to improve schools in low-income neighbourhoods.",
+    "example_tr": "Hükümet, düşük gelirli mahallelerdeki okulları iyileştirmek için ek fon ayırdı.",
+    "family": [
+      "allocation"
+    ],
+    "synonyms": [
+      "assign",
+      "distribute",
+      "allot"
+    ],
+    "yds": {
+      "count": 2,
+      "exams": [
+        "2024-1",
+        "2018-2"
+      ],
+      "as_option": 1,
+      "as_answer": 0,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "nawl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 6,
+    "score": 10.0
+  },
+  {
+    "id": "preliminary",
+    "lemma": "preliminary",
+    "pos": [
+      "adjective",
+      "noun"
+    ],
+    "cefr": "B2",
+    "cefr_source": "cefrj",
+    "tr": [
+      "ön",
+      "hazırlık niteliğinde",
+      "başlangıç"
+    ],
+    "def_en": "coming before a more important action or event",
+    "example_en": "Preliminary results suggest that the new drug may slow memory loss.",
+    "example_tr": "Ön sonuçlar, yeni ilacın hafıza kaybını yavaşlatabileceğini gösteriyor.",
+    "family": [
+      "preliminarily"
+    ],
+    "synonyms": [
+      "initial",
+      "introductory",
+      "preparatory"
+    ],
+    "yds": {
+      "count": 2,
+      "exams": [
+        "2021-1",
+        "2015-2"
+      ],
+      "as_option": 1,
+      "as_answer": 0,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "nawl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 9,
+    "score": 10.0
+  },
+  {
+    "id": "constrain",
+    "lemma": "constrain",
+    "pos": [
+      "verb"
+    ],
+    "cefr": "C1",
+    "cefr_source": "estimated",
+    "tr": [
+      "kısıtlamak",
+      "sınırlamak",
+      "zorlamak"
+    ],
+    "def_en": "to limit or restrict what someone or something can do",
+    "example_en": "Economic growth in the region is constrained by poor roads and limited electricity.",
+    "example_tr": "Bölgedeki ekonomik büyüme, kötü yollar ve sınırlı elektrik nedeniyle kısıtlanmaktadır.",
+    "family": [
+      "constraint",
+      "constrained"
+    ],
+    "synonyms": [
+      "restrict",
+      "limit",
+      "restrain"
+    ],
+    "yds": {
+      "count": 1,
+      "exams": [
+        "2024-1"
+      ],
+      "as_option": 1,
+      "as_answer": 0,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "nawl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 3,
+    "score": 10.0
+  },
+  {
+    "id": "benefit",
+    "lemma": "benefit",
+    "pos": [
+      "noun",
+      "verb"
+    ],
+    "cefr": "B1",
+    "cefr_source": "cefrj",
+    "tr": [
+      "fayda",
+      "yarar",
+      "faydalanmak",
+      "yarar sağlamak"
+    ],
+    "def_en": "an advantage or helpful effect; to gain or give an advantage",
+    "example_en": "Students who read regularly benefit from a wider vocabulary and better writing skills.",
+    "example_tr": "Düzenli okuyan öğrenciler, daha geniş bir kelime dağarcığı ve daha iyi yazma becerilerinden yararlanırlar.",
+    "family": [
+      "beneficial",
+      "beneficiary"
+    ],
+    "synonyms": [
+      "advantage",
+      "gain",
+      "profit"
+    ],
+    "yds": {
+      "count": 45,
+      "exams": [
+        "2026-1",
+        "2024-2",
+        "2021-2",
+        "2021-1",
+        "2020-1",
+        "2019-3",
+        "2019-2",
+        "2019-1",
+        "2018-3",
+        "2018-2",
+        "2018-1",
+        "2017-2",
+        "2017-1"
+      ],
+      "as_option": 1,
+      "as_answer": 1,
+      "as_option_vocab": 0,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 1,
+    "score": 9.5
+  },
+  {
+    "id": "reveal",
+    "lemma": "reveal",
+    "pos": [
+      "verb"
+    ],
+    "cefr": "A2",
+    "cefr_source": "cefrj",
+    "tr": [
+      "ortaya çıkarmak",
+      "açığa vurmak",
+      "göstermek"
+    ],
+    "def_en": "to make known something that was secret or unknown",
+    "example_en": "The survey revealed that most young adults feel anxious about their future.",
+    "example_tr": "Anket, genç yetişkinlerin çoğunun gelecekleri konusunda kaygılı olduğunu ortaya koydu.",
+    "family": [
+      "revelation",
+      "revealing"
+    ],
+    "synonyms": [
+      "disclose",
+      "show",
+      "uncover"
+    ],
+    "yds": {
+      "count": 36,
+      "exams": [
+        "2026-1",
+        "2025-2",
+        "2021-2",
+        "2021-1",
+        "2020-1",
+        "2019-3",
+        "2019-2",
+        "2019-1",
+        "2018-3",
+        "2018-2",
+        "2018-1",
+        "2017-2",
+        "2017-1",
+        "2016-2",
+        "2015-2"
+      ],
+      "as_option": 2,
+      "as_answer": 1,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question",
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 6,
+    "score": 9.5
+  },
+  {
+    "id": "emerge",
+    "lemma": "emerge",
+    "pos": [
+      "verb"
+    ],
+    "cefr": "B1",
+    "cefr_source": "cefrj",
+    "tr": [
+      "ortaya çıkmak",
+      "belirmek",
+      "çıkmak"
+    ],
+    "def_en": "to appear or become known; to come out from somewhere",
+    "example_en": "New evidence has emerged that the virus spread earlier than previously thought.",
+    "example_tr": "Virüsün daha önce sanıldığından erken yayıldığına dair yeni kanıtlar ortaya çıktı.",
+    "family": [
+      "emergence",
+      "emerging",
+      "emergent"
+    ],
+    "synonyms": [
+      "appear",
+      "arise",
+      "surface"
+    ],
+    "yds": {
+      "count": 23,
+      "exams": [
+        "2025-1",
+        "2021-2",
+        "2021-1",
+        "2020-1",
+        "2019-2",
+        "2019-1",
+        "2018-3",
+        "2018-2",
+        "2017-2",
+        "2017-1",
+        "2016-2",
+        "2015-2"
+      ],
+      "as_option": 1,
+      "as_answer": 1,
+      "as_option_vocab": 0,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 4,
+    "score": 9.5
+  },
+  {
+    "id": "rely",
+    "lemma": "rely",
+    "pos": [
+      "verb"
+    ],
+    "cefr": "B1",
+    "cefr_source": "cefrj",
+    "tr": [
+      "dayanmak",
+      "bağımlı olmak",
+      "güvenmek"
+    ],
+    "def_en": "to depend on someone or something (rely on)",
+    "example_en": "Many rural communities rely on agriculture as their main source of income.",
+    "example_tr": "Birçok kırsal topluluk, ana gelir kaynağı olarak tarıma dayanır.",
+    "family": [
+      "reliable",
+      "reliance",
+      "reliability",
+      "unreliable"
+    ],
+    "synonyms": [
+      "depend",
+      "count on",
+      "trust"
+    ],
+    "yds": {
+      "count": 19,
+      "exams": [
+        "2025-2",
+        "2021-2",
+        "2021-1",
+        "2020-1",
+        "2019-3",
+        "2019-2",
+        "2019-1",
+        "2018-2",
+        "2018-1",
+        "2017-1",
+        "2015-2"
+      ],
+      "as_option": 3,
+      "as_answer": 2,
+      "as_option_vocab": 2,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question",
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 3,
+    "score": 9.5
+  },
+  {
+    "id": "ensure",
+    "lemma": "ensure",
+    "pos": [
+      "verb"
+    ],
+    "cefr": "B1",
+    "cefr_source": "cefrj",
+    "tr": [
+      "sağlamak",
+      "garanti etmek",
+      "temin etmek"
+    ],
+    "def_en": "to make certain that something happens or is true",
+    "example_en": "Strict safety checks ensure that the drinking water is free from harmful bacteria.",
+    "example_tr": "Sıkı güvenlik kontrolleri içme suyunun zararlı bakterilerden arındırılmış olmasını sağlar.",
+    "family": [
+      "sure",
+      "insure"
+    ],
+    "synonyms": [
+      "guarantee",
+      "secure",
+      "make sure"
+    ],
+    "yds": {
+      "count": 16,
+      "exams": [
+        "2025-1",
+        "2022-2",
+        "2021-2",
+        "2021-1",
+        "2019-3",
+        "2019-2",
+        "2019-1",
+        "2018-2",
+        "2015-2"
+      ],
+      "as_option": 1,
+      "as_answer": 0,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 3,
+    "score": 9.5
+  },
+  {
+    "id": "respond",
+    "lemma": "respond",
+    "pos": [
+      "verb"
+    ],
+    "cefr": "B1",
+    "cefr_source": "cefrj",
+    "tr": [
+      "tepki vermek",
+      "yanıt vermek",
+      "karşılık vermek"
+    ],
+    "def_en": "to react to something; to answer",
+    "example_en": "Some patients respond well to the drug, while others show no improvement.",
+    "example_tr": "Bazı hastalar ilaca iyi yanıt verirken diğerlerinde hiçbir iyileşme görülmüyor.",
+    "family": [
+      "response",
+      "responsive",
+      "respondent"
+    ],
+    "synonyms": [
+      "react",
+      "reply",
+      "answer"
+    ],
+    "yds": {
+      "count": 14,
+      "exams": [
+        "2021-2",
+        "2019-2",
+        "2018-3",
+        "2018-1",
+        "2017-2",
+        "2015-2"
+      ],
+      "as_option": 2,
+      "as_answer": 0,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 1,
+    "score": 9.5
+  },
+  {
+    "id": "accelerate",
+    "lemma": "accelerate",
+    "pos": [
+      "verb"
+    ],
+    "cefr": "B2",
+    "cefr_source": "estimated",
+    "tr": [
+      "hızlandırmak",
+      "hızlanmak"
+    ],
+    "def_en": "to happen or make something happen faster or earlier",
+    "example_en": "Rising global temperatures are accelerating the melting of glaciers in mountain regions.",
+    "example_tr": "Artan küresel sıcaklıklar, dağlık bölgelerdeki buzulların erimesini hızlandırıyor.",
+    "family": [
+      "acceleration",
+      "accelerator"
+    ],
+    "synonyms": [
+      "speed up",
+      "hasten",
+      "expedite"
+    ],
+    "yds": {
+      "count": 12,
+      "exams": [
+        "2026-1",
+        "2021-2",
+        "2018-3",
+        "2018-1",
+        "2017-1",
+        "2016-2"
+      ],
+      "as_option": 2,
+      "as_answer": 0,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "nawl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": null,
+    "score": 9.5
+  },
+  {
+    "id": "vulnerable",
+    "lemma": "vulnerable",
+    "pos": [
+      "adjective"
+    ],
+    "cefr": "B2",
+    "cefr_source": "estimated",
+    "tr": [
+      "savunmasız",
+      "hassas",
+      "korunmasız",
+      "kırılgan"
+    ],
+    "def_en": "easily hurt, harmed or influenced",
+    "example_en": "Elderly people are particularly vulnerable to the effects of extreme heat.",
+    "example_tr": "Yaşlılar aşırı sıcağın etkilerine karşı özellikle savunmasızdır.",
+    "family": [
+      "vulnerability",
+      "invulnerable"
+    ],
+    "synonyms": [
+      "susceptible",
+      "exposed",
+      "defenceless"
+    ],
+    "yds": {
+      "count": 9,
+      "exams": [
+        "2021-2",
+        "2020-1",
+        "2019-1",
+        "2018-3",
+        "2018-1",
+        "2017-2",
+        "2017-1"
+      ],
+      "as_option": 1,
+      "as_answer": 1,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question",
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": null,
+    "score": 9.5
+  },
+  {
+    "id": "elaborate",
+    "lemma": "elaborate",
+    "pos": [
+      "adjective",
+      "verb"
+    ],
+    "cefr": "C1",
+    "cefr_source": "octanove",
+    "tr": [
+      "ayrıntılı",
+      "özenli, karmaşık",
+      "ayrıntılandırmak",
+      "detaylı açıklamak"
+    ],
+    "def_en": "detailed and complicated; to explain something in more detail",
+    "example_en": "Ancient Egyptians developed elaborate rituals for burying their dead.",
+    "example_tr": "Eski Mısırlılar ölülerini gömmek için ayrıntılı ritüeller geliştirdi.",
+    "family": [
+      "elaboration",
+      "elaborately"
+    ],
+    "synonyms": [
+      "detailed",
+      "complex",
+      "expand on"
+    ],
+    "yds": {
+      "count": 8,
+      "exams": [
+        "2026-1",
+        "2020-1",
+        "2018-1",
+        "2017-2",
+        "2016-2",
+        "2015-2"
+      ],
+      "as_option": 2,
+      "as_answer": 0,
+      "as_option_vocab": 2,
+      "context": null
+    },
+    "lists": [
+      "nawl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": null,
+    "score": 9.5
+  },
+  {
+    "id": "implication",
+    "lemma": "implication",
+    "pos": [
+      "noun"
+    ],
+    "cefr": "B2",
+    "cefr_source": "cefrj",
+    "tr": [
+      "sonuç, etki",
+      "ima",
+      "içerim"
+    ],
+    "def_en": "a possible effect of an action; something suggested without being said",
+    "example_en": "The findings have important implications for the treatment of childhood asthma.",
+    "example_tr": "Bulguların çocukluk çağı astımının tedavisi açısından önemli sonuçları var.",
+    "family": [
+      "imply",
+      "implicit"
+    ],
+    "synonyms": [
+      "consequence",
+      "ramification",
+      "suggestion"
+    ],
+    "yds": {
+      "count": 8,
+      "exams": [
+        "2026-2",
+        "2021-2",
+        "2018-3",
+        "2018-2",
+        "2018-1",
+        "2016-2"
+      ],
+      "as_option": 1,
+      "as_answer": 1,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question",
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": null,
+    "score": 9.5
+  },
+  {
+    "id": "attribute",
+    "lemma": "attribute",
+    "pos": [
+      "verb",
+      "noun"
+    ],
+    "cefr": "B2",
+    "cefr_source": "cefrj",
+    "tr": [
+      "atfetmek",
+      "bağlamak",
+      "özellik, nitelik"
+    ],
+    "def_en": "to say something is caused by something else; a quality or feature",
+    "example_en": "Researchers attribute the decline in bee populations to pesticides and habitat loss.",
+    "example_tr": "Araştırmacılar, arı popülasyonlarındaki azalmayı tarım ilaçlarına ve yaşam alanı kaybına bağlıyor.",
+    "family": [
+      "attribution",
+      "attributable"
+    ],
+    "synonyms": [
+      "ascribe",
+      "credit",
+      "characteristic"
+    ],
+    "yds": {
+      "count": 4,
+      "exams": [
+        "2021-2",
+        "2019-2",
+        "2019-1",
+        "2017-2"
+      ],
+      "as_option": 2,
+      "as_answer": 2,
+      "as_option_vocab": 0,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 4,
+    "score": 9.5
+  },
+  {
+    "id": "attain",
+    "lemma": "attain",
+    "pos": [
+      "verb"
+    ],
+    "cefr": "B1",
+    "cefr_source": "cefrj",
+    "tr": [
+      "ulaşmak",
+      "erişmek",
+      "elde etmek"
+    ],
+    "def_en": "to succeed in reaching or achieving something, usually after effort",
+    "example_en": "Few students attain fluency in a foreign language without spending time abroad.",
+    "example_tr": "Yurt dışında zaman geçirmeden yabancı bir dilde akıcılığa ulaşan öğrenci azdır.",
+    "family": [
+      "attainment",
+      "attainable",
+      "unattainable"
+    ],
+    "synonyms": [
+      "achieve",
+      "reach",
+      "accomplish"
+    ],
+    "yds": {
+      "count": 3,
+      "exams": [
+        "2021-2",
+        "2021-1",
+        "2017-1"
+      ],
+      "as_option": 1,
+      "as_answer": 1,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question",
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 9,
+    "score": 9.5
+  },
+  {
+    "id": "viable",
+    "lemma": "viable",
+    "pos": [
+      "adjective"
+    ],
+    "cefr": "C1",
+    "cefr_source": "estimated",
+    "tr": [
+      "uygulanabilir",
+      "yapılabilir",
+      "yaşayabilir"
+    ],
+    "def_en": "able to work successfully; able to survive",
+    "example_en": "Solar power has become a viable alternative to coal in many regions.",
+    "example_tr": "Güneş enerjisi birçok bölgede kömüre uygulanabilir bir alternatif haline geldi.",
+    "family": [
+      "viability",
+      "nonviable"
+    ],
+    "synonyms": [
+      "feasible",
+      "workable",
+      "practicable"
+    ],
+    "yds": {
+      "count": 2,
+      "exams": [
+        "2021-1",
+        "2018-3"
+      ],
+      "as_option": 1,
+      "as_answer": 1,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "nawl",
+      "web-yds"
+    ],
+    "priority": 1,
+    "tags": [
+      "vocab_question",
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": null,
+    "score": 9.5
+  },
+  {
+    "id": "despite",
+    "lemma": "despite",
+    "pos": [
+      "preposition"
+    ],
+    "cefr": "B1",
+    "cefr_source": "cefrj",
+    "tr": [
+      "-e rağmen",
+      "-e karşın"
+    ],
+    "def_en": "without being affected by something",
+    "example_en": "Despite the rain, the festival was a great success.",
+    "example_tr": "Yağmura rağmen festival büyük bir başarıydı.",
+    "family": [],
+    "synonyms": [
+      "in spite of",
+      "notwithstanding"
+    ],
+    "yds": {
+      "count": 49,
+      "exams": [
+        "2025-2",
+        "2024-2",
+        "2024-1",
+        "2023-2",
+        "2021-2",
+        "2021-1",
+        "2020-1",
+        "2019-3",
+        "2019-2",
+        "2019-1",
+        "2018-3",
+        "2018-2",
+        "2018-1",
+        "2017-2",
+        "2017-1",
+        "2016-2",
+        "2015-2"
+      ],
+      "as_option": 8,
+      "as_answer": 4,
+      "as_option_vocab": 0,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 3,
+    "tags": [
+      "basic",
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 4,
+    "score": 9.5
+  },
+  {
+    "id": "whereas",
+    "lemma": "whereas",
+    "pos": [
+      "conjunction"
+    ],
+    "cefr": "B2",
+    "cefr_source": "cefrj",
+    "tr": [],
+    "def_en": "",
+    "example_en": "",
+    "example_tr": "",
+    "family": [],
+    "synonyms": [],
+    "yds": {
+      "count": 26,
+      "exams": [
+        "2021-2",
+        "2021-1",
+        "2020-1",
+        "2019-3",
+        "2019-1",
+        "2018-3",
+        "2018-2",
+        "2018-1",
+        "2017-2",
+        "2017-1",
+        "2016-2",
+        "2015-2"
+      ],
+      "as_option": 3,
+      "as_answer": 0,
+      "as_option_vocab": 0,
+      "context": null
+    },
+    "lists": [
+      "awl",
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 3,
+    "tags": [
+      "basic",
+      "unenriched"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": 5,
+    "score": 9.5
+  },
+  {
+    "id": "since",
+    "lemma": "since",
+    "pos": [
+      "conjunction"
+    ],
+    "cefr": "B1",
+    "cefr_source": "cefrj",
+    "tr": [],
+    "def_en": "",
+    "example_en": "",
+    "example_tr": "",
+    "family": [],
+    "synonyms": [],
+    "yds": {
+      "count": 124,
+      "exams": [
+        "2026-2",
+        "2026-1",
+        "2025-3",
+        "2025-1",
+        "2024-2",
+        "2022-2",
+        "2021-2",
+        "2021-1",
+        "2020-1",
+        "2019-3",
+        "2019-2",
+        "2019-1",
+        "2018-3",
+        "2018-2",
+        "2018-1",
+        "2017-2",
+        "2017-1",
+        "2016-2",
+        "2015-2"
+      ],
+      "as_option": 10,
+      "as_answer": 3,
+      "as_option_vocab": 0,
+      "context": null
+    },
+    "lists": [
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 3,
+    "tags": [
+      "basic",
+      "was_answer",
+      "unenriched"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": null,
+    "score": 7.5
+  },
+  {
+    "id": "unlike",
+    "lemma": "unlike",
+    "pos": [
+      "preposition"
+    ],
+    "cefr": "B2",
+    "cefr_source": "cefrj",
+    "tr": [],
+    "def_en": "",
+    "example_en": "",
+    "example_tr": "",
+    "family": [],
+    "synonyms": [],
+    "yds": {
+      "count": 17,
+      "exams": [
+        "2026-2",
+        "2022-1",
+        "2021-2",
+        "2021-1",
+        "2020-1",
+        "2019-2",
+        "2019-1",
+        "2018-3",
+        "2017-2",
+        "2017-1",
+        "2016-2"
+      ],
+      "as_option": 4,
+      "as_answer": 0,
+      "as_option_vocab": 0,
+      "context": null
+    },
+    "lists": [
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 3,
+    "tags": [
+      "basic",
+      "unenriched"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": null,
+    "score": 7.5
+  },
+  {
+    "id": "although",
+    "lemma": "although",
+    "pos": [
+      "conjunction"
+    ],
+    "cefr": "A2",
+    "cefr_source": "cefrj",
+    "tr": [
+      "-e rağmen",
+      "her ne kadar"
+    ],
+    "def_en": "despite the fact that",
+    "example_en": "Although the drug is effective, it has serious side effects.",
+    "example_tr": "İlaç etkili olmasına rağmen ciddi yan etkileri vardır.",
+    "family": [],
+    "synonyms": [
+      "though",
+      "even though"
+    ],
+    "yds": {
+      "count": 150,
+      "exams": [
+        "2026-2",
+        "2025-3",
+        "2025-1",
+        "2024-2",
+        "2023-2",
+        "2023-1",
+        "2022-2",
+        "2022-1",
+        "2021-2",
+        "2021-1",
+        "2020-1",
+        "2019-3",
+        "2019-2",
+        "2019-1",
+        "2018-3",
+        "2018-2",
+        "2018-1",
+        "2017-2",
+        "2017-1",
+        "2016-2",
+        "2015-2"
+      ],
+      "as_option": 18,
+      "as_answer": 9,
+      "as_option_vocab": 0,
+      "context": null
+    },
+    "lists": [
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 3,
+    "tags": [
+      "basic",
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": null,
+    "score": 6.5
+  },
+  {
+    "id": "while",
+    "lemma": "while",
+    "pos": [
+      "conjunction"
+    ],
+    "cefr": "A2",
+    "cefr_source": "cefrj",
+    "tr": [],
+    "def_en": "",
+    "example_en": "",
+    "example_tr": "",
+    "family": [],
+    "synonyms": [],
+    "yds": {
+      "count": 143,
+      "exams": [
+        "2026-1",
+        "2025-3",
+        "2025-2",
+        "2025-1",
+        "2024-2",
+        "2024-1",
+        "2023-2",
+        "2022-1",
+        "2021-2",
+        "2021-1",
+        "2020-1",
+        "2019-3",
+        "2019-2",
+        "2019-1",
+        "2018-3",
+        "2018-2",
+        "2018-1",
+        "2017-2",
+        "2017-1",
+        "2016-2",
+        "2015-2"
+      ],
+      "as_option": 13,
+      "as_answer": 7,
+      "as_option_vocab": 0,
+      "context": null
+    },
+    "lists": [
+      "ngsl",
+      "web-yds"
+    ],
+    "priority": 3,
+    "tags": [
+      "basic",
+      "was_answer",
+      "unenriched"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": null,
+    "score": 6.5
+  },
+  {
+    "id": "end",
+    "lemma": "end",
+    "pos": [
+      "verb",
+      "noun"
+    ],
+    "cefr": "A2",
+    "cefr_source": "cefrj",
+    "tr": [],
+    "def_en": "",
+    "example_en": "",
+    "example_tr": "",
+    "family": [],
+    "synonyms": [],
+    "yds": {
+      "count": 55,
+      "exams": [
+        "2026-1",
+        "2024-1",
+        "2023-1",
+        "2022-1",
+        "2021-2",
+        "2021-1",
+        "2020-1",
+        "2019-3",
+        "2019-2",
+        "2019-1",
+        "2018-3",
+        "2018-2",
+        "2018-1",
+        "2017-2",
+        "2017-1",
+        "2016-2",
+        "2015-2"
+      ],
+      "as_option": 1,
+      "as_answer": 1,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "ngsl"
+    ],
+    "priority": 3,
+    "tags": [
+      "basic",
+      "vocab_question",
+      "was_answer",
+      "unenriched"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": null,
+    "score": 6.5
+  },
+  {
+    "id": "against",
+    "lemma": "against",
+    "pos": [
+      "preposition"
+    ],
+    "cefr": "A2",
+    "cefr_source": "cefrj",
+    "tr": [
+      "-e karşı",
+      "aleyhinde"
+    ],
+    "def_en": "opposing; as protection from something",
+    "example_en": "Vaccines protect children against serious diseases.",
+    "example_tr": "Aşılar çocukları ciddi hastalıklara karşı korur.",
+    "family": [],
+    "synonyms": [
+      "versus",
+      "opposed to"
+    ],
+    "yds": {
+      "count": 45,
+      "exams": [
+        "2026-2",
+        "2025-1",
+        "2022-2",
+        "2021-2",
+        "2021-1",
+        "2020-1",
+        "2019-3",
+        "2019-2",
+        "2019-1",
+        "2018-3",
+        "2018-2",
+        "2018-1",
+        "2017-2",
+        "2017-1",
+        "2016-2",
+        "2015-2"
+      ],
+      "as_option": 15,
+      "as_answer": 2,
+      "as_option_vocab": 1,
+      "context": null
+    },
+    "lists": [
+      "ngsl"
+    ],
+    "priority": 3,
+    "tags": [
+      "basic",
+      "vocab_question",
+      "was_answer"
+    ],
+    "aliases": [],
+    "variants": [],
+    "awl_sublist": null,
+    "score": 6.5
+  }
+]

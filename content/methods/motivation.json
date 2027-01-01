@@ -1,0 +1,926 @@
+[
+ {
+  "id": "mo-morning-01",
+  "trigger": "morning",
+  "text": "Günaydın {name}. Kartların hazır, kahven de hazırsa tam zamanı.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-morning-02",
+  "trigger": "morning",
+  "text": "Sabah beyni taze beyindir. On dakikalık bir başlangıca ne dersin?",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-morning-03",
+  "trigger": "morning",
+  "text": "Güne bir bağlaçla başlayalım mı? Üstelik hiçbir şeyin sebebi yok.",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-morning-04",
+  "trigger": "morning",
+  "text": "Bugün küçük bir adım yeter; yarınki sen teşekkür edecek.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-morning-05",
+  "trigger": "morning",
+  "text": "Sabah çalışması gün boyu cebinde duran bir koz gibi.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-morning-06",
+  "trigger": "morning",
+  "text": "Güne yeni birkaç kelimeyle başlamak ister misin, {name}?",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-morning-07",
+  "trigger": "morning",
+  "text": "Kahve kelimelerle daha güzel gider. Birkaç kart açalım mı?",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-afternoon-01",
+  "trigger": "afternoon",
+  "text": "Öğleden sonra enerji düşebilir. Kısa bir tekrar uykunu açabilir.",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-afternoon-02",
+  "trigger": "afternoon",
+  "text": "Günün yarısı geçti. Küçük bir tur atmak ister misin?",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-afternoon-03",
+  "trigger": "afternoon",
+  "text": "Bir mola ve birkaç kart: iyi bir ikili, {name}.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-afternoon-04",
+  "trigger": "afternoon",
+  "text": "Bu saatte paragraf soruları daha az korkutucu gelir, denemek ister misin?",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-afternoon-05",
+  "trigger": "afternoon",
+  "text": "Bugünkü hedefine ne kadar kaldığına birlikte bakalım mı?",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-afternoon-06",
+  "trigger": "afternoon",
+  "text": "Akşama kalmasın; şimdi on dakika ayırırsan yük hafifler.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-afternoon-07",
+  "trigger": "afternoon",
+  "text": "Öğleden sonra şansını bir gramer setiyle deneyebilirsin.",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-evening-01",
+  "trigger": "evening",
+  "text": "Akşam oldu, {name}. Günü bir tekrarla kapatmak ister misin?",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-evening-02",
+  "trigger": "evening",
+  "text": "Uyumadan önce görülen kelimeler daha iyi yerleşir, derler. Bir bakalım mı?",
+  "mood": "sleepy"
+ },
+ {
+  "id": "mo-evening-03",
+  "trigger": "evening",
+  "text": "Bugün neler öğrendiğine hızlıca göz atalım mı?",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-evening-04",
+  "trigger": "evening",
+  "text": "Akşam sakinliği kelime tekrarına yakışıyor.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-evening-05",
+  "trigger": "evening",
+  "text": "Gün bitmeden küçük bir tur: kartlar seni bekliyor.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-evening-06",
+  "trigger": "evening",
+  "text": "Bugünü çalışmayla tamamlamak güzel bir his, {name}.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-evening-07",
+  "trigger": "evening",
+  "text": "Yemekten sonra on dakika? Kartlar sana eşlik eder.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-late_night-01",
+  "trigger": "late_night",
+  "text": "Geç oldu, {name}. Bir tur daha ya da uykuya doğru; ikisi de saygı görür.",
+  "mood": "sleepy"
+ },
+ {
+  "id": "mo-late_night-02",
+  "trigger": "late_night",
+  "text": "Gece yarısı çalışmasının bedeli uykudur. Kısa tutalım mı?",
+  "mood": "sleepy"
+ },
+ {
+  "id": "mo-late_night-03",
+  "trigger": "late_night",
+  "text": "Bu saatte kartlar da esniyor. Birkaç tanesi yeter.",
+  "mood": "sleepy"
+ },
+ {
+  "id": "mo-late_night-04",
+  "trigger": "late_night",
+  "text": "Dinlenmiş bir kafa yarın daha çok kelime tutar. Yine de buradayım.",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-late_night-05",
+  "trigger": "late_night",
+  "text": "Gece kuşu musun? Bir tur atıp yatağa geçelim mi?",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-late_night-06",
+  "trigger": "late_night",
+  "text": "Yorgun gözle okunan paragraf pek bir şey anlatmaz. Biraz dinlen istersen.",
+  "mood": "sleepy"
+ },
+ {
+  "id": "mo-late_night-07",
+  "trigger": "late_night",
+  "text": "Geç saatte buradasın, bu çaba bile bir şey söylüyor.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-streak_3-01",
+  "trigger": "streak_3",
+  "text": "{n} gün üst üste. Alışkanlık yavaş yavaş kök salıyor.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-streak_3-02",
+  "trigger": "streak_3",
+  "text": "Üç gün oldu, {name}. Başlamak zordur; sen başladın bile.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-streak_3-03",
+  "trigger": "streak_3",
+  "text": "{n} günlük seri: küçük ama sağlam bir temel.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-streak_3-04",
+  "trigger": "streak_3",
+  "text": "Üçüncü günde pes eden çok olur. Sen buradasın.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-streak_3-05",
+  "trigger": "streak_3",
+  "text": "Seri başladı. Yarın da bir kart açarsan büyüyecek.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-streak_3-06",
+  "trigger": "streak_3",
+  "text": "{n} gündür düzenlisin. Bu düzen sınav gününe kadar seni taşır.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-streak_3-07",
+  "trigger": "streak_3",
+  "text": "Güzel gidiyor, {name}. Ritim bulundu sayılır.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-streak_7-01",
+  "trigger": "streak_7",
+  "text": "Tam {n} gün. Bir haftalık düzen, sağlam bir alışkanlığın ilk durağı.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-streak_7-02",
+  "trigger": "streak_7",
+  "text": "Bir hafta boyunca her gün çalıştın, {name}. Bunu sen yaptın.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-streak_7-03",
+  "trigger": "streak_7",
+  "text": "{n} günlük seri. Kelimelerin artık seni tanıyor.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-streak_7-04",
+  "trigger": "streak_7",
+  "text": "Yedi gün: bir deneme sınavı kadar sabır gerektirir, sen başardın.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-streak_7-05",
+  "trigger": "streak_7",
+  "text": "Bir haftayı geride bıraktın. Sıradaki hedef iki hafta olabilir mi?",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-streak_7-06",
+  "trigger": "streak_7",
+  "text": "Düzenli çalışmanın tadı budur, {name}. {n} gün sürdü.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-streak_7-07",
+  "trigger": "streak_7",
+  "text": "Hafta doldu. Kendine küçük bir ödül hak ettin.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-streak_30-01",
+  "trigger": "streak_30",
+  "text": "{n} gün. Bir ay boyunca vazgeçmedin, bu gerçekten ender bir şey.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-streak_30-02",
+  "trigger": "streak_30",
+  "text": "Bir aylık seri, {name}. Artık bu bir alışkanlık değil, bir karakter.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-streak_30-03",
+  "trigger": "streak_30",
+  "text": "{n} gün üst üste. Sınav günü sana teşekkür edecek.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-streak_30-04",
+  "trigger": "streak_30",
+  "text": "Otuz günde yüzlerce kart, onlarca paragraf. Hepsi birikiyor.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-streak_30-05",
+  "trigger": "streak_30",
+  "text": "Yolun büyük bir bölümünü sabırla yürüdün. Şimdi nefes al, devam edelim.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-streak_30-06",
+  "trigger": "streak_30",
+  "text": "Bir ay önce başlamak zor görünüyordu. Bugün {n}. gün.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-streak_30-07",
+  "trigger": "streak_30",
+  "text": "Bu seriyi bozmak da kolay değil artık, {name}.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-streak_saved-01",
+  "trigger": "streak_saved",
+  "text": "Seri son anda kurtuldu. İyi iş çıkardın, {name}.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-streak_saved-02",
+  "trigger": "streak_saved",
+  "text": "Gece yarısına az kala geldin ve serin yerinde. Güzel yetiştin.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-streak_saved-03",
+  "trigger": "streak_saved",
+  "text": "{n} günlük seri korunuyor. Bir sonraki sefer biraz erken gelelim mi?",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-streak_saved-04",
+  "trigger": "streak_saved",
+  "text": "Son dakika kurtarışı bile bir kurtarıştır.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-streak_saved-05",
+  "trigger": "streak_saved",
+  "text": "Serin kurtuldu. Yarın daha rahat bir saatte buluşalım.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-streak_saved-06",
+  "trigger": "streak_saved",
+  "text": "Az kalsın kaçıyordu. Neyse ki sen zamanında geldin.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-streak_saved-07",
+  "trigger": "streak_saved",
+  "text": "Seri ayakta, {name}. Şimdi biraz dinlenebilirsin.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-comeback_2d-01",
+  "trigger": "comeback_2d",
+  "text": "Hoş geldin, {name}. İki gün ara bir şey değildir; kaldığımız yerden devam edelim.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-comeback_2d-02",
+  "trigger": "comeback_2d",
+  "text": "Kartlar seni özlemiş. Yavaş yavaş başlayalım mı?",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-comeback_2d-03",
+  "trigger": "comeback_2d",
+  "text": "Ara vermek de planın bir parçası olabilir. Şimdi dönüş zamanı.",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-comeback_2d-04",
+  "trigger": "comeback_2d",
+  "text": "{days} gün oldu. Bugün hafif bir tur yeter.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-comeback_2d-05",
+  "trigger": "comeback_2d",
+  "text": "Geri döndün, bu en önemli kısmı. Gerisi alışkanlık.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-comeback_2d-06",
+  "trigger": "comeback_2d",
+  "text": "Kelimelerin biraz uyumuş olabilir. Birlikte uyandıralım.",
+  "mood": "sleepy"
+ },
+ {
+  "id": "mo-comeback_2d-07",
+  "trigger": "comeback_2d",
+  "text": "Seni görmek güzel. Önce ısınma turu, sonrası sana kalmış.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-comeback_7d-01",
+  "trigger": "comeback_7d",
+  "text": "Hoş geldin, {name}. {days} gün sonra bile buradasın. Bu sayılır.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-comeback_7d-02",
+  "trigger": "comeback_7d",
+  "text": "Uzun bir ara oldu ama yol yerinde duruyor. Küçük bir adımla başlayalım mı?",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-comeback_7d-03",
+  "trigger": "comeback_7d",
+  "text": "Hayat bazen araya girer. Önemli olan geri dönmek, geri döndün.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-comeback_7d-04",
+  "trigger": "comeback_7d",
+  "text": "Eski kelimeler biraz unutulmuş olabilir; tekrar etmek için ideal an.",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-comeback_7d-05",
+  "trigger": "comeback_7d",
+  "text": "{days} gün çok değil, sınava hâlâ vakit var. Hadi bir tur.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-comeback_7d-06",
+  "trigger": "comeback_7d",
+  "text": "Suçlayacak bir şey yok. Bugün yeniden başlıyoruz.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-comeback_7d-07",
+  "trigger": "comeback_7d",
+  "text": "Hafif bir turla ısınalım. Acele yok, {name}.",
+  "mood": "sleepy"
+ },
+ {
+  "id": "mo-after_mistakes-01",
+  "trigger": "after_mistakes",
+  "text": "Yanlışlar öğrenmenin yakıtı. Bu kelimeler artık defterinde, seni bekliyor.",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-after_mistakes-02",
+  "trigger": "after_mistakes",
+  "text": "Hata yapmak mümkün olan en doğal şey, {name}. Bir de açıklamaya bakalım mı?",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-after_mistakes-03",
+  "trigger": "after_mistakes",
+  "text": "{n} yanlış var; her biri bir sonraki denemede doğru olabilir.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-after_mistakes-04",
+  "trigger": "after_mistakes",
+  "text": "Zor sorular bu yüzden var. Açıklamaları birlikte inceleyelim mi?",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-after_mistakes-05",
+  "trigger": "after_mistakes",
+  "text": "Bu tur zorluydu. Yanlışlarını tekrar edersen kalıcı olarak öğrenirsin.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-after_mistakes-06",
+  "trigger": "after_mistakes",
+  "text": "Yanlış, eksik bilginin yerini gösterir. Şimdi o boşluğu dolduralım.",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-after_mistakes-07",
+  "trigger": "after_mistakes",
+  "text": "Üzülmeye değmez, {name}. YDS'de herkes bağlaç tuzaklarına düşer.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-goal_done-01",
+  "trigger": "goal_done",
+  "text": "Günlük hedef tamam. İstersen bırak, istersen birkaç kart daha.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-goal_done-02",
+  "trigger": "goal_done",
+  "text": "Bugünkü görevini bitirdin, {name}. Gerisi bonus.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-goal_done-03",
+  "trigger": "goal_done",
+  "text": "Hedefe ulaştın. Yarınki sen bugünkü seni takdir edecek.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-goal_done-04",
+  "trigger": "goal_done",
+  "text": "Tamamlandı. Şimdi kendine çay ya da kahve molası verebilirsin.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-goal_done-05",
+  "trigger": "goal_done",
+  "text": "Bugünlük görev bitti. Güzel iş, düzenin devam ediyor.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-goal_done-06",
+  "trigger": "goal_done",
+  "text": "Günlük hedef doldu. Fazladan bir tur ister misin, yoksa dinlenelim mi?",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-goal_done-07",
+  "trigger": "goal_done",
+  "text": "İşte bu, {name}. Bugünü cebine koydun.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-exam_100d-01",
+  "trigger": "exam_100d",
+  "text": "Sınava {days} gün var. Yeterince zaman, düzenli çalışırsan fazlasıyla.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-exam_100d-02",
+  "trigger": "exam_100d",
+  "text": "{days} gün, yaklaşık on dört hafta. Her haftanın bir görevi var.",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-exam_100d-03",
+  "trigger": "exam_100d",
+  "text": "Yüz gün kulağa çok geliyor, ama günde bir adım yetiyor.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-exam_100d-04",
+  "trigger": "exam_100d",
+  "text": "{days} gün kala planın yolunda. Bu tempoyu koruyalım.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-exam_100d-05",
+  "trigger": "exam_100d",
+  "text": "Sınav uzak değil, yakın da değil. Tam çalışma zamanı, {name}.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-exam_100d-06",
+  "trigger": "exam_100d",
+  "text": "Her gün birkaç kelime, her hafta bir bağlaç grubu. Yüz gün böyle geçer.",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-exam_100d-07",
+  "trigger": "exam_100d",
+  "text": "{days} gün var. Yolun nereye çıktığını bilmek güzel.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-exam_30d-01",
+  "trigger": "exam_30d",
+  "text": "Sınava {days} gün kaldı. Artık yeni bilgiden çok tekrar zamanı.",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-exam_30d-02",
+  "trigger": "exam_30d",
+  "text": "Son ay başladı, {name}. Sakin kalıp düzenli çalışmak en iyisi.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-exam_30d-03",
+  "trigger": "exam_30d",
+  "text": "{days} gün: bir deneme sınavı için ideal bir zaman.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-exam_30d-04",
+  "trigger": "exam_30d",
+  "text": "Bir ay kala yanlışlar defterin altın değerinde. Bir bakalım mı?",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-exam_30d-05",
+  "trigger": "exam_30d",
+  "text": "{days} gün. Hızlanmaya gerek yok, düzeni korumak yeter.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-exam_30d-06",
+  "trigger": "exam_30d",
+  "text": "Son sprint değil, son düzlük. Yavaş ama emin adımlarla.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-exam_30d-07",
+  "trigger": "exam_30d",
+  "text": "Bu ay zayıf noktaları sağlamlaştırma ayı. Hangisinden başlıyoruz?",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-exam_7d-01",
+  "trigger": "exam_7d",
+  "text": "Sınava {days} gün var. Yeni konu açmak yerine bildiklerini pekiştirelim.",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-exam_7d-02",
+  "trigger": "exam_7d",
+  "text": "Son hafta, {name}. Kartlar, yanlışlar defteri ve iyi uyku.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-exam_7d-03",
+  "trigger": "exam_7d",
+  "text": "{days} gün kaldı. Hazırsın; şimdi sadece taze tutuyoruz.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-exam_7d-04",
+  "trigger": "exam_7d",
+  "text": "Bu haftanın görevi sakin kalmak. Hafif turlar yeterli.",
+  "mood": "sleepy"
+ },
+ {
+  "id": "mo-exam_7d-05",
+  "trigger": "exam_7d",
+  "text": "Son tekrar haftası. Yeni kelime yok, güven var.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-exam_7d-06",
+  "trigger": "exam_7d",
+  "text": "Uykuna da özen göstermeye ne dersin? Dinlenmiş kafa en iyi hazırlıktır.",
+  "mood": "sleepy"
+ },
+ {
+  "id": "mo-exam_7d-07",
+  "trigger": "exam_7d",
+  "text": "{days} gün. Bunca emek boşuna değil, {name}.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-exam_1d-01",
+  "trigger": "exam_1d",
+  "text": "Yarın sınav günü. Bugün hafif çalış, erken yat.",
+  "mood": "sleepy"
+ },
+ {
+  "id": "mo-exam_1d-02",
+  "trigger": "exam_1d",
+  "text": "Her şey hazır, {name}. Kimlik, sınav belgesi ve sakin bir kafa yeter.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-exam_1d-03",
+  "trigger": "exam_1d",
+  "text": "Yarın seni bekleyen sınav için yeterince çalıştın. Şimdi dinlen.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-exam_1d-04",
+  "trigger": "exam_1d",
+  "text": "Son bir göz atmak istersen kartlara bakabilirsin; bırakmak da olur.",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-exam_1d-05",
+  "trigger": "exam_1d",
+  "text": "Yarın 80 soru, 180 dakika. Sen bunu yapabilirsin.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-exam_1d-06",
+  "trigger": "exam_1d",
+  "text": "Bugün yeni bir şey öğrenmek şart değil. Bildiğine güvenebilirsin.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-exam_1d-07",
+  "trigger": "exam_1d",
+  "text": "Yarın görüşürüz, {name}. İyi şanslar, güzel uykular.",
+  "mood": "sleepy"
+ },
+ {
+  "id": "mo-level_up-01",
+  "trigger": "level_up",
+  "text": "Seviye atladın, {name}. Yeni bir basamak, yeni bir görünüm.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-level_up-02",
+  "trigger": "level_up",
+  "text": "Seviye {n}. Biriken emeğin ölçüsü bu.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-level_up-03",
+  "trigger": "level_up",
+  "text": "Bir üst seviye. Çalışmanın karşılığı birikiyor.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-level_up-04",
+  "trigger": "level_up",
+  "text": "Seviye atlamak güzel bir his. Devam edelim mi?",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-level_up-05",
+  "trigger": "level_up",
+  "text": "Seviye {n}'e ulaştın. Bu iş yavaş ama sağlam ilerliyor.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-level_up-06",
+  "trigger": "level_up",
+  "text": "Yeni seviye, aynı sabır. Güzel iş, {name}.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-level_up-07",
+  "trigger": "level_up",
+  "text": "Bir basamak daha tırmandın. Manzara değişiyor.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-quest_done-01",
+  "trigger": "quest_done",
+  "text": "Görev tamam. Sıradakine hazır mısın?",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-quest_done-02",
+  "trigger": "quest_done",
+  "text": "Bir görev bitti, {name}. Küçük işler büyük sonuçlar getirir.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-quest_done-03",
+  "trigger": "quest_done",
+  "text": "Görev tamamlandı. XP hesabına yazıldı.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-quest_done-04",
+  "trigger": "quest_done",
+  "text": "Bir görev daha bitti. Devam edelim mi?",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-quest_done-05",
+  "trigger": "quest_done",
+  "text": "Bu görevi kolayca bitirdin. Sıradaki görev seni bekliyor.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-quest_done-06",
+  "trigger": "quest_done",
+  "text": "Tamam. Küçük bir ara verip yeniden başlayabilirsin.",
+  "mood": "sleepy"
+ },
+ {
+  "id": "mo-quest_done-07",
+  "trigger": "quest_done",
+  "text": "Görev bitti, {name}. İstikrarın karşılığı bu.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-chest-01",
+  "trigger": "chest",
+  "text": "Sandık açıldı, {name}. İçinden ne çıkacak bakalım?",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-chest-02",
+  "trigger": "chest",
+  "text": "Üç görevi bitirdin, sandık senin. Hak ettin.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-chest-03",
+  "trigger": "chest",
+  "text": "Sandığın içinde bonus XP var. Güzel bir ödül.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-chest-04",
+  "trigger": "chest",
+  "text": "Sandık açma zamanı. Sürpriz iyi sürprizdir.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-chest-05",
+  "trigger": "chest",
+  "text": "Bugünün ödülü hazır. Çalışmanın tatlı kısmı.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-chest-06",
+  "trigger": "chest",
+  "text": "Sandık seni bekliyor. Üç görev, bir ödül, güzel takas.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-chest-07",
+  "trigger": "chest",
+  "text": "Bugünkü emeğinin karşılığı burada, {name}.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-placement_improved-01",
+  "trigger": "placement_improved",
+  "text": "Seviye tespitin yükseldi, {name}. Çalışmanın izi görünüyor.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-placement_improved-02",
+  "trigger": "placement_improved",
+  "text": "Önceki sonucuna göre ilerledin. Bu, gerçek bir ilerleme.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-placement_improved-03",
+  "trigger": "placement_improved",
+  "text": "Puanın arttı. Düzenli çalışmanın sonuçları ortada.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-placement_improved-04",
+  "trigger": "placement_improved",
+  "text": "Bir önceki ölçümden daha iyi. Yönün doğru.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-placement_improved-05",
+  "trigger": "placement_improved",
+  "text": "Fark edilir bir artış var, {name}. Devam edelim.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-placement_improved-06",
+  "trigger": "placement_improved",
+  "text": "Sayılar yalan söylemez: ilerliyorsun.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-placement_improved-07",
+  "trigger": "placement_improved",
+  "text": "Yeni sonuç eskisinden iyi. Emek karşılığını buluyor.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-mock_done-01",
+  "trigger": "mock_done",
+  "text": "Deneme bitti. Sonuçtan çok yanlışlardan öğrenmek önemli, {name}.",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-mock_done-02",
+  "trigger": "mock_done",
+  "text": "180 dakika kolay değil. Bitirdiğin için tebrikler.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-mock_done-03",
+  "trigger": "mock_done",
+  "text": "Deneme tamam. Şimdi tip tip incelemeye ne dersin?",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-mock_done-04",
+  "trigger": "mock_done",
+  "text": "Her deneme bir prova. Sınav gününe bir adım daha yaklaştın.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-mock_done-05",
+  "trigger": "mock_done",
+  "text": "Puan önemli ama yol haritası daha önemli. Zayıf tipleri bulalım.",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-mock_done-06",
+  "trigger": "mock_done",
+  "text": "Biraz dinlenelim, sonra yanlışlara bakarız.",
+  "mood": "sleepy"
+ },
+ {
+  "id": "mo-mock_done-07",
+  "trigger": "mock_done",
+  "text": "Sınav koşullarında çalıştın, {name}. Bu bile büyük bir pratik.",
+  "mood": "proud"
+ },
+ {
+  "id": "mo-idle_today-01",
+  "trigger": "idle_today",
+  "text": "Bugün henüz uğramadın. İstersen küçük bir tur?",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-idle_today-02",
+  "trigger": "idle_today",
+  "text": "Kartlar seni bekliyor. Birkaç tanesi yeter.",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-idle_today-03",
+  "trigger": "idle_today",
+  "text": "Günün sonunda pişmanlık olmasın; beş dakika bile iş görür.",
+  "mood": "cheer"
+ },
+ {
+  "id": "mo-idle_today-04",
+  "trigger": "idle_today",
+  "text": "Bugün için bir şey açılmadı, {name}. Birlikte başlayalım mı?",
+  "mood": "happy"
+ },
+ {
+  "id": "mo-idle_today-05",
+  "trigger": "idle_today",
+  "text": "Bir kart bile olsa seriyi tutar. Bir bakalım mı?",
+  "mood": "thinking"
+ },
+ {
+  "id": "mo-idle_today-06",
+  "trigger": "idle_today",
+  "text": "Zamanın dar olabilir. Üç dakikalık bir tur nasıl olur?",
+  "mood": "sleepy"
+ },
+ {
+  "id": "mo-idle_today-07",
+  "trigger": "idle_today",
+  "text": "Bugünü boş geçmeyelim. Küçük bir adım, büyük fark.",
+  "mood": "cheer"
+ }
+]

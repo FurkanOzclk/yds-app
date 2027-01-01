@@ -1,0 +1,291 @@
+{
+ "exam_date": "2027-03-28",
+ "plan_start": "2026-12-01",
+ "default_new_words_per_day": 20,
+ "notes_tr": "Hafta = 7 gün; hafta 1, 1 Aralık 2026 Salı günü başlar. Uygulama bu şablonu kullanıcının sınav tarihine ve günlük kelime hedefine göre ölçekler. Her hafta: 5 gün çalışma + 1 gün tekrar/yanlışlar defteri + 1 gün hafif ya da dinlenme. Gramer konu id'leri content/grammar/topics.json ile eşleşir.",
+ "weeks": [
+  {
+   "week": 1,
+   "start": "2026-12-01",
+   "focus_types": [
+    "vocabulary",
+    "grammar"
+   ],
+   "grammar_topic_ids": [
+    "tenses"
+   ],
+   "new_words_per_day": 15,
+   "mock_exam": null,
+   "notes_tr": "Isınma haftası. Uygulamaya alış, kartlara alış. Sınav yapısını ve puanlamayı öğren (taktik kartları: tc-scoring-facts, tc-exam-map). Kelime stratejisini oku ve ilk pratikleri yap."
+  },
+  {
+   "week": 2,
+   "start": "2026-12-08",
+   "focus_types": [
+    "vocabulary",
+    "grammar"
+   ],
+   "grammar_topic_ids": [
+    "tenses",
+    "passive_voice"
+   ],
+   "new_words_per_day": 20,
+   "mock_exam": null,
+   "notes_tr": "Zamanlar ve edilgen çatı. Gramer stratejisini oku (iki boşluklu sorular). Öncelik-1 kelimeler günlük 20."
+  },
+  {
+   "week": 3,
+   "start": "2026-12-15",
+   "focus_types": [
+    "vocabulary",
+    "grammar",
+    "cloze"
+   ],
+   "grammar_topic_ids": [
+    "modals",
+    "gerunds_infinitives"
+   ],
+   "new_words_per_day": 20,
+   "mock_exam": null,
+   "notes_tr": "Modal'lar ve gerund/infinitive. Cloze stratejisini ilk kez oku. Günlük soru seti: kelime + gramer."
+  },
+  {
+   "week": 4,
+   "start": "2026-12-22",
+   "focus_types": [
+    "cloze",
+    "sentence_completion"
+   ],
+   "grammar_topic_ids": [
+    "relative_clauses",
+    "linkers_contrast"
+   ],
+   "new_words_per_day": 20,
+   "mock_exam": null,
+   "notes_tr": "Sıfat cümlecikleri ve karşıtlık bağlaçları. Bağlaçlar hem cloze hem cümle tamamlamada çıkar. Yılbaşı haftası: yoğunluğu azalt, serini koru."
+  },
+  {
+   "week": 5,
+   "start": "2026-12-29",
+   "focus_types": [
+    "sentence_completion",
+    "translation_en_tr"
+   ],
+   "grammar_topic_ids": [
+    "linkers_cause_result",
+    "linkers_condition_purpose_time"
+   ],
+   "new_words_per_day": 20,
+   "mock_exam": null,
+   "notes_tr": "Neden/sonuç ve zaman/koşul bağlaçları. Cümle tamamlama stratejisini çalış. Çeviri (EN→TR) sorularına giriş."
+  },
+  {
+   "week": 6,
+   "start": "2027-01-05",
+   "focus_types": [
+    "translation_en_tr",
+    "translation_tr_en",
+    "restatement"
+   ],
+   "grammar_topic_ids": [
+    "conditionals",
+    "noun_clauses"
+   ],
+   "new_words_per_day": 20,
+   "mock_exam": null,
+   "notes_tr": "Koşul cümleleri ve isim cümlecikleri. Çeviri ve yeniden yazma sorularında bağlaç/zaman eşleştirmesi."
+  },
+  {
+   "week": 7,
+   "start": "2027-01-12",
+   "focus_types": [
+    "reading",
+    "dialogue"
+   ],
+   "grammar_topic_ids": [
+    "participle_reduction",
+    "prepositions"
+   ],
+   "new_words_per_day": 20,
+   "mock_exam": null,
+   "notes_tr": "Okuma stratejisi: önce sorular, sonra parça. Günlük 1 parça (4 soru). Diyalog tamamlamaya giriş. Sıfat-fiiller ve edatlar."
+  },
+  {
+   "week": 8,
+   "start": "2027-01-19",
+   "focus_types": [
+    "reading",
+    "paragraph_completion",
+    "irrelevant_sentence"
+   ],
+   "grammar_topic_ids": [
+    "comparisons",
+    "adverbial_clauses",
+    "linkers_addition_example"
+   ],
+   "new_words_per_day": 20,
+   "mock_exam": null,
+   "notes_tr": "Paragraf tamamlama ve akışı bozan cümle. Okumaya günlük 1–2 parça. Hafta sonu deneme hazırlığı: tüm strateji kartlarını gözden geçir, taktik kartlarını oku (tc-order, tc-time-plan)."
+  },
+  {
+   "week": 9,
+   "start": "2027-01-26",
+   "focus_types": [
+    "vocabulary",
+    "grammar",
+    "cloze",
+    "sentence_completion",
+    "reading"
+   ],
+   "grammar_topic_ids": [
+    "inversion",
+    "clause_vs_phrase"
+   ],
+   "new_words_per_day": 15,
+   "mock_exam": 1,
+   "notes_tr": "**1. DENEME (Ocak sonu)**. Hafta başında hafif tekrar, deneme sınav koşullarında (180 dk). Ertesi gün yanlışlar defteri ve tip bazlı döküm; zayıf iki tipi bir sonraki haftalara ata (tc-mock-protocol)."
+  },
+  {
+   "week": 10,
+   "start": "2027-02-02",
+   "focus_types": [
+    "vocabulary",
+    "cloze",
+    "translation_en_tr"
+   ],
+   "grammar_topic_ids": [
+    "correlatives",
+    "quantifiers_determiners",
+    "subject_verb_agreement"
+   ],
+   "new_words_per_day": 20,
+   "mock_exam": null,
+   "notes_tr": "1. denemenin zayıf tipleri öncelikli. Sınav başvurusu 3–11 Şubat: başvuruyu bu hafta bitir, yerleşim bilgisini kaydet."
+  },
+  {
+   "week": 11,
+   "start": "2027-02-09",
+   "focus_types": [
+    "reading",
+    "dialogue",
+    "restatement"
+   ],
+   "grammar_topic_ids": [
+    "tenses",
+    "passive_voice",
+    "causative"
+   ],
+   "new_words_per_day": 20,
+   "mock_exam": null,
+   "notes_tr": "Okuma yoğun hafta (günlük 2 parça). Eski gramer konularını (zamanlar, edilgen) kısa tekrar. Çekirdek kelimelerin %75'i tamamlanmış olmalı."
+  },
+  {
+   "week": 12,
+   "start": "2027-02-16",
+   "focus_types": [
+    "paragraph_completion",
+    "irrelevant_sentence",
+    "sentence_completion"
+   ],
+   "grammar_topic_ids": [
+    "linkers_contrast",
+    "linkers_cause_result",
+    "linkers_condition_purpose_time",
+    "linkers_addition_example"
+   ],
+   "new_words_per_day": 20,
+   "mock_exam": null,
+   "notes_tr": "Bağlaçlar toplu tekrar (üç grup). Yanlışlar defterini her gün 15 dk çöz."
+  },
+  {
+   "week": 13,
+   "start": "2027-02-23",
+   "focus_types": [
+    "vocabulary",
+    "grammar",
+    "cloze",
+    "translation_en_tr",
+    "translation_tr_en",
+    "reading"
+   ],
+   "grammar_topic_ids": [
+    "relative_clauses",
+    "noun_clauses",
+    "cleft_emphasis"
+   ],
+   "new_words_per_day": 10,
+   "mock_exam": 2,
+   "notes_tr": "**2. DENEME (Şubat sonu)**. Yeni kelime günlük 10'a iner; çekirdek kelimelerin bitişi. Denemeden sonra tip bazlı döküm ve plan güncellemesi. Puan hedefine göre kalan açığı belirle."
+  },
+  {
+   "week": 14,
+   "start": "2027-03-02",
+   "focus_types": [
+    "reading",
+    "translation_en_tr",
+    "translation_tr_en",
+    "restatement"
+   ],
+   "grammar_topic_ids": [
+    "conditionals",
+    "modals",
+    "clause_vs_phrase"
+   ],
+   "new_words_per_day": 10,
+   "mock_exam": null,
+   "notes_tr": "Mart tekrar ayıdır; yeni özellik yok. En zayıf iki tipe günlük 20 soru. Kart tekrarlarını eksiksiz yap, yeni kelimeyi azalt."
+  },
+  {
+   "week": 15,
+   "start": "2027-03-09",
+   "focus_types": [
+    "cloze",
+    "sentence_completion",
+    "dialogue",
+    "paragraph_completion"
+   ],
+   "grammar_topic_ids": [
+    "gerunds_infinitives",
+    "participle_reduction",
+    "prepositions"
+   ],
+   "new_words_per_day": 5,
+   "mock_exam": null,
+   "notes_tr": "Yanlışlar defteri her gün. Deneme hazırlığı: taktik kartlarını (tc-last-20, tc-optical-form, tc-guessing) tekrar oku."
+  },
+  {
+   "week": 16,
+   "start": "2027-03-16",
+   "focus_types": [
+    "vocabulary",
+    "grammar",
+    "cloze",
+    "sentence_completion",
+    "translation_en_tr",
+    "translation_tr_en",
+    "reading",
+    "dialogue",
+    "restatement",
+    "paragraph_completion",
+    "irrelevant_sentence"
+   ],
+   "grammar_topic_ids": [],
+   "new_words_per_day": 0,
+   "mock_exam": 3,
+   "notes_tr": "**3. DENEME (Mart ortası)**, sınavın saatinde ve düzeninde (sabah). Denemeden sonra yeni konu yok; yanlışları ve zayıf kelimeleri tekrar et."
+  },
+  {
+   "week": 17,
+   "start": "2027-03-23",
+   "focus_types": [
+    "vocabulary",
+    "grammar",
+    "reading"
+   ],
+   "grammar_topic_ids": [],
+   "new_words_per_day": 0,
+   "mock_exam": null,
+   "notes_tr": "**Son hafta: yalnızca tekrar.** Yeni kelime ve yeni konu yok. Kart tekrarları, yanlışlar defteri, strateji ve taktik kartlarını bir kez oku (tc-week-before, tc-exam-day). Sınavdan 2 gün önce hafif çalış; son gün dinlen. Sınav: 28 Mart 2027."
+  }
+ ]
+}
